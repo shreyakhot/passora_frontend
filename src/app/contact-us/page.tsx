@@ -107,11 +107,11 @@ export default function ContactUsPage() {
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Page Heading */}
         <section
-          className="relative overflow-hidden border-b border-ink-100"
+          className="bg-ink-50"
           aria-labelledby="contact-page-heading"
         >
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-8 pt-8 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -137,10 +137,10 @@ export default function ContactUsPage() {
                 <LifeBuoy className="h-3.5 w-3.5" aria-hidden="true" />
                 SUPPORT &amp; INQUIRIES
               </span>
-              <h1 id="contact-page-heading" className="display-1 mt-5 text-ink-950">
+              <h1 id="contact-page-heading" className="display-1 mt-3 text-ink-950">
                 Contact {SITE_NAME} Support
               </h1>
-              <p className="lead mt-5 max-w-2xl">
+              <p className="lead mt-3 max-w-2xl">
                 Have questions about passport or visa photo requirements, an existing
                 download session, or need assistance? Fill out the form below or
                 email us directly.
@@ -149,7 +149,7 @@ export default function ContactUsPage() {
           </div>
         </section>
 
-        <section className="bg-ink-50 py-12 sm:py-16 lg:py-20" aria-label="Contact form and support details">
+        <section className="bg-ink-50 pb-12 sm:pb-16" aria-label="Contact form and support details">
           <div className="container-narrow">
             <div className="grid items-start gap-8 lg:grid-cols-12 lg:gap-10">
               {/* Form Column */}
@@ -160,8 +160,8 @@ export default function ContactUsPage() {
               {/* Sidebar Information Column */}
               <div className="space-y-5 lg:sticky lg:top-24 lg:col-span-5">
                 {/* Direct Contact Card */}
-                <div className="surface p-6 sm:p-7">
-                  <h2 className="flex items-center gap-3 text-lg font-extrabold text-ink-950">
+                <div className="surface p-6 shadow-soft sm:p-7">
+                  <h2 className="flex items-center gap-3 text-xl font-bold text-ink-950 sm:text-2xl">
                     <span className="icon-tile" aria-hidden="true">
                       <Mail className="h-5 w-5" />
                     </span>
@@ -205,8 +205,8 @@ export default function ContactUsPage() {
                 </div>
 
                 {/* Quick Guidance Box */}
-                <div className="space-y-3 rounded-[1.25rem] border border-brand-100 bg-brand-50 p-6 text-sm text-ink-800 sm:p-7">
-                  <h3 className="flex items-center gap-2 text-base font-extrabold text-ink-950">
+                <div className="space-y-3 rounded-2xl border border-brand-200 bg-brand-50 p-6 text-sm text-ink-800 sm:p-7">
+                  <h3 className="flex items-center gap-2 text-lg font-bold text-ink-950 sm:text-xl">
                     <Shield
                       className="h-5 w-5 text-brand-600"
                       aria-hidden="true"
@@ -231,8 +231,8 @@ export default function ContactUsPage() {
                 </div>
 
                 {/* Useful Links Box */}
-                <div className="surface p-6 text-sm sm:p-7">
-                  <h3 className="text-base font-extrabold text-ink-950">
+                <div className="surface p-6 text-sm shadow-soft sm:p-7">
+                  <h3 className="text-lg font-bold text-ink-950 sm:text-xl">
                     Frequently Accessed:
                   </h3>
                   <ul className="m-0 mt-3 list-none divide-y divide-ink-100 p-0 text-ink-700">

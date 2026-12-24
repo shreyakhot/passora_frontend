@@ -69,37 +69,37 @@ export default function Footer({
 
       <div className="container-narrow relative">
         {showCta && (
-          <div className="flex flex-col items-start justify-between gap-6 border-b border-white/10 py-12 sm:py-14 md:flex-row md:items-center">
+          <div className="flex flex-col items-start justify-between gap-6 border-b border-white/10 py-10 sm:py-12 md:flex-row md:items-center">
             <div className="max-w-xl">
-              <p className="font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              <p className="text-2xl font-bold tracking-tight text-white sm:text-3xl">
                 Your next passport photo is one upload away.
               </p>
               <p className="mt-2 text-sm text-ink-300 sm:text-base">
                 Pick a country, upload a phone photo and preview the result before you pay.
               </p>
             </div>
-            <Link href="/passport-size-photo-maker" className="btn-light btn-lg shrink-0">
+            <Link href="/passport-size-photo-maker" className="btn-brand btn-lg w-full shrink-0 sm:w-auto">
               Create my photo
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         )}
 
-        <div className="grid grid-cols-2 gap-10 py-12 sm:py-14 md:grid-cols-12">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-12 sm:py-16 md:grid-cols-3 lg:grid-cols-5 lg:gap-x-8">
           {/* Brand column */}
-          <div className="col-span-2 md:col-span-6">
+          <div className="col-span-2 md:col-span-3 lg:col-span-2">
             <Link
               href="/"
-              className="inline-flex items-center gap-2.5 rounded-xl font-display text-xl font-extrabold tracking-tight text-white focus-ring"
+              className="inline-flex items-center gap-2.5 rounded-lg text-xl font-bold text-white transition-colors hover:text-brand-300 focus-ring"
               aria-label={`${brandName} homepage`}
             >
               {brandLogo && (
                 <Image
                   src={brandLogo}
                   alt={brandLogoAlt}
-                  width={32}
-                  height={32}
-                  className="h-8 w-8 shrink-0 rounded-[10px] object-cover ring-1 ring-white/20"
+                  width={28}
+                  height={28}
+                  className="h-7 w-7 shrink-0 rounded-lg object-cover ring-1 ring-white/20"
                 />
               )}
               <span>{brandName}</span>
@@ -109,15 +109,15 @@ export default function Footer({
             </div>
             <a
               href={`mailto:${SUPPORT_EMAIL}`}
-              className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/10"
+              className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/10"
             >
               {SUPPORT_EMAIL}
             </a>
           </div>
 
           {Object.entries(linkGroups).map(([heading, links]) => (
-            <nav key={heading} aria-label={`${heading} links`} className="md:col-span-2">
-              <h2 className="mb-4 font-sans text-xs font-bold uppercase tracking-[0.14em] text-white">{heading}</h2>
+            <nav key={heading} aria-label={`${heading} links`}>
+              <h2 className="mb-4 text-sm font-bold uppercase tracking-wider text-ink-200">{heading}</h2>
               <ul className="m-0 list-none space-y-2.5 p-0">
                 {links.map((link) => (
                   <li key={link.label}>
@@ -125,7 +125,7 @@ export default function Footer({
                       href={link.href}
                       target={link.target}
                       rel={link.rel}
-                      className="block py-0.5 text-sm text-ink-300 transition-colors hover:text-white"
+                      className="block py-0.5 text-sm text-ink-100 transition-colors hover:text-white hover:underline"
                     >
                       {link.label}
                     </Link>
@@ -138,7 +138,7 @@ export default function Footer({
 
         {children}
 
-        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-6 text-center text-xs text-ink-400 sm:flex-row sm:text-left sm:text-sm">
+        <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 py-8 text-center text-xs text-ink-300 sm:flex-row sm:text-left sm:text-sm">
           <p>{copyrightText ?? defaultCopyright}</p>
           <p className="flex items-center gap-1.5">
             {regionNotice ?? (

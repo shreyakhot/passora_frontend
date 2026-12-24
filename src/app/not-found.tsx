@@ -33,13 +33,13 @@ export default function NotFound() {
             <span className="eyebrow">Error 404</span>
 
             <p
-              className="mt-6 font-display text-[6rem] font-extrabold leading-none tracking-tighter text-ink-950 sm:text-[9rem]"
+              className="mt-6 text-[6rem] font-bold leading-none tracking-tighter text-ink-950 sm:text-[9rem]"
               aria-hidden="true"
             >
               4<span className="text-brand-600">0</span>4
             </p>
 
-            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-ink-950 sm:text-4xl">
+            <h1 className="mt-4 text-3xl font-bold text-ink-950 sm:text-4xl">
               Page Not Found
             </h1>
 

@@ -685,13 +685,13 @@ export default function PassportPhotoPreviewPage() {
       <Navbar ctaText="Create New Photo" ctaHref="/passport-size-photo-maker" />
 
       {/* Main container with bottom padding on mobile for sticky payment bar */}
-      <main className="relative flex-1 overflow-hidden flex items-start justify-center px-4 sm:px-6 pt-8 sm:pt-12 pb-48 lg:pb-16 text-ink-950" id="main-content">
+      <main className="relative flex-1 overflow-hidden flex items-start justify-center px-4 sm:px-6 pt-6 sm:pt-10 pb-48 lg:pb-12 text-ink-950" id="main-content">
 
         <div className="relative w-full max-w-6xl">
           {!fullImageUrl && !previewUrl ? (
             /* Empty or Expired Session State */
-            <div className="mx-auto max-w-lg rounded-3xl border border-ink-200 bg-white p-7 text-center shadow-lift sm:p-12">
-              <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-700" aria-hidden="true">
+            <div className="mx-auto max-w-lg rounded-2xl border border-ink-200 bg-white p-7 text-center shadow-soft sm:p-12">
+              <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-xl border border-amber-200 bg-amber-50 text-amber-700" aria-hidden="true">
                 <AlertCircle className="h-7 w-7" />
               </div>
               <h1 className="mb-3 text-2xl text-ink-950 sm:text-3xl">
@@ -713,27 +713,23 @@ export default function PassportPhotoPreviewPage() {
           ) : (
             <>
               {/* Header Title & Subtitle */}
-              <div className="mb-8 text-center lg:mb-10 lg:text-left">
-                <span className="eyebrow">
-                  <Check className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
-                  Preview ready
-                </span>
-                <h1 className="mt-4 text-3xl text-ink-950 sm:text-4xl lg:text-5xl">
+              <div className="mb-5 text-center lg:text-left">
+                <h1 className="display-1 text-ink-950">
                   Your <span className="marker">ID photo</span> is ready{" "}
                   <span className="inline-block" aria-hidden="true">{flag}</span> {countryName}
                 </h1>
-                <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 lg:justify-start">
+                <div className="mt-3 flex flex-wrap items-center justify-center gap-2.5 lg:justify-start">
                   {/* 24*7 Mail Support Badge */}
                   <a
                     href={`mailto:${SUPPORT_EMAIL}?subject=Support%20Request%20-%20Photo%20Session%20${encodeURIComponent(resultId)}`}
-                    className="group inline-flex min-h-[2.25rem] items-center gap-2 rounded-full border border-ink-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-ink-700 shadow-soft transition-colors hover:border-brand-300 hover:text-brand-700"
+                    className="group inline-flex min-h-[1.75rem] items-center gap-2 rounded-full border border-brand-300 bg-brand-50 px-3 py-1 text-xs font-semibold text-ink-900 transition-colors hover:border-brand-500 hover:text-brand-800"
                   >
                     <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true" />
                     <Mail className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />
                     <span>24/7 Email Support: <span className="font-bold text-ink-950 underline decoration-brand-300 decoration-2 underline-offset-2 group-hover:text-brand-700">{SUPPORT_EMAIL}</span></span>
                   </a>
 
-                  <p className="flex flex-wrap items-center justify-center gap-1.5 text-xs font-medium text-ink-600 lg:justify-start">
+                  <p className="flex flex-wrap items-center justify-center gap-1.5 text-xs font-semibold text-ink-600 lg:justify-start">
                     <Shield className="h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden="true" />
                     <span>
                       <Link href="/refund-policy" className="underline decoration-ink-300 underline-offset-2 hover:text-brand-700">Refund policy</Link>{" "}
@@ -751,7 +747,7 @@ export default function PassportPhotoPreviewPage() {
               {data?.background_mode === "keep" && data.metrics?.background_valid === false && !isPaid && (
                 <div
                   role="status"
-                  className="mb-6 flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900 sm:p-5"
+                  className="mb-6 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900 sm:p-5"
                 >
                   <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />
                   <div className="min-w-0 flex-1">
@@ -797,22 +793,22 @@ export default function PassportPhotoPreviewPage() {
               )}
 
               {/* 2-Column Responsive Layout */}
-              <div className="flex flex-col items-start gap-5 lg:flex-row lg:gap-8">
+              <div className="flex flex-col items-start gap-4 lg:flex-row lg:gap-5">
                 {/* ========================================================================= */}
                 {/* LEFT COLUMN: Photo Display & "Your Photo Meets Official Requirements" Card */}
                 {/* ========================================================================= */}
-                <div className="w-full space-y-5 lg:w-[58%]">
+                <div className="w-full space-y-4 lg:w-[60%]">
                   {/* Photo Card */}
-                  <div className="overflow-hidden rounded-3xl border border-ink-200 bg-white shadow-lift">
+                  <div className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-soft">
                     {/* Top Bar */}
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-ink-100 bg-ink-50/70 px-5 py-3 sm:px-6">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-ink-100 bg-white px-5 py-4">
                       <div className="flex min-w-0 items-center gap-2">
                         <span className="shrink-0 text-base" aria-hidden="true">{flag}</span>
                         <p className="truncate text-sm font-bold text-ink-950">
                           {countryName} photo <span className="font-mono text-xs font-semibold text-ink-500">· {dimensions} px</span>
                         </p>
                       </div>
-                      <div className="flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-emerald-700">
+                      <div className="flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-emerald-800">
                         <Check className="h-3 w-3 stroke-[3]" aria-hidden="true" />
                         <span className="text-[11px] font-bold">Rules checked</span>
                       </div>
@@ -820,7 +816,7 @@ export default function PassportPhotoPreviewPage() {
 
                     {/* Photo Container */}
                     <div
-                      className="group relative mx-4 my-4 flex cursor-zoom-in select-none items-center justify-center overflow-hidden rounded-2xl border border-ink-200 bg-ink-50 p-4 focus-ring sm:mx-6 sm:my-6 sm:p-6"
+                      className="group relative m-4 flex cursor-zoom-in select-none items-center justify-center overflow-hidden rounded-xl border border-ink-200 bg-ink-50 p-4 focus-ring sm:m-5 sm:p-6"
                       onClick={() => setIsZoomOpen(true)}
                       role="button"
                       tabIndex={0}
@@ -890,24 +886,24 @@ export default function PassportPhotoPreviewPage() {
                   </div>
 
                   {/* "Your Photo Meets Official Requirements" Card */}
-                  <div className="surface p-6 sm:p-7">
-                    <div className="mb-5 flex items-center gap-3">
-                      <span className="icon-tile" aria-hidden="true">
-                        <Camera className="h-5 w-5" />
+                  <div className="surface p-5 shadow-soft sm:p-6">
+                    <div className="mb-3 flex items-center gap-3">
+                      <span className="icon-tile h-9 w-9 rounded-lg" aria-hidden="true">
+                        <Camera className="h-4 w-4" />
                       </span>
                       <div>
-                        <h2 className="text-lg text-ink-950 sm:text-xl">
+                        <h2 className="text-base text-ink-950">
                           Checked against {countryName}&apos;s photo rules
                         </h2>
-                        <p className="text-xs text-ink-500 sm:text-sm">What&apos;s included with your photo</p>
+                        <p className="text-xs text-ink-600">What&apos;s included with your photo</p>
                       </div>
                     </div>
 
-                    <ul className="m-0 grid list-none gap-x-6 p-0 sm:grid-cols-2">
+                    <ul className="m-0 list-none p-0">
                       {METRIC_FIXES.map((metric) => (
                         <li
                           key={metric.key}
-                          className="flex items-start gap-3 border-b border-ink-100 py-3 last:border-0 sm:[&:nth-last-child(2)]:border-0"
+                          className="flex items-start gap-2.5 border-b border-ink-100 py-2.5 last:border-0"
                         >
                           <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-700" aria-hidden="true">
                             <Check className="h-3 w-3 stroke-[3]" />
@@ -920,23 +916,23 @@ export default function PassportPhotoPreviewPage() {
                     </ul>
 
                     {/* Bottom Highlight Box */}
-                    <div className="mt-5 flex items-center gap-3 rounded-2xl border border-brand-100 bg-brand-50 px-4 py-3">
+                    <div className="mt-5 flex items-center gap-3 rounded-xl border border-brand-200 bg-brand-50 px-4 py-2.5">
                       <Star className="h-4 w-4 shrink-0 fill-brand-200 text-brand-600" aria-hidden="true" />
-                      <p className="text-sm font-semibold leading-relaxed text-brand-800">
+                      <p className="text-xs font-semibold leading-relaxed text-brand-900 sm:text-[13px]">
                         Background replaced and corrected to the published requirements
                       </p>
                     </div>
                   </div>
 
                   {/* Dedicated 24/7 Mail Support Card */}
-                  <div className="relative overflow-hidden rounded-3xl bg-ink-950 p-6 text-white sm:p-7">
+                  <div className="relative overflow-hidden rounded-2xl bg-ink-950 p-5 text-white">
                     <div className="relative z-10 flex items-start gap-4">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-white/15 bg-white/10 text-brand-300" aria-hidden="true">
+                      <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-brand-400/30 bg-brand-500/20 text-brand-300" aria-hidden="true">
                         <Mail className="h-5 w-5" />
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="mb-1.5 flex flex-wrap items-center gap-2">
-                          <h3 className="text-base text-white sm:text-lg">
+                          <h3 className="text-lg text-white sm:text-2xl">
                             24/7 Dedicated Email Support
                           </h3>
                           <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-400/15 px-2 py-0.5 text-[11px] font-bold text-emerald-300">
@@ -944,18 +940,18 @@ export default function PassportPhotoPreviewPage() {
                             Live 24×7
                           </span>
                         </div>
-                        <p className="mb-5 text-sm leading-relaxed text-ink-300">
+                        <p className="mb-4 text-sm leading-relaxed text-ink-200">
                           Questions about embassy requirements, print sizing, or need custom assistance with your photo? Our biometric support team is ready to help 24 hours a day, 7 days a week.
                         </p>
                         <div className="flex flex-wrap items-center gap-4">
                           <a
                             href={`mailto:${SUPPORT_EMAIL}?subject=Passport%20Photo%20Support%20-%20Session%20${encodeURIComponent(resultId)}`}
-                            className="btn-light max-w-full text-sm"
+                            className="btn-brand max-w-full py-2 text-xs sm:text-[13px]"
                           >
-                            <Mail className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
+                            <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                             <span className="truncate">Email {SUPPORT_EMAIL}</span>
                           </a>
-                          <span className="flex items-center gap-1.5 text-xs font-medium text-ink-400">
+                          <span className="flex items-center gap-1.5 text-xs font-medium text-ink-300">
                             <Clock className="h-3.5 w-3.5 text-brand-300" aria-hidden="true" />
                             Average reply &lt;15 mins
                           </span>
@@ -968,14 +964,14 @@ export default function PassportPhotoPreviewPage() {
                 {/* ========================================================================= */}
                 {/* RIGHT COLUMN: Order Summary & Plan Choices */}
                 {/* ========================================================================= */}
-                <div className="w-full space-y-5 lg:sticky lg:top-24 lg:w-[42%]">
-                  <div className="overflow-hidden rounded-3xl border border-ink-200 bg-white shadow-lift">
-                    <div className="p-5 sm:p-7">
+                <div className="w-full space-y-4 lg:sticky lg:top-20 lg:w-[40%]">
+                  <div className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-soft">
+                    <div className="p-5 sm:p-6">
                       {!isPaid ? (
-                        <div className="space-y-5">
+                        <div className="space-y-4">
                           {/* Top Heading */}
-                          <div className="flex items-center justify-between gap-3">
-                            <h2 className="text-xl text-ink-950 sm:text-2xl">Choose your plan</h2>
+                          <div className="flex flex-row-reverse items-center justify-between gap-3">
+                            <h2 className="text-sm text-ink-950">Choose your plan</h2>
                             <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-ink-500">
                               <Shield className="h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden="true" />
                               <span>Order summary</span>
@@ -989,31 +985,21 @@ export default function PassportPhotoPreviewPage() {
                               type="button"
                               onClick={() => setSelectedPlan("standard")}
                               aria-pressed={selectedPlan === "standard"}
-                              className={`relative w-full cursor-pointer rounded-2xl border p-4 text-left transition-all duration-150 focus-ring sm:p-5 ${
+                              className={`relative w-full cursor-pointer rounded-xl border-2 p-4 text-left transition-colors focus-ring ${
                                 selectedPlan === "standard"
-                                  ? "border-brand-600 bg-brand-50/50 ring-4 ring-brand-500/15"
-                                  : "border-ink-200 bg-white hover:border-brand-300"
+                                  ? "border-brand-600 bg-brand-50"
+                                  : "border-ink-200 bg-white hover:border-brand-400"
                               }`}
                             >
                               <div className="mb-3 flex items-start justify-between gap-3">
-                                <div className="flex items-center gap-3">
-                                  <span
-                                    className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-colors ${
-                                      selectedPlan === "standard" ? "border-brand-600 bg-brand-600" : "border-ink-300 bg-white"
-                                    }`}
-                                    aria-hidden="true"
-                                  >
-                                    {selectedPlan === "standard" && <span className="h-1.5 w-1.5 rounded-full bg-white" />}
-                                  </span>
-                                  <h4 className="text-base text-ink-950">
-                                    Standard Pack
-                                  </h4>
-                                </div>
-                                <p className="font-display text-2xl font-extrabold tracking-tight text-ink-950">
+                                <h4 className="text-lg text-ink-950">
+                                  Standard Pack
+                                </h4>
+                                <p className="text-xl font-extrabold tracking-tight text-ink-950">
                                   {standardPricing.amountFormatted}
                                 </p>
                               </div>
-                              <ul className="m-0 list-none space-y-2 p-0 pl-8">
+                              <ul className="m-0 list-none space-y-2 p-0">
                                 {[
                                   "AI Biometric Check",
                                   "Instant digital download",
@@ -1022,13 +1008,13 @@ export default function PassportPhotoPreviewPage() {
                                 ].map((f) => (
                                   <li
                                     key={f}
-                                    className="flex items-center gap-2.5 text-sm font-medium text-ink-600"
+                                    className="flex items-center gap-2.5 text-[13px] font-medium text-ink-700"
                                   >
                                     <Check
                                       className={`h-3.5 w-3.5 shrink-0 stroke-[3] ${
                                         selectedPlan === "standard"
                                           ? "text-brand-600"
-                                          : "text-ink-300"
+                                          : "text-ink-400"
                                       }`}
                                       aria-hidden="true"
                                     />
@@ -1041,10 +1027,10 @@ export default function PassportPhotoPreviewPage() {
                             {/* Plan 2: Premium Pack (Expert Review) */}
                             <div
                               onClick={() => setSelectedPlan("expert_edit")}
-                              className={`relative w-full cursor-pointer rounded-2xl border p-4 text-left transition-all duration-200 sm:p-5 ${
+                              className={`relative w-full cursor-pointer rounded-xl border-2 p-4 text-left transition-colors sm:p-5 ${
                                 selectedPlan === "expert_edit"
-                                  ? "border-brand-600 bg-brand-50/50 ring-4 ring-brand-500/15"
-                                  : "border-ink-200 bg-white hover:border-brand-300"
+                                  ? "border-brand-600 bg-brand-50"
+                                  : "border-ink-200 bg-white hover:border-brand-400"
                               }`}
                             >
                               {/* Floating MOST POPULAR Badge */}
@@ -1055,31 +1041,21 @@ export default function PassportPhotoPreviewPage() {
 
                               {/* Header: Tag, Title & Price */}
                               <div className="mb-3 flex items-start justify-between gap-3">
-                                <div className="flex items-start gap-3">
-                                  <span
-                                    className={`mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 transition-colors ${
-                                      selectedPlan === "expert_edit" ? "border-brand-600 bg-brand-600" : "border-ink-300 bg-white"
-                                    }`}
-                                    aria-hidden="true"
-                                  >
-                                    {selectedPlan === "expert_edit" && <span className="h-1.5 w-1.5 rounded-full bg-white" />}
+                                <div>
+                                  <span className="inline-block rounded-md bg-brand-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-brand-800">
+                                    Expert review
                                   </span>
-                                  <div>
-                                    <span className="inline-block rounded-md bg-brand-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-brand-800">
-                                      Expert review
-                                    </span>
-                                    <h4 className="mt-1 text-lg text-ink-950">
-                                      Premium Pack
-                                    </h4>
-                                  </div>
+                                  <h4 className="mt-1 text-lg text-ink-950">
+                                    Premium Pack
+                                  </h4>
                                 </div>
-                                <p className="font-display text-3xl font-extrabold tracking-tight text-ink-950">
+                                <p className="text-2xl font-extrabold tracking-tight text-ink-950">
                                   {expertPricing.amountFormatted}
                                 </p>
                               </div>
 
                               {/* Features List with Checkmarks */}
-                              <ul className="m-0 mb-4 list-none space-y-2 p-0 pl-8">
+                              <ul className="m-0 mb-4 list-none space-y-2 p-0">
                                 {[
                                   "Everything in Standard",
                                   "Human expert review in <15 min",
@@ -1090,11 +1066,11 @@ export default function PassportPhotoPreviewPage() {
                                 ].map((f) => (
                                   <li
                                     key={f}
-                                    className="flex items-center gap-2.5 text-sm font-medium leading-snug text-ink-700"
+                                    className="flex items-center gap-2.5 text-[13px] font-medium leading-snug text-ink-800"
                                   >
                                     <Check
                                       className={`h-3.5 w-3.5 shrink-0 stroke-[3] ${
-                                        selectedPlan === "expert_edit" ? "text-brand-600" : "text-ink-300"
+                                        selectedPlan === "expert_edit" ? "text-brand-600" : "text-ink-400"
                                       }`}
                                       aria-hidden="true"
                                     />
@@ -1111,10 +1087,10 @@ export default function PassportPhotoPreviewPage() {
                                   setSelectedPlan("expert_edit");
                                   setIsFixModalOpen(true);
                                 }}
-                                className="group/fix flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-ink-200 bg-white p-3 text-left transition-colors hover:border-brand-300 focus-ring sm:p-3.5"
+                                className="group/fix flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border border-brand-200 bg-brand-50 p-3 text-left transition-colors hover:border-brand-400 focus-ring sm:p-3.5"
                               >
                                 <span className="block space-y-1.5">
-                                  <span className="block font-display text-sm font-bold leading-tight text-ink-950 transition-colors group-hover/fix:text-brand-700">
+                                  <span className="block text-sm font-bold leading-tight text-ink-950 transition-colors group-hover/fix:text-brand-700">
                                     See What Our Experts Fix
                                   </span>
 
@@ -1147,7 +1123,7 @@ export default function PassportPhotoPreviewPage() {
                                 </span>
 
                                 {/* Action Arrow */}
-                                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink-950 text-white transition-all group-hover/fix:translate-x-0.5 group-hover/fix:bg-brand-600" aria-hidden="true">
+                                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white transition-colors group-hover/fix:bg-brand-700" aria-hidden="true">
                                   <ArrowRight className="h-4 w-4 stroke-[2.5]" />
                                 </span>
                               </button>
@@ -1160,7 +1136,7 @@ export default function PassportPhotoPreviewPage() {
                             <div>
                               <label
                                 htmlFor="checkout-email-desktop"
-                                className="mb-2 block text-sm font-bold text-ink-950"
+                                className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-ink-600"
                               >
                                 Email for Delivery
                               </label>
@@ -1245,9 +1221,9 @@ export default function PassportPhotoPreviewPage() {
                                 <div className="border-t border-ink-100 pt-4">
                                   <a
                                     href={`mailto:${SUPPORT_EMAIL}?subject=Passport%20Photo%20Support%20-%20Session%20${encodeURIComponent(resultId)}`}
-                                    className="group flex items-center gap-3 rounded-2xl border border-ink-200 bg-ink-50 p-3 transition-colors hover:border-brand-300 hover:bg-brand-50/60"
+                                    className="group flex items-center gap-3 rounded-xl border border-ink-200 bg-ink-50 p-2.5 transition-colors hover:border-brand-300 hover:bg-brand-50/60"
                                   >
-                                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-white text-brand-600 ring-1 ring-ink-200" aria-hidden="true">
+                                    <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-100 text-brand-700" aria-hidden="true">
                                       <Mail className="h-4 w-4" />
                                     </div>
                                     <div className="min-w-0 flex-1 text-left">
@@ -1310,7 +1286,7 @@ export default function PassportPhotoPreviewPage() {
                         ) : (
                           /* Paid State Receipt */
                           <div className="space-y-4">
-                            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-6 text-center">
+                            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-6 text-center">
                               <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-emerald-600 text-white shadow-soft" aria-hidden="true">
                                 <Check className="h-7 w-7 stroke-[3]" />
                               </div>
@@ -1331,7 +1307,7 @@ export default function PassportPhotoPreviewPage() {
                               <span>Go to Download Studio &rarr;</span>
                             </Link>
 
-                            <div className="flex items-center justify-center gap-2 rounded-2xl border border-ink-200 bg-ink-50 p-3 text-center text-sm text-ink-600">
+                            <div className="flex items-center justify-center gap-2 rounded-xl border border-ink-200 bg-ink-50 p-3 text-center text-sm text-ink-600">
                               <Mail className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                               <span>Need assistance? 24/7 Support: <a href={`mailto:${SUPPORT_EMAIL}`} className="font-bold text-ink-950 underline decoration-brand-300 underline-offset-2 hover:text-brand-700">{SUPPORT_EMAIL}</a></span>
                             </div>
@@ -1386,7 +1362,7 @@ export default function PassportPhotoPreviewPage() {
                       </span>
                     </div>
                     <div className="mt-1 flex items-baseline gap-1.5">
-                      <span className="font-display text-xl font-extrabold leading-none tracking-tight text-ink-950">
+                      <span className="text-xl font-extrabold leading-none tracking-tight text-ink-950">
                         {selectedPlan === "expert_edit"
                           ? expertPricing.amountFormatted
                           : standardPricing.amountFormatted}
@@ -1433,7 +1409,7 @@ export default function PassportPhotoPreviewPage() {
               aria-labelledby="email-modal-title"
             >
               <div
-                className="relative max-h-[92dvh] w-full overflow-hidden overflow-y-auto rounded-t-3xl border-t border-ink-200 bg-white shadow-2xl sm:max-w-md sm:rounded-3xl sm:border"
+                className="relative max-h-[92dvh] w-full overflow-hidden overflow-y-auto rounded-t-2xl border-t border-ink-200 bg-white shadow-2xl sm:max-w-md sm:rounded-2xl sm:border"
                 onClick={(e) => e.stopPropagation()}
               >
                 {/* Close Button */}
@@ -1463,14 +1439,14 @@ export default function PassportPhotoPreviewPage() {
                   </div>
 
                   {/* Plan Pill */}
-                  <div className="my-5 flex items-center justify-between gap-3 rounded-2xl border border-ink-200 bg-ink-50 p-3.5">
+                  <div className="my-5 flex items-center justify-between gap-3 rounded-xl border border-ink-200 bg-ink-50 p-3.5">
                     <div className="flex items-center gap-2">
                       <span className="text-sm" aria-hidden="true">{flag}</span>
                       <span className="text-sm font-bold text-ink-800">
                         {selectedPlan === "expert_edit" ? "Premium Pack (Expert Review)" : "Standard Pack (AI Verified)"}
                       </span>
                     </div>
-                    <span className="rounded-lg border border-ink-200 bg-white px-2 py-0.5 font-display text-sm font-extrabold text-ink-950">
+                    <span className="rounded-lg border border-ink-200 bg-white px-2 py-0.5 text-sm font-extrabold text-ink-950">
                       {selectedPlan === "expert_edit" ? expertPricing.amountFormatted : standardPricing.amountFormatted}
                     </span>
                   </div>
@@ -1552,7 +1528,7 @@ export default function PassportPhotoPreviewPage() {
               aria-modal="true"
             >
               <div
-                className="relative max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-ink-200 bg-white p-5 text-center shadow-2xl sm:p-7"
+                className="relative max-h-[92dvh] w-full max-w-2xl overflow-y-auto rounded-2xl border border-ink-200 bg-white p-5 text-center shadow-2xl sm:p-7"
                 onClick={(e) => e.stopPropagation()}
               >
                 <button
@@ -1570,7 +1546,7 @@ export default function PassportPhotoPreviewPage() {
                   </h3>
                 </div>
 
-                <div className="flex items-center justify-center overflow-hidden rounded-2xl border border-ink-200 bg-ink-50 p-3 sm:p-6">
+                <div className="flex items-center justify-center overflow-hidden rounded-xl border border-ink-200 bg-ink-50 p-3 sm:p-6">
                   {/* Clean preview image with no dark overlays */}
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -1615,7 +1591,7 @@ export default function PassportPhotoPreviewPage() {
               aria-modal="true"
             >
               <div
-                className="relative flex h-[94dvh] max-h-[94dvh] w-full max-w-full flex-col overflow-hidden rounded-t-3xl border-t border-ink-200 bg-white shadow-2xl transition-all duration-200 sm:h-auto sm:max-h-[88vh] sm:max-w-xl sm:rounded-3xl sm:border md:max-w-2xl lg:max-w-4xl xl:max-w-5xl"
+                className="relative flex h-[94dvh] max-h-[94dvh] w-full max-w-full flex-col overflow-hidden rounded-t-2xl border-t border-ink-200 bg-white shadow-2xl transition-all duration-200 sm:h-auto sm:max-h-[88vh] sm:max-w-xl sm:rounded-2xl sm:border md:max-w-2xl lg:max-w-4xl xl:max-w-5xl"
                 onClick={(e) => e.stopPropagation()}
               >
                 {/* Header */}
@@ -1646,7 +1622,7 @@ export default function PassportPhotoPreviewPage() {
                 {/* Modal Body */}
                 <div className="grow space-y-4 overflow-y-auto bg-ink-50 p-4 sm:space-y-5 sm:p-7">
                   {/* Banner */}
-                  <div className="flex items-start gap-3 rounded-2xl border border-brand-100 bg-brand-50 p-3.5 text-sm font-medium text-brand-900 sm:items-center">
+                  <div className="flex items-start gap-3 rounded-xl border border-brand-100 bg-brand-50 p-3.5 text-sm font-medium text-brand-900 sm:items-center">
                     <div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white text-brand-600 ring-1 ring-brand-100 sm:mt-0" aria-hidden="true">
                       <Shield className="h-4 w-4" />
                     </div>

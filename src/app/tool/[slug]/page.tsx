@@ -98,7 +98,7 @@ function GuideCard({ guide }: { guide: ToolSummary }) {
       <span className="icon-tile h-10 w-10 rounded-xl" aria-hidden="true">
         <BookOpen className="h-4 w-4" />
       </span>
-      <span className="mt-5 block font-display text-lg font-extrabold leading-snug tracking-tight text-ink-950 transition-colors group-hover:text-brand-700">
+      <span className="mt-5 block text-lg font-bold leading-snug text-ink-950 transition-colors group-hover:text-brand-700">
         {guide.title}
       </span>
       <span className="mt-2 block text-sm leading-relaxed text-ink-600 line-clamp-2">
@@ -219,10 +219,10 @@ export default async function ToolGuidePage({ params }: PageProps) {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         <section
-          className="relative overflow-hidden border-b border-ink-100"
+          className="border-b border-ink-200 bg-ink-50"
           aria-label="Guide overview"
         >
-          <div className="container-narrow relative pb-12 pt-8 sm:pb-16 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             <nav
               className="text-xs text-ink-500 sm:text-sm"
               aria-label="Breadcrumb"
@@ -255,14 +255,14 @@ export default async function ToolGuidePage({ params }: PageProps) {
               </p>
 
               <h1 className="display-2 mt-5 text-ink-950">{tool.title}</h1>
-              <p className="lead mt-5 max-w-3xl">{tool.intro}</p>
+              <p className="lead mt-3 max-w-3xl">{tool.intro}</p>
 
               {(tool.lastVerified ||
                 countryName ||
                 tool.sources.length > 0) && (
                 <ul className="m-0 mt-7 flex list-none flex-wrap gap-2 p-0 text-xs text-ink-700 sm:text-sm">
                   {tool.lastVerified && (
-                    <li className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-3.5 py-1.5">
+                    <li className="inline-flex items-center gap-2 rounded-lg border border-ink-200 bg-white px-3 py-2">
                       <CalendarCheck
                         className="h-4 w-4 text-brand-600"
                         aria-hidden="true"
@@ -279,7 +279,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
                     </li>
                   )}
                   {countryName && (
-                    <li className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-3.5 py-1.5 font-semibold text-ink-950">
+                    <li className="inline-flex items-center gap-2 rounded-lg border border-ink-200 bg-white px-3 py-2 font-semibold text-ink-950">
                       <Globe
                         className="h-4 w-4 text-brand-600"
                         aria-hidden="true"
@@ -288,7 +288,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
                     </li>
                   )}
                   {tool.sources.length > 0 && (
-                    <li className="inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white px-3.5 py-1.5">
+                    <li className="inline-flex items-center gap-2 rounded-lg border border-ink-200 bg-white px-3 py-2">
                       <ShieldCheck
                         className="h-4 w-4 text-brand-600"
                         aria-hidden="true"
@@ -314,46 +314,36 @@ export default async function ToolGuidePage({ params }: PageProps) {
 
         {tool.studio && (
           <section
-            className="relative border-b border-ink-100 bg-ink-50 section-padding"
+            className="border-b border-ink-200 section-padding"
             id="studio"
             aria-label="Photo maker"
           >
             <div className="container-narrow">
-              <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
-                <div className="lg:col-span-5 lg:pt-6">
+              <div className="mx-auto max-w-4xl">
+                <div className="mx-auto mb-7 max-w-2xl text-center">
                   <span className="eyebrow">Photo studio</span>
-                  <h2 className="display-2 mt-4 text-ink-950">
+                  <h2 className="display-2 mt-3 text-ink-950">
                     Upload your photo
                   </h2>
-                  <p className="lead mt-4">
+                  <p className="lead mt-3">
                     Pick the country and document, then upload a recent photo.
                     You see the result before you pay.
                   </p>
-                  <ul className="m-0 mt-8 list-none space-y-4 p-0 text-sm text-ink-700 sm:text-base">
-                    {[
-                      "Preview the finished photo before you pay",
-                      "Digital file plus a 6×4″ print sheet",
-                      "Your upload is used only to make your photo",
-                    ].map((item) => (
-                      <li key={item} className="flex items-start gap-3">
-                        <span
-                          className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-700"
-                          aria-hidden="true"
-                        >
-                          <Check className="h-3 w-3" strokeWidth={3} />
-                        </span>
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
                 </div>
-                <div className="lg:col-span-7">
-                  <PhotoMakerStudio defaultCountryCode={tool.countryCode} />
-                  <OfficialPhotoNotice
-                    countryName={countryName}
-                    className="mt-5 bg-white"
-                  />
-                </div>
+                <PhotoMakerStudio defaultCountryCode={tool.countryCode} />
+                <ul className="m-0 mt-5 flex list-none flex-col gap-2 p-0 text-sm font-medium text-ink-800 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6">
+                  {[
+                    "Preview the finished photo before you pay",
+                    "Digital file plus a 6×4″ print sheet",
+                    "Your upload is used only to make your photo",
+                  ].map((item) => (
+                    <li key={item} className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+                <OfficialPhotoNotice countryName={countryName} className="mt-5" />
               </div>
             </div>
           </section>
@@ -370,17 +360,17 @@ export default async function ToolGuidePage({ params }: PageProps) {
 
                 {!tool.studio && tool.makerCta && (
                   <aside
-                    className="relative mt-14 overflow-hidden rounded-[1.5rem] border border-brand-100 bg-brand-50 p-7 sm:p-9"
+                    className="mt-12 rounded-2xl border border-brand-200 bg-brand-50 p-6 sm:p-8"
                     aria-label="Make your photo online"
                   >
                     <div className="relative">
                       <span
-                        className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white"
+                        className="flex h-12 w-12 items-center justify-center rounded-xl border border-brand-200 bg-brand-50 text-brand-600"
                         aria-hidden="true"
                       >
                         <Camera className="h-5 w-5" />
                       </span>
-                      <h2 className="mt-5 text-2xl font-extrabold text-ink-950 sm:text-3xl">
+                      <h2 className="mt-5 text-2xl font-bold text-ink-950 sm:text-3xl">
                         Make your photo online
                       </h2>
                       <p className="mt-2 max-w-lg text-sm leading-relaxed text-ink-700 sm:text-base">
@@ -416,7 +406,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
                   >
                     <h2
                       id="sources-heading"
-                      className="flex scroll-mt-28 items-center gap-2.5 text-xl font-extrabold text-ink-950"
+                      className="flex scroll-mt-28 items-center gap-2.5 text-xl font-bold text-ink-950"
                     >
                       <ShieldCheck
                         className="h-5 w-5 text-brand-600"
@@ -456,7 +446,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
               <aside className="hidden lg:block" aria-label="Guide shortcuts">
                 <div className="sticky top-28 space-y-5">
                   {showMakerCta && (
-                    <div className="relative overflow-hidden rounded-[1.5rem] bg-ink-950 p-7 text-white shadow-lift">
+                    <div className="rounded-2xl bg-ink-950 p-6 text-white">
                       <div className="relative">
                         <span
                           className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-400/30"
@@ -464,7 +454,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
                         >
                           <Camera className="h-5 w-5" />
                         </span>
-                        <p className="mt-5 font-display text-xl font-extrabold leading-snug tracking-tight text-white">
+                        <p className="mt-5 text-xl font-bold leading-snug text-white">
                           Make your photo online
                         </p>
                         <p className="mt-2 text-sm leading-relaxed text-ink-300">
@@ -501,10 +491,10 @@ export default async function ToolGuidePage({ params }: PageProps) {
                   )}
 
                   <nav className="surface p-6" aria-label="More guides">
-                    <p className="text-xs font-bold uppercase tracking-[0.14em] text-ink-500">
+                    <p className="text-xs font-bold uppercase tracking-wider text-ink-500">
                       Part of
                     </p>
-                    <p className="mt-2 flex items-center gap-2 font-display text-base font-extrabold text-ink-950">
+                    <p className="mt-2 flex items-center gap-2 text-base font-bold text-ink-950">
                       <BookOpen
                         className="h-4 w-4 text-brand-600"
                         aria-hidden="true"
@@ -550,7 +540,7 @@ export default async function ToolGuidePage({ params }: PageProps) {
 
         {relatedGuides.length > 0 && (
           <section
-            className="border-t border-ink-100 bg-ink-50 section-padding"
+            className="border-t border-ink-200 bg-ink-50 section-padding"
             aria-labelledby="related-heading"
           >
             <div className="container-narrow">

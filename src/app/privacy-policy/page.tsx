@@ -82,7 +82,7 @@ function PageToc({ items }: { items: TocItem[] }) {
 
       {/* Desktop: sticky sidebar */}
       <nav aria-label="On this page" className="hidden lg:sticky lg:top-24 lg:block">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-500">On this page</p>
+        <p className="mb-3 text-xs font-bold uppercase tracking-wider text-ink-500">On this page</p>
         <div className="border-l border-ink-200">
           {links(
             "-ml-px block border-l-2 border-transparent py-2 pl-4 pr-2 text-sm font-medium leading-snug text-ink-600 transition-colors hover:border-brand-600 hover:text-ink-950"
@@ -124,9 +124,9 @@ export default function PrivacyPolicyPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Header */}
-        <section className="relative overflow-hidden border-b border-ink-100" aria-label="Privacy Policy header">
+        <section className="border-b border-ink-200 bg-ink-50" aria-label="Privacy Policy header">
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -150,7 +150,7 @@ export default function PrivacyPolicyPage() {
                 LEGAL &amp; COMPLIANCE
               </span>
 
-              <h1 className="display-1 mt-5 text-ink-950">
+              <h1 className="display-1 mt-3 text-ink-950">
                 Privacy Policy
               </h1>
               <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-medium text-ink-600">
@@ -191,7 +191,7 @@ export default function PrivacyPolicyPage() {
               <div className="divide-y divide-ink-100 [&>section]:py-10 [&>section:first-child]:pt-0">
                 {/* 1. Introduction */}
                 <section aria-labelledby="section-intro" className="space-y-4">
-                  <h2 id="section-intro" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-intro" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     1. Introduction &amp; Scope
                   </h2>
                   <p>
@@ -207,7 +207,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 2. Information We Collect */}
                 <section aria-labelledby="section-collection" className="space-y-4">
-                  <h2 id="section-collection" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-collection" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     2. Information We Collect
                   </h2>
                   <p>
@@ -231,22 +231,22 @@ export default function PrivacyPolicyPage() {
 
                 {/* 3. Purpose and Legal Basis for Processing */}
                 <section aria-labelledby="section-basis" className="space-y-4">
-                  <h2 id="section-basis" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-basis" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     3. Purpose and Legal Basis for Processing
                   </h2>
                   <p>
                     Where the GDPR applies, we process your personal data under the following legal bases set out in Article 6:
                   </p>
                   <div className="space-y-3">
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Performance of a Contract (Article 6(1)(b)):</strong>
                       <span className="text-sm text-ink-600 sm:text-base">Processing uploaded images to generate compliant digital passport photos and 6×4″ printable sheets requested by you, taking payment, and emailing your files and invoice.</span>
                     </div>
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Legitimate Interests (Article 6(1)(f)):</strong>
                       <span className="text-sm text-ink-600 sm:text-base">Responding to customer inquiries, preventing abuse and fraud, ensuring server security, understanding how the website is used, and maintaining website stability.</span>
                     </div>
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Legal Obligation (Article 6(1)(c)):</strong>
                       <span className="text-sm text-ink-600 sm:text-base">Retaining financial transaction records and invoices for statutory accounting and tax compliance where applicable.</span>
                     </div>
@@ -255,7 +255,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 4. Cookies and Client Storage */}
                 <section aria-labelledby="section-cookies" className="space-y-4">
-                  <h2 id="section-cookies" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-cookies" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     4. Cookies, Local Storage and Analytics
                   </h2>
                   <p>
@@ -276,7 +276,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 5. Payment Processing */}
                 <section aria-labelledby="section-payment" className="space-y-4">
-                  <h2 id="section-payment" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-payment" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     5. Payment Processing
                   </h2>
                   <p>
@@ -286,7 +286,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 6. Data Retention & Deletion */}
                 <section aria-labelledby="section-retention" className="space-y-4">
-                  <h2 id="section-retention" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-retention" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     6. Data Retention and Deletion
                   </h2>
                   <p>
@@ -302,7 +302,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 7. Third-Party Services & International Transfers */}
                 <section aria-labelledby="section-transfers" className="space-y-4">
-                  <h2 id="section-transfers" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-transfers" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     7. Third-Party Service Providers &amp; Data Transfers
                   </h2>
                   <p>
@@ -315,7 +315,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 8. Children's Privacy */}
                 <section aria-labelledby="section-children" className="space-y-4">
-                  <h2 id="section-children" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-children" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     8. Children&rsquo;s Privacy
                   </h2>
                   <p>
@@ -325,7 +325,7 @@ export default function PrivacyPolicyPage() {
 
                 {/* 9. Your Privacy Rights */}
                 <section aria-labelledby="section-rights" className="space-y-4">
-                  <h2 id="section-rights" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="section-rights" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     9. Your Privacy Rights
                   </h2>
                   <p>
@@ -344,9 +344,9 @@ export default function PrivacyPolicyPage() {
               </div>
 
               {/* 10. Contact Us & Exercising Rights */}
-              <section aria-labelledby="section-contact" className="relative mt-6 overflow-hidden rounded-3xl bg-ink-950 p-7 text-white sm:p-10">
+              <section aria-labelledby="section-contact" className="mt-6 rounded-2xl bg-ink-950 p-6 text-white sm:p-8">
                 <div className="relative space-y-4">
-                  <h2 id="section-contact" className="scroll-mt-24 text-xl font-extrabold text-white sm:text-2xl">
+                  <h2 id="section-contact" className="scroll-mt-24 text-xl font-bold text-white sm:text-2xl">
                     10. Contact &amp; Privacy Requests
                   </h2>
                   <p className="max-w-2xl text-sm leading-relaxed text-ink-300 sm:text-base">

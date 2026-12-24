@@ -255,21 +255,21 @@ export default function ThankYouDownloadPage() {
                 </span>
               )}
 
-              <h1 id="thankyou-heading" className="mt-6 text-3xl font-extrabold tracking-tight text-ink-950 sm:text-4xl">
+              <h1 id="thankyou-heading" className="mt-6 text-3xl text-ink-950 sm:text-4xl">
                 {paymentState?.status === "failed"
                   ? "We couldn’t confirm your payment"
                   : paymentState?.status === "pending"
                     ? "Confirming your payment"
                     : "Thank you! Your photo is ready"}
               </h1>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-600 sm:text-base">
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-ink-700 sm:text-base">
                 Sized and checked against the published <strong className="text-ink-950">{countryName}</strong> {flag}{" "}
                 passport &amp; visa photo rules.
               </p>
             </div>
 
             {paymentState?.status === "pending" && (
-              <div className="mt-6 flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950" role="status">
+              <div className="mt-6 flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950" role="status">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
                 <p>
                   Your payment is still being confirmed. This usually takes a moment, so refresh this page shortly. Your
@@ -279,7 +279,7 @@ export default function ThankYouDownloadPage() {
             )}
 
             {paymentState?.status === "failed" && (
-              <div className="mt-6 flex items-start gap-3 rounded-2xl border border-red-200 bg-red-50 p-4 text-sm text-red-900" role="alert">
+              <div className="mt-6 flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-900" role="alert">
                 <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-red-700" aria-hidden="true" />
                 <p>
                   We couldn’t confirm this payment. If you were charged,{" "}
@@ -298,24 +298,24 @@ export default function ThankYouDownloadPage() {
             )}
 
             {/* Order summary */}
-            <dl className="mt-7 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-ink-200 bg-ink-200 text-left sm:grid-cols-4">
+            <dl className="mt-7 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-ink-200 bg-ink-200 text-left sm:grid-cols-4">
               <div className="bg-white p-4">
-                <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-500">Country</dt>
+                <dt className="text-[11px] font-bold uppercase tracking-wider text-ink-500">Country</dt>
                 <dd className="mt-1 flex items-center gap-1.5 truncate text-sm font-bold text-ink-950">
                   <span aria-hidden="true">{flag}</span>
                   <span className="truncate">{countryName}</span>
                 </dd>
               </div>
               <div className="bg-white p-4">
-                <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-500">Photo size</dt>
+                <dt className="text-[11px] font-bold uppercase tracking-wider text-ink-500">Photo size</dt>
                 <dd className="mt-1 font-mono text-sm font-bold text-ink-950">{dimensions} px</dd>
               </div>
               <div className="bg-white p-4">
-                <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-500">Plan</dt>
+                <dt className="text-[11px] font-bold uppercase tracking-wider text-ink-500">Plan</dt>
                 <dd className="mt-1 truncate text-sm font-bold text-ink-950">{getPlanPricing(activePlanType).title}</dd>
               </div>
               <div className="bg-white p-4">
-                <dt className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-500">Payment ID</dt>
+                <dt className="text-[11px] font-bold uppercase tracking-wider text-ink-500">Payment ID</dt>
                 <dd className="mt-1 truncate font-mono text-sm font-semibold text-ink-950" title={paymentId || undefined}>
                   {paymentId || "—"}
                 </dd>
@@ -323,7 +323,7 @@ export default function ThankYouDownloadPage() {
             </dl>
 
             {/* Email Callout */}
-            <div className="mt-4 flex items-center gap-3 rounded-2xl border border-ink-200 bg-ink-50 px-4 py-3 text-sm text-ink-700">
+            <div className="mt-4 flex items-center gap-3 rounded-xl border border-ink-200 bg-ink-50 px-4 py-3 text-sm text-ink-700">
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-brand-100 text-brand-700" aria-hidden="true">
                 <Mail className="h-4 w-4" />
               </span>
@@ -335,7 +335,7 @@ export default function ThankYouDownloadPage() {
 
             {/* Expert Review Notification Banner (if expert_edit plan) */}
             {activePlanType === "expert_edit" && (
-              <div className="mt-4 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950 sm:p-5">
+              <div className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950 sm:p-5">
                 <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                   <p className="flex items-center gap-2 font-bold text-amber-950">
                     <Sparkles className="h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
@@ -360,7 +360,7 @@ export default function ThankYouDownloadPage() {
           {/* ========================================================================= */}
           <section className="surface p-4 shadow-soft sm:p-6" aria-label="Download your photo">
             {/* Studio Tab Switcher */}
-            <div className="mb-5 flex gap-1 rounded-2xl bg-ink-100 p-1.5">
+            <div className="mb-5 flex gap-1 rounded-xl bg-ink-100 p-1.5">
               <button
                 type="button"
                 onClick={() => setActiveTab("single")}
@@ -392,8 +392,8 @@ export default function ThankYouDownloadPage() {
             {/* Tab 1: Single High-Resolution Master Photo */}
             {activeTab === "single" && (
               <div className="grid items-center gap-6 md:grid-cols-2 md:gap-8 animate-fade-in">
-                <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-2xl border border-ink-200 bg-ink-50 p-5 text-center sm:p-8">
-                  <div className="relative inline-block overflow-hidden rounded-xl border-4 border-white bg-white shadow-lift">
+                <div className="relative flex flex-col items-center justify-center overflow-hidden rounded-xl border border-ink-200 bg-ink-50 p-5 text-center sm:p-8">
+                  <div className="relative inline-block overflow-hidden rounded-xl border-4 border-white bg-white shadow-soft ring-1 ring-ink-200">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={activeImageSource}
@@ -411,7 +411,7 @@ export default function ThankYouDownloadPage() {
 
                 {/* Single Download Action Button */}
                 <div>
-                  <h2 className="text-xl font-extrabold text-ink-950 sm:text-2xl">Download your photo</h2>
+                  <h2 className="text-xl text-ink-950 sm:text-2xl">Download your photo</h2>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600">
                     A high-resolution JPEG at the {countryName} photo size, ready to upload with an online application.
                     Need prints? Switch to the Print Sheet Studio tab.
@@ -457,7 +457,7 @@ export default function ThankYouDownloadPage() {
             {/* Tab 2: Interactive Print Sheet Studio (Pre-loaded with paid photo) */}
             {activeTab === "sheet" && (
               <div className="space-y-4 animate-fade-in">
-                <div className="flex flex-col gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex flex-col gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900 sm:flex-row sm:items-center sm:justify-between">
                   <div className="flex items-center gap-2.5">
                     <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700" aria-hidden="true">
                       <Check className="h-3.5 w-3.5" strokeWidth={3} />
@@ -470,7 +470,7 @@ export default function ThankYouDownloadPage() {
                 </div>
 
                 {/* Embedded Full-Featured Print Sheet Generator */}
-                <div className="overflow-hidden rounded-2xl border border-ink-200 bg-ink-50/60">
+                <div className="overflow-hidden rounded-xl border border-ink-200 bg-ink-50/60">
                   <PrintTemplateGenerator
                     initialImageUrl={activeImageSource}
                     initialPaperSize="4x6"

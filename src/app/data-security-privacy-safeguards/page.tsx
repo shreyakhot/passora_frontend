@@ -89,7 +89,7 @@ function PageToc({ items }: { items: TocItem[] }) {
 
       {/* Desktop: sticky sidebar */}
       <nav aria-label="On this page" className="hidden lg:sticky lg:top-24 lg:block">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-500">On this page</p>
+        <p className="mb-3 text-xs font-bold uppercase tracking-wider text-ink-500">On this page</p>
         <div className="border-l border-ink-200">
           {links(
             "-ml-px block border-l-2 border-transparent py-2 pl-4 pr-2 text-sm font-medium leading-snug text-ink-600 transition-colors hover:border-brand-600 hover:text-ink-950"
@@ -131,9 +131,9 @@ export default function DataSecurityPrivacySafeguardsPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-ink-100" aria-label="Data security and safeguards overview">
+        <section className="border-b border-ink-200 bg-ink-50" aria-label="Data security and safeguards overview">
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -157,10 +157,10 @@ export default function DataSecurityPrivacySafeguardsPage() {
                 PRIVACY-FIRST ARCHITECTURE
               </span>
 
-              <h1 className="display-1 mt-5 text-ink-950">
+              <h1 className="display-1 mt-3 text-ink-950">
                 Data Security &amp; Privacy Safeguards
               </h1>
-              <p className="lead mt-5 max-w-2xl">
+              <p className="lead mt-3 max-w-2xl">
                 {SITE_NAME} is built from the ground up to protect your personal photographs and privacy. This document outlines our actual technical safeguards, transmission security, and data handling practices.
               </p>
             </div>
@@ -186,28 +186,28 @@ export default function DataSecurityPrivacySafeguardsPage() {
             {/* Content Article */}
             <article className="min-w-0 max-w-[72ch] text-base leading-relaxed text-ink-600 sm:text-[1.0625rem]">
               {/* Summary Box */}
-              <div className="relative overflow-hidden rounded-3xl border border-brand-200 bg-brand-50 p-6 sm:p-8">
+              <div className="rounded-2xl border border-brand-200 bg-brand-50 p-6 sm:p-8">
                 <div className="relative">
-                  <h2 className="flex items-center gap-3 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 className="flex items-center gap-3 text-xl font-bold text-ink-950 sm:text-2xl">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white" aria-hidden="true">
                       <ShieldCheck className="h-5 w-5" />
                     </span>
                     <span>Core Security Principles</span>
                   </h2>
                   <div className="mt-5 grid gap-3 text-sm font-medium text-ink-800 sm:grid-cols-2">
-                    <div className="flex items-start gap-2.5 rounded-2xl border border-brand-100 bg-white p-4">
+                    <div className="flex items-start gap-2.5 rounded-xl border border-brand-100 bg-white p-4">
                       <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                       <span>No facial-recognition database or biometric profiling</span>
                     </div>
-                    <div className="flex items-start gap-2.5 rounded-2xl border border-brand-100 bg-white p-4">
+                    <div className="flex items-start gap-2.5 rounded-xl border border-brand-100 bg-white p-4">
                       <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                       <span>Client-side in-browser image optimization</span>
                     </div>
-                    <div className="flex items-start gap-2.5 rounded-2xl border border-brand-100 bg-white p-4">
+                    <div className="flex items-start gap-2.5 rounded-xl border border-brand-100 bg-white p-4">
                       <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                       <span>End-to-end TLS 1.3 encrypted data transmission</span>
                     </div>
-                    <div className="flex items-start gap-2.5 rounded-2xl border border-brand-100 bg-white p-4">
+                    <div className="flex items-start gap-2.5 rounded-xl border border-brand-100 bg-white p-4">
                       <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                       <span>No user account creation required</span>
                     </div>
@@ -222,7 +222,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <EyeOff className="h-5 w-5" />
                     </span>
-                    <h2 id="client-side-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="client-side-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       1. In-Browser Image Processing
                     </h2>
                   </div>
@@ -240,7 +240,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <Lock className="h-5 w-5" />
                     </span>
-                    <h2 id="encryption-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="encryption-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       2. Encrypted Transmission (TLS 1.3 / HTTPS)
                     </h2>
                   </div>
@@ -258,7 +258,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <Trash2 className="h-5 w-5" />
                     </span>
-                    <h2 id="retention-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="retention-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       3. Limited Storage &amp; Expiring Download Links
                     </h2>
                   </div>
@@ -278,7 +278,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <KeyRound className="h-5 w-5" />
                     </span>
-                    <h2 id="isolation-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="isolation-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       4. Server-Side Security Isolation
                     </h2>
                   </div>
@@ -296,7 +296,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <CreditCard className="h-5 w-5" />
                     </span>
-                    <h2 id="payment-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="payment-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       5. Payment Processing Security
                     </h2>
                   </div>
@@ -314,7 +314,7 @@ export default function DataSecurityPrivacySafeguardsPage() {
                     <span className="icon-tile" aria-hidden="true">
                       <UserCheck className="h-5 w-5" />
                     </span>
-                    <h2 id="rights-heading" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="rights-heading" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       6. User Privacy Rights &amp; Client Storage Control
                     </h2>
                   </div>
@@ -328,9 +328,9 @@ export default function DataSecurityPrivacySafeguardsPage() {
               </div>
 
               {/* 7. Incident Response & Security Contact */}
-              <section aria-labelledby="contact-sec-heading" className="relative mt-6 overflow-hidden rounded-3xl bg-ink-950 p-7 text-white sm:p-10">
+              <section aria-labelledby="contact-sec-heading" className="mt-6 rounded-2xl bg-ink-950 p-6 text-white sm:p-8">
                 <div className="relative space-y-4">
-                  <h2 id="contact-sec-heading" className="scroll-mt-24 text-xl font-extrabold text-white sm:text-2xl">
+                  <h2 id="contact-sec-heading" className="scroll-mt-24 text-xl font-bold text-white sm:text-2xl">
                     Security Contacts &amp; Inquiries
                   </h2>
                   <p className="max-w-2xl text-sm leading-relaxed text-ink-300 sm:text-base">

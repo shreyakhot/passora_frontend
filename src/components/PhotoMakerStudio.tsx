@@ -500,33 +500,15 @@ export default function PhotoMakerStudio({
         </div>
       )}
 
-      <div className="overflow-hidden rounded-3xl border border-ink-200 bg-white shadow-lift">
-        {/* Studio header */}
-        <div className="flex items-center justify-between gap-3 border-b border-ink-100 bg-ink-50/70 px-5 py-3 sm:px-6">
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-          </div>
-          <p className="flex items-center gap-1.5 text-xs font-semibold text-ink-500">
-            <Zap className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />
-            Photo studio · ~10 seconds
-          </p>
-        </div>
-
-        <div className="space-y-6 p-5 sm:p-7">
+      <div className="space-y-5">
+        {/* Country card (no overflow clipping: the country list opens over the next card) */}
+        <div className="relative z-10 rounded-2xl border border-ink-200 bg-white p-5 shadow-soft sm:p-6">
           {/* STEP 1 — Country Selector */}
           <div>
             <label
               htmlFor="country-search-trigger"
-              className="mb-2.5 flex items-center gap-2 text-sm font-bold text-ink-950"
+              className="mb-2 block text-sm font-bold text-ink-950"
             >
-              <span
-                className="flex h-6 w-6 items-center justify-center rounded-full bg-ink-950 text-[11px] font-bold text-white"
-                aria-hidden="true"
-              >
-                1
-              </span>
               Choose your country
             </label>
 
@@ -540,10 +522,10 @@ export default function PhotoMakerStudio({
                     ? setIsCountryOpen(false)
                     : openCountryDropdown()
                 }
-                className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5 text-left transition-all focus-ring disabled:cursor-not-allowed disabled:opacity-60 ${
+                className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border bg-white px-4 py-3 text-left transition-all focus-ring disabled:cursor-not-allowed disabled:opacity-60 ${
                   isCountryOpen
-                    ? "border-brand-500 ring-4 ring-brand-500/15"
-                    : "border-ink-200 hover:border-brand-300"
+                    ? "border-brand-600 ring-2 ring-brand-500/20"
+                    : "border-ink-300 hover:border-brand-600"
                 }`}
                 aria-haspopup="listbox"
                 aria-expanded={isCountryOpen}
@@ -552,7 +534,7 @@ export default function PhotoMakerStudio({
               >
                 <span className="flex min-w-0 items-center gap-3">
                   <span
-                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-ink-50 text-2xl leading-none"
+                    className="shrink-0 text-2xl leading-none"
                     aria-hidden="true"
                   >
                     {countryFlag(selectedCountry.country_code)}
@@ -578,7 +560,7 @@ export default function PhotoMakerStudio({
               {isCountryOpen && (
                 <div
                   id="country-listbox"
-                  className="absolute z-30 mt-2 flex w-full flex-col overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-lift animate-fade-in"
+                  className="absolute z-30 mt-2 flex w-full flex-col overflow-hidden rounded-xl border border-ink-200 bg-white shadow-lift animate-fade-in"
                   role="listbox"
                   aria-label="Supported countries and dimensions"
                 >
@@ -621,7 +603,7 @@ export default function PhotoMakerStudio({
                             aria-selected={active}
                             id={`country-opt-${optionId}`}
                             onClick={() => selectCountry(optionId)}
-                            className={`flex w-full cursor-pointer items-center justify-between gap-2 rounded-xl px-3 py-2.5 text-left text-sm transition-colors ${
+                            className={`flex w-full cursor-pointer items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-sm transition-colors ${
                               active
                                 ? "bg-brand-50 font-bold text-brand-800"
                                 : "font-medium text-ink-800 hover:bg-ink-50"
@@ -656,9 +638,9 @@ export default function PhotoMakerStudio({
               )}
             </div>
 
-            <p className="mt-2 flex items-center gap-1.5 text-xs font-medium text-ink-500">
+            <p className="mt-2.5 flex items-center gap-1.5 text-xs font-medium text-ink-700">
               <Globe
-                className="h-3.5 w-3.5 shrink-0 text-ink-400"
+                className="h-3.5 w-3.5 shrink-0 text-ink-500"
                 aria-hidden="true"
               />
               <span>
@@ -675,7 +657,7 @@ export default function PhotoMakerStudio({
             )}
 
             {cropOnlyAvailable && (
-              <div className="mt-3 rounded-2xl border border-ink-200 bg-ink-50/60 p-4">
+              <div className="mt-3 rounded-xl border border-ink-200 bg-ink-50 p-4">
                 <label className="flex cursor-pointer items-start gap-3">
                   <input
                     type="checkbox"
@@ -703,28 +685,25 @@ export default function PhotoMakerStudio({
               </div>
             )}
           </div>
+        </div>
 
+        {/* Upload card */}
+        <div className="space-y-6 rounded-2xl border border-ink-200 bg-white p-5 shadow-soft sm:p-6">
           {/* STEP 2 — Upload */}
           <div>
             <label
               htmlFor="photo-file-input"
-              className="mb-2.5 flex items-center gap-2 text-sm font-bold text-ink-950"
+              className="mb-2 block text-sm font-bold text-ink-950"
             >
-              <span
-                className="flex h-6 w-6 items-center justify-center rounded-full bg-ink-950 text-[11px] font-bold text-white"
-                aria-hidden="true"
-              >
-                2
-              </span>
               Upload or take your photo
             </label>
 
             {!preview ? (
               <div
-                className={`group relative cursor-pointer overflow-hidden rounded-2xl border-2 border-dashed p-6 text-center transition-all sm:p-10 ${
+                className={`group relative cursor-pointer overflow-hidden rounded-2xl border-2 border-dashed p-8 text-center transition-colors sm:p-10 ${
                   isDragging
                     ? "border-brand-500 bg-brand-50"
-                    : "border-ink-200 bg-ink-50/60 hover:border-brand-400 hover:bg-brand-50/50"
+                    : "border-ink-300 bg-ink-50 hover:border-brand-600 hover:bg-brand-50/40"
                 }`}
                 onDragOver={onDragOver}
                 onDragLeave={onDragLeave}
@@ -741,18 +720,18 @@ export default function PhotoMakerStudio({
                 aria-label="Upload photo area. Drag and drop a photo or press enter to browse files."
               >
                 <div
-                  className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white transition-transform group-hover:-translate-y-0.5 sm:h-16 sm:w-16"
+                  className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border border-ink-200 bg-white text-brand-600 shadow-soft"
                   aria-hidden="true"
                 >
                   <ImagePlus className="h-7 w-7" />
                 </div>
-                <p className="font-display text-base font-extrabold text-ink-950 sm:text-lg">
+                <p className="text-base font-bold text-ink-950 sm:text-lg">
                   Drop your photo here, or{" "}
-                  <span className="text-brand-600 underline decoration-brand-300 decoration-2 underline-offset-4">
+                  <span className="text-brand-600">
                     browse
                   </span>
                 </p>
-                <p className="mt-1.5 text-xs font-medium text-ink-500 sm:text-sm">
+                <p className="mt-1.5 text-xs text-ink-700 sm:text-sm">
                   JPEG, PNG or WebP · up to 20 MB · tap to use your camera on
                   mobile
                 </p>
@@ -832,8 +811,8 @@ export default function PhotoMakerStudio({
           )}
 
           {/* Quick tips */}
-          <div className="rounded-2xl bg-ink-50 p-4">
-            <p className="mb-2.5 text-xs font-bold uppercase tracking-wider text-ink-500">
+          <div className="border-t border-ink-100 pt-5">
+            <p className="mb-2.5 text-xs font-bold text-ink-950">
               Quick tips
             </p>
             <ul className="m-0 grid list-none grid-cols-1 gap-2 p-0 text-xs text-ink-700 sm:grid-cols-2 sm:text-sm">
@@ -846,12 +825,10 @@ export default function PhotoMakerStudio({
                   : "Plain background (we clean it up)",
               ].map((tip) => (
                 <li key={tip} className="flex items-start gap-2">
-                  <span
-                    className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-brand-600 text-white"
+                  <Check
+                    className="mt-0.5 h-4 w-4 shrink-0 text-brand-600"
                     aria-hidden="true"
-                  >
-                    <Check className="h-2.5 w-2.5" strokeWidth={3} />
-                  </span>
+                  />
                   <span>{tip}</span>
                 </li>
               ))}
@@ -869,7 +846,7 @@ export default function PhotoMakerStudio({
           aria-describedby="processing-modal-desc"
           className="fixed inset-0 z-50 flex items-center justify-center bg-ink-950/75 p-4 animate-fade-in"
         >
-          <div className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded-3xl border border-ink-200 bg-white p-6 text-center shadow-2xl sm:p-8">
+          <div className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded-2xl border border-ink-200 bg-white p-6 text-center shadow-2xl sm:p-8">
             {/* Screen reader live status announcement */}
             <div aria-live="polite" className="sr-only">
               Processing passport photo:{" "}
@@ -891,7 +868,7 @@ export default function PhotoMakerStudio({
 
             <h2
               id="processing-modal-title"
-              className="text-xl font-extrabold text-ink-950 sm:text-2xl"
+              className="text-xl text-ink-950 sm:text-2xl"
             >
               Making your photo
             </h2>
@@ -924,7 +901,7 @@ export default function PhotoMakerStudio({
             </div>
 
             {/* Progress Steps */}
-            <ol className="m-0 list-none space-y-2.5 rounded-2xl bg-ink-50 p-4 text-left text-xs sm:text-sm">
+            <ol className="m-0 list-none space-y-2.5 rounded-xl border border-ink-200 bg-ink-50 p-4 text-left text-xs sm:text-sm">
               {processingSteps.map((step, idx) => {
                 const isDone = processingProgress >= step.progress;
                 const isCurrent = processingStepIndex === idx;

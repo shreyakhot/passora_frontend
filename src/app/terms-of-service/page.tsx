@@ -91,7 +91,7 @@ function PageToc({ items }: { items: TocItem[] }) {
 
       {/* Desktop: sticky sidebar */}
       <nav aria-label="On this page" className="hidden lg:sticky lg:top-24 lg:block">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-500">On this page</p>
+        <p className="mb-3 text-xs font-bold uppercase tracking-wider text-ink-500">On this page</p>
         <div className="border-l border-ink-200">
           {links(
             "-ml-px block border-l-2 border-transparent py-2 pl-4 pr-2 text-sm font-medium leading-snug text-ink-600 transition-colors hover:border-brand-600 hover:text-ink-950"
@@ -136,9 +136,9 @@ export default function TermsOfServicePage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Header */}
-        <section className="relative overflow-hidden border-b border-ink-100" aria-label="Terms of Service header">
+        <section className="border-b border-ink-200 bg-ink-50" aria-label="Terms of Service header">
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -162,7 +162,7 @@ export default function TermsOfServicePage() {
                 LEGAL AGREEMENT
               </span>
 
-              <h1 className="display-1 mt-5 text-ink-950">
+              <h1 className="display-1 mt-3 text-ink-950">
                 Terms of Service
               </h1>
               <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-medium text-ink-600">
@@ -204,7 +204,7 @@ export default function TermsOfServicePage() {
               <div className="divide-y divide-ink-100 [&>section]:py-10 [&>section:first-child]:pt-0">
                 {/* 1. Acceptance */}
                 <section aria-labelledby="terms-acceptance" className="space-y-4">
-                  <h2 id="terms-acceptance" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-acceptance" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     1. Acceptance of Terms
                   </h2>
                   <p>
@@ -217,7 +217,7 @@ export default function TermsOfServicePage() {
 
                 {/* 2. Description of Service */}
                 <section aria-labelledby="terms-service" className="space-y-4">
-                  <h2 id="terms-service" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-service" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     2. Description of Service
                   </h2>
                   <p>
@@ -227,7 +227,7 @@ export default function TermsOfServicePage() {
 
                 {/* 3. User Responsibilities & Image Uploads */}
                 <section aria-labelledby="terms-user-resp" className="space-y-4">
-                  <h2 id="terms-user-resp" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-user-resp" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     3. User Responsibilities &amp; Content Rights
                   </h2>
                   <p>
@@ -251,7 +251,7 @@ export default function TermsOfServicePage() {
 
                 {/* 4. Prohibited Usage */}
                 <section aria-labelledby="terms-prohibited" className="space-y-4">
-                  <h2 id="terms-prohibited" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-prohibited" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     4. Permitted and Prohibited Uses
                   </h2>
                   <p>
@@ -267,7 +267,7 @@ export default function TermsOfServicePage() {
 
                 {/* 5. Pricing and Payments */}
                 <section aria-labelledby="terms-pricing" className="space-y-4">
-                  <h2 id="terms-pricing" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-pricing" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     5. Fees and Payment
                   </h2>
                   <p>
@@ -280,13 +280,13 @@ export default function TermsOfServicePage() {
 
                 {/* 6. Acceptance Disclaimer & Limitations */}
                 <section aria-labelledby="terms-disclaimer" className="space-y-4">
-                  <h2 id="terms-disclaimer" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-disclaimer" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     6. Service Functionality &amp; Government Acceptance Disclaimer
                   </h2>
                   <p>
                     {SITE_DISCLAIMER} {SITE_NAME} is a technical photo formatting utility and does not process, submit, or decide any passport, visa, or ID application.
                   </p>
-                  <div className="flex items-start gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm font-medium text-amber-950 sm:text-base">
+                  <div className="flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-5 text-sm font-medium text-amber-950 sm:text-base">
                     <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden="true" />
                     <p>
                       <strong>Important Notice:</strong> While {SITE_NAME} algorithms adjust your photo to official dimensional specifications (photo size, head size, eye level, top clearance), final acceptance of any passport or visa application remains solely at the discretion of the issuing passport authority or consular examiner.
@@ -296,7 +296,7 @@ export default function TermsOfServicePage() {
 
                 {/* 7. Refund Policy Reference */}
                 <section aria-labelledby="terms-refunds" className="space-y-4">
-                  <h2 id="terms-refunds" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-refunds" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     7. Refunds &amp; Guarantee
                   </h2>
                   <p>
@@ -306,7 +306,7 @@ export default function TermsOfServicePage() {
 
                 {/* 8. Intellectual Property */}
                 <section aria-labelledby="terms-ip" className="space-y-4">
-                  <h2 id="terms-ip" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-ip" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     8. Intellectual Property Rights
                   </h2>
                   <p>
@@ -319,7 +319,7 @@ export default function TermsOfServicePage() {
 
                 {/* 9. Limitation of Liability */}
                 <section aria-labelledby="terms-liability" className="space-y-4">
-                  <h2 id="terms-liability" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-liability" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     9. Limitation of Liability
                   </h2>
                   <p>
@@ -332,7 +332,7 @@ export default function TermsOfServicePage() {
 
                 {/* 10. Governing Law */}
                 <section aria-labelledby="terms-governing" className="space-y-4">
-                  <h2 id="terms-governing" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 id="terms-governing" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                     10. Governing Law and Jurisdiction
                   </h2>
                   <p>
@@ -342,9 +342,9 @@ export default function TermsOfServicePage() {
               </div>
 
               {/* 11. Contact Information */}
-              <section aria-labelledby="terms-contact" className="relative mt-6 overflow-hidden rounded-3xl bg-ink-950 p-7 text-white sm:p-10">
+              <section aria-labelledby="terms-contact" className="mt-6 rounded-2xl bg-ink-950 p-6 text-white sm:p-8">
                 <div className="relative space-y-4">
-                  <h2 id="terms-contact" className="scroll-mt-24 text-xl font-extrabold text-white sm:text-2xl">
+                  <h2 id="terms-contact" className="scroll-mt-24 text-xl font-bold text-white sm:text-2xl">
                     11. Contact Us Regarding Terms
                   </h2>
                   <p className="max-w-2xl text-sm leading-relaxed text-ink-300 sm:text-base">

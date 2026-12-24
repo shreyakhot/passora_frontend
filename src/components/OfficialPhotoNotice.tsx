@@ -21,16 +21,14 @@ export default function OfficialPhotoNotice({
 
   return (
     <aside
-      className={`rounded-2xl border border-ink-200 bg-ink-50 p-4 text-xs leading-relaxed text-ink-700 sm:p-5 sm:text-sm ${className}`}
+      className={`rounded-xl border border-ink-200 bg-white p-4 text-xs leading-relaxed text-ink-800 sm:text-sm ${className}`}
       aria-label="Official photo guidance"
     >
-      <p className="mb-2.5 flex items-center gap-2 font-bold text-ink-950">
-        <span className="flex h-6 w-6 items-center justify-center rounded-full bg-brand-100 text-brand-700" aria-hidden="true">
-          <Info className="h-3.5 w-3.5" />
-        </span>
+      <p className="mb-2 flex items-center gap-2 font-semibold text-ink-950">
+        <Info className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
         Before you apply
       </p>
-      <ul className="list-disc space-y-1 pl-5 marker:text-brand-500">
+      <ul className="list-disc space-y-1 pl-5">
         <li>
           <strong className="text-ink-900">Online applications:</strong> some services ask for an uncropped photo of
           your head, shoulders and upper body and crop it themselves. Follow the upload instructions on the official
@@ -41,7 +39,7 @@ export default function OfficialPhotoNotice({
           size, printed to a professional standard on photographic paper.
         </li>
       </ul>
-      <p className="mt-2.5 text-ink-500">
+      <p className="mt-2 text-ink-600">
         Photo rules change and can differ between online, paper, embassy and visa applications. Always check the current
         requirements with {authority}. {SITE_NAME} is independent and not affiliated with any government, passport
         office, embassy or consulate.

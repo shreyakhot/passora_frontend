@@ -188,16 +188,18 @@ export default function Navbar({
   };
 
   const linkBase =
-    "relative inline-flex items-center gap-1 rounded-full px-3.5 py-2 text-sm font-semibold transition-colors focus-ring";
-  const linkIdle = "text-ink-600 hover:text-ink-950 hover:bg-ink-100";
-  const linkActive = "text-brand-700 bg-brand-50";
+    "group relative inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors focus-ring";
+  const linkIdle = "text-ink-800 hover:text-ink-950";
+  const linkActive = "text-ink-950";
+  const underlineBase =
+    "pointer-events-none absolute bottom-0 left-0 h-0.5 w-full origin-left rounded-full bg-brand-600 transition-transform duration-300 ease-out";
+  const underlineIdle =
+    "scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100";
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full border-b transition-colors duration-200 ${
-        scrolled || mobileOpen
-          ? "bg-white border-ink-200"
-          : "bg-white border-transparent"
+      className={`sticky top-0 z-50 w-full border-b border-ink-200 bg-white transition-shadow duration-200 ${
+        scrolled || mobileOpen ? "shadow-soft" : ""
       } ${className}`.trim()}
       role="banner"
     >
@@ -205,7 +207,7 @@ export default function Navbar({
         {/* Brand */}
         <Link
           href={brandHref}
-          className="flex items-center gap-2.5 rounded-xl py-1 pr-2 font-display text-lg font-extrabold tracking-tight text-ink-950 focus-ring"
+          className="flex items-center gap-2.5 rounded-lg py-1 pr-2 text-lg font-bold text-ink-950 transition-opacity hover:opacity-90 focus-ring sm:text-xl"
           aria-label={`${SITE_NAME} homepage`}
         >
           {logoSrc && (
@@ -215,7 +217,7 @@ export default function Navbar({
               width={logoWidth}
               height={logoHeight}
               priority
-              className="h-8 w-8 shrink-0 rounded-[10px] object-cover ring-1 ring-ink-200"
+              className="h-8 w-8 shrink-0 rounded-lg object-cover ring-1 ring-ink-200"
             />
           )}
           <span>{brandName}</span>
@@ -223,7 +225,7 @@ export default function Navbar({
 
         {/* Desktop nav */}
         <nav
-          className="hidden items-center gap-0.5 lg:flex"
+          className="hidden items-center gap-1 lg:flex"
           aria-label={ariaLabel}
         >
           {showToolsDropdown && (
@@ -239,9 +241,15 @@ export default function Navbar({
                 aria-expanded={toolsDropdownOpen}
                 aria-haspopup="true"
               >
-                Tools
+                <span className="relative inline-block py-0.5">
+                  Tools
+                  <span
+                    className={`${underlineBase} ${isToolsActive || toolsDropdownOpen ? "scale-x-100" : underlineIdle}`}
+                    aria-hidden="true"
+                  />
+                </span>
                 <ChevronDown
-                  className={`h-3.5 w-3.5 transition-transform duration-200 ${toolsDropdownOpen ? "rotate-180" : ""}`}
+                  className={`h-3.5 w-3.5 text-ink-500 transition-transform duration-200 ${toolsDropdownOpen ? "rotate-180" : ""}`}
                   aria-hidden="true"
                 />
               </button>
@@ -254,7 +262,7 @@ export default function Navbar({
                 >
                   <div className="grid grid-cols-[1fr_220px] gap-2">
                     <div>
-                      <p className="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wide text-ink-400">
+                      <p className="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wider text-ink-500">
                         Photo tools
                       </p>
                       {PHOTO_TOOLS_MENU.creators.map((tool) => {
@@ -264,19 +272,19 @@ export default function Navbar({
                             key={tool.href}
                             href={tool.href}
                             onClick={() => setToolsDropdownOpen(false)}
-                            className="group/item flex items-start gap-3 rounded-xl p-3 transition-colors hover:bg-brand-50"
+                            className="group/item flex items-start gap-3 rounded-xl border border-transparent p-3 transition-colors hover:border-brand-100 hover:bg-brand-50/60"
                             role="menuitem"
                           >
-                            <span className="icon-tile h-10 w-10 group-hover/item:bg-brand-600 group-hover/item:text-white group-hover/item:border-brand-600 transition-colors">
+                            <span className="icon-tile h-10 w-10">
                               <Icon className="h-5 w-5" aria-hidden="true" />
                             </span>
                             <span className="min-w-0">
                               <span className="flex items-center gap-2">
-                                <span className="text-sm font-bold text-ink-950">
+                                <span className="text-sm font-bold text-ink-950 transition-colors group-hover/item:text-brand-700">
                                   {tool.title}
                                 </span>
                                 {tool.badge && (
-                                  <span className="rounded-full bg-brand-100 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-700">
+                                  <span className="rounded-full border border-brand-200 bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
                                     {tool.badge}
                                   </span>
                                 )}
@@ -290,7 +298,7 @@ export default function Navbar({
                       })}
                     </div>
                     <div className="rounded-xl bg-ink-50 p-2">
-                      <p className="px-2 pb-1 pt-1 text-[11px] font-bold uppercase tracking-wide text-ink-400">
+                      <p className="px-2 pb-1 pt-1 text-[11px] font-bold uppercase tracking-wider text-ink-500">
                         Photo guides
                       </p>
                       <ul className="m-0 list-none p-0">
@@ -357,7 +365,13 @@ export default function Navbar({
                 className={`${linkBase} ${isActive ? linkActive : linkIdle}`}
                 aria-current={isActive ? "page" : undefined}
               >
-                {link.label}
+                <span className="relative inline-block py-0.5">
+                  {link.label}
+                  <span
+                    className={`${underlineBase} ${isActive ? "scale-x-100" : underlineIdle}`}
+                    aria-hidden="true"
+                  />
+                </span>
               </Link>
             );
           })}
@@ -367,7 +381,7 @@ export default function Navbar({
           {ctaText && (
             <Link
               href={ctaHref}
-              className="btn-brand hidden min-h-10 px-4 py-2 text-sm sm:inline-flex"
+              className="btn-brand hidden px-4 py-2.5 text-xs sm:inline-flex sm:text-[13px]"
             >
               {ctaText}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -377,7 +391,7 @@ export default function Navbar({
           {/* Mobile menu toggle */}
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-ink-200 bg-white text-ink-900 focus-ring lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-ink-900 transition-colors hover:bg-ink-50 focus-ring lg:hidden"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
@@ -430,7 +444,7 @@ export default function Navbar({
                   </button>
 
                   {mobileToolsOpen && (
-                    <div className="mt-1 space-y-1 rounded-2xl border border-ink-200 bg-ink-50 p-2">
+                    <div className="mt-1 space-y-1 rounded-xl border border-ink-200 bg-ink-50 p-2">
                       {PHOTO_TOOLS_MENU.creators.map((tool) => {
                         const Icon = tool.icon;
                         return (
@@ -446,14 +460,14 @@ export default function Navbar({
                             />
                             <span className="truncate">{tool.title}</span>
                             {tool.badge && (
-                              <span className="ml-auto shrink-0 rounded-full bg-brand-100 px-2 py-0.5 text-[10px] font-bold uppercase text-brand-700">
+                              <span className="ml-auto shrink-0 rounded-full border border-brand-200 bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
                                 {tool.badge}
                               </span>
                             )}
                           </Link>
                         );
                       })}
-                      <p className="px-2.5 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wide text-ink-400">
+                      <p className="px-2.5 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-ink-500">
                         Photo guides
                       </p>
                       {PHOTO_TOOLS_MENU.guides.map((guide) => {

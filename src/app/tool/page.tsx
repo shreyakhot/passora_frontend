@@ -79,11 +79,11 @@ export default function ToolHubPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         <section
-          className="relative overflow-hidden border-b border-ink-100"
+          className="border-b border-ink-200 bg-ink-50"
           aria-label="Photo guides header"
         >
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             <nav className="text-xs text-ink-500 sm:text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none items-center gap-1.5 p-0">
                 <li>
@@ -105,8 +105,8 @@ export default function ToolHubPage() {
                 <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                 {guides.length} guides
               </span>
-              <h1 className="display-1 mt-5 text-ink-950">{PAGE_TITLE}</h1>
-              <p className="lead mt-5 max-w-2xl">
+              <h1 className="display-1 mt-3 text-ink-950">{PAGE_TITLE}</h1>
+              <p className="lead mt-3 max-w-2xl">
                 Plain answers about passport, visa and ID photos: what size you need, the rules your photo must
                 meet, where to get one taken and how to make one yourself. Photo rules change, so each guide links
                 to the official source and shows when it was last checked.
@@ -122,7 +122,7 @@ export default function ToolHubPage() {
                       <li key={cluster.id}>
                         <a
                           href={`#cluster-${cluster.id}`}
-                          className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink-200 bg-white px-4 text-sm font-semibold text-ink-700 shadow-soft transition-colors hover:border-brand-300 hover:text-brand-700 focus-ring"
+                          className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-ink-200 bg-white px-4 text-sm font-semibold text-ink-800 transition-colors hover:border-brand-600 hover:text-brand-700 focus-ring"
                         >
                           <Icon className="h-4 w-4 text-brand-600" aria-hidden="true" />
                           {cluster.name}
@@ -139,55 +139,45 @@ export default function ToolHubPage() {
           </div>
         </section>
 
-        <div className="container-narrow section-padding space-y-16 sm:space-y-20">
+        <div className="container-narrow section-padding space-y-12 sm:space-y-16">
           {clusters.map((cluster) => {
             const Icon = CLUSTER_ICONS[cluster.id];
             return (
               <section key={cluster.id} aria-labelledby={`cluster-${cluster.id}`}>
-                <div className="flex items-start gap-4">
-                  <span className="icon-tile" aria-hidden="true">
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <div>
-                    <h2
-                      id={`cluster-${cluster.id}`}
-                      className="scroll-mt-28 text-2xl font-extrabold tracking-tight text-ink-950 sm:text-3xl"
-                    >
-                      {cluster.name}
-                    </h2>
-                    <p className="mt-1.5 max-w-2xl text-sm text-ink-600 sm:text-base">{cluster.intro}</p>
-                  </div>
-                </div>
-                <ul className="m-0 mt-8 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
+                <h2
+                  id={`cluster-${cluster.id}`}
+                  className="scroll-mt-28 text-2xl text-ink-950 sm:text-4xl"
+                >
+                  {cluster.name}
+                </h2>
+                <p className="mt-2 max-w-3xl text-sm text-ink-700 sm:text-base">{cluster.intro}</p>
+                <ul className="m-0 mt-6 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3 lg:gap-5">
                   {cluster.guides.map((guide) => (
                     <li key={guide.slug}>
                       <Link
                         href={`/tool/${guide.slug}`}
-                        className="surface surface-hover group flex h-full flex-col p-6 focus-ring"
+                        className="surface surface-hover group flex h-full items-start gap-3.5 p-5 focus-ring"
                       >
-                        <span className="flex items-center justify-between gap-3">
-                          <span className="icon-tile h-10 w-10 rounded-xl" aria-hidden="true">
-                            <Icon className="h-4 w-4" />
-                          </span>
+                        <span className="icon-tile h-10 w-10" aria-hidden="true">
+                          <Icon className="h-4 w-4" />
+                        </span>
+                        <span className="min-w-0 flex-1">
                           {guide.hub && (
-                            <span className="rounded-full bg-ink-950 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
+                            <span className="mb-1.5 inline-block rounded-md bg-brand-100 px-2 py-0.5 text-[11px] font-bold text-brand-800">
                               Start here
                             </span>
                           )}
+                          <span className="block text-base font-bold leading-snug text-ink-950 transition-colors group-hover:text-brand-700">
+                            {guide.title}
+                          </span>
+                          <span className="mt-1.5 block text-[13px] leading-relaxed text-ink-600 line-clamp-3">
+                            {guide.description}
+                          </span>
                         </span>
-                        <span className="mt-5 block font-display text-lg font-extrabold leading-snug tracking-tight text-ink-950 transition-colors group-hover:text-brand-700">
-                          {guide.title}
-                        </span>
-                        <span className="mt-2 block text-sm leading-relaxed text-ink-600 line-clamp-3">
-                          {guide.description}
-                        </span>
-                        <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-bold text-brand-700">
-                          Read guide
-                          <ArrowRight
-                            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                            aria-hidden="true"
-                          />
-                        </span>
+                        <ArrowRight
+                          className="mt-1 h-4 w-4 shrink-0 text-ink-400 transition-colors group-hover:text-brand-600"
+                          aria-hidden="true"
+                        />
                       </Link>
                     </li>
                   ))}
@@ -199,10 +189,10 @@ export default function ToolHubPage() {
 
         <section className="pb-16 sm:pb-24" aria-labelledby="hub-cta-heading">
           <div className="container-narrow">
-            <div className="relative overflow-hidden rounded-[1.5rem] bg-ink-950 p-8 text-white shadow-lift sm:p-12">
+            <div className="rounded-2xl bg-ink-950 p-6 text-white sm:p-10">
               <div className="relative flex flex-col justify-between gap-6 md:flex-row md:items-center">
                 <div>
-                  <h2 id="hub-cta-heading" className="text-2xl font-extrabold text-white sm:text-3xl">
+                  <h2 id="hub-cta-heading" className="text-2xl font-bold text-white sm:text-3xl">
                     Ready to make your photo?
                   </h2>
                   <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-300 sm:text-base">

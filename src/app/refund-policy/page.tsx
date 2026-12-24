@@ -94,7 +94,7 @@ function PageToc({ items }: { items: TocItem[] }) {
 
       {/* Desktop: sticky sidebar */}
       <nav aria-label="On this page" className="hidden lg:sticky lg:top-24 lg:block">
-        <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-ink-500">On this page</p>
+        <p className="mb-3 text-xs font-bold uppercase tracking-wider text-ink-500">On this page</p>
         <div className="border-l border-ink-200">
           {links(
             "-ml-px block border-l-2 border-transparent py-2 pl-4 pr-2 text-sm font-medium leading-snug text-ink-600 transition-colors hover:border-brand-600 hover:text-ink-950"
@@ -136,9 +136,9 @@ export default function RefundPolicyPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Header */}
-        <section className="relative overflow-hidden border-b border-ink-100" aria-label="Refund Policy header">
+        <section className="border-b border-ink-200 bg-ink-50" aria-label="Refund Policy header">
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -162,7 +162,7 @@ export default function RefundPolicyPage() {
                 ACCEPTANCE GUARANTEE
               </span>
 
-              <h1 className="display-1 mt-5 text-ink-950">
+              <h1 className="display-1 mt-3 text-ink-950">
                 Refund Policy &amp; Acceptance Guarantee
               </h1>
               <p className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-medium text-ink-600">
@@ -196,9 +196,9 @@ export default function RefundPolicyPage() {
             {/* Content Article */}
             <article className="min-w-0 max-w-[72ch] text-base leading-relaxed text-ink-600 sm:text-[1.0625rem]">
               {/* Guarantee Summary Box */}
-              <div className="relative overflow-hidden rounded-3xl border border-brand-200 bg-brand-50 p-6 sm:p-8">
+              <div className="rounded-2xl border border-brand-200 bg-brand-50 p-6 sm:p-8">
                 <div className="relative">
-                  <h2 className="flex items-center gap-3 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                  <h2 className="flex items-center gap-3 text-xl font-bold text-ink-950 sm:text-2xl">
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-600 text-white" aria-hidden="true">
                       <ShieldCheck className="h-5 w-5" />
                     </span>
@@ -220,7 +220,7 @@ export default function RefundPolicyPage() {
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700" aria-hidden="true">
                       <CheckCircle className="h-5 w-5" />
                     </span>
-                    <h2 id="refund-eligible" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="refund-eligible" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       1. Eligible Refund Scenarios
                     </h2>
                   </div>
@@ -228,15 +228,15 @@ export default function RefundPolicyPage() {
                     You are entitled to a full refund under any of the following circumstances:
                   </p>
                   <div className="space-y-3">
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Official Government Rejection:</strong>
                       <span className="text-sm text-ink-600 sm:text-base">Your photo was rejected by the issuing authority for the passport, visa or ID document you selected specifically due to incorrect dimensions, cropping ratio, or technical sizing created by our tool (accompanied by proof of rejection).</span>
                     </div>
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Technical System Delivery Failure:</strong>
                       <span className="text-sm text-ink-600 sm:text-base">You were charged, but technical server errors prevented generation or download of your final digital photo and print sheet, and our support team was unable to provide the files within 24 hours.</span>
                     </div>
-                    <div className="rounded-2xl border border-ink-200 bg-ink-50 p-5">
+                    <div className="rounded-xl border border-ink-200 bg-ink-50 p-5">
                       <strong className="mb-1 block font-bold text-ink-950">Accidental Duplicate Charges:</strong>
                       <span className="text-sm text-ink-600 sm:text-base">You were billed more than once for the same photo processing session due to network or gateway glitches.</span>
                     </div>
@@ -249,7 +249,7 @@ export default function RefundPolicyPage() {
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-red-200 bg-red-50 text-red-600" aria-hidden="true">
                       <XCircle className="h-5 w-5" />
                     </span>
-                    <h2 id="refund-ineligible" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="refund-ineligible" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       2. Ineligible Refund Scenarios
                     </h2>
                   </div>
@@ -278,7 +278,7 @@ export default function RefundPolicyPage() {
                     <span className="icon-tile h-10 w-10" aria-hidden="true">
                       <ClipboardList className="h-5 w-5" />
                     </span>
-                    <h2 id="refund-procedure" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="refund-procedure" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       3. How to Request a Refund
                     </h2>
                   </div>
@@ -299,7 +299,7 @@ export default function RefundPolicyPage() {
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-ink-200 bg-ink-50 text-ink-700" aria-hidden="true">
                       <Clock className="h-5 w-5" />
                     </span>
-                    <h2 id="refund-timelines" className="scroll-mt-24 text-xl font-extrabold text-ink-950 sm:text-2xl">
+                    <h2 id="refund-timelines" className="scroll-mt-24 text-xl font-bold text-ink-950 sm:text-2xl">
                       4. Processing Timelines
                     </h2>
                   </div>
@@ -318,9 +318,9 @@ export default function RefundPolicyPage() {
               </div>
 
               {/* 5. Contact Section */}
-              <section aria-labelledby="refund-contact" className="relative mt-6 overflow-hidden rounded-3xl bg-ink-950 p-7 text-white sm:p-10">
+              <section aria-labelledby="refund-contact" className="mt-6 rounded-2xl bg-ink-950 p-6 text-white sm:p-8">
                 <div className="relative space-y-4">
-                  <h2 id="refund-contact" className="scroll-mt-24 text-xl font-extrabold text-white sm:text-2xl">
+                  <h2 id="refund-contact" className="scroll-mt-24 text-xl font-bold text-white sm:text-2xl">
                     5. Contact Support for Assistance
                   </h2>
                   <p className="max-w-2xl text-sm leading-relaxed text-ink-300 sm:text-base">

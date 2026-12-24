@@ -32,7 +32,7 @@ The brand is never hardcoded. Read it from `src/lib/site.ts`:
 * **Icons:** Lucide React (`lucide-react`)
 * **Content:** `@next/mdx`; Markdown tool pages via `gray-matter` + `remark` / `remark-gfm` / `remark-html`
 * **Data & Services:** MongoDB (`mongodb`), Razorpay (payments), Cloudinary (storage), Resend (email), `pdf-lib` (invoices), Zod (validation)
-* **Fonts:** `next/font/google` (Plus Jakarta Sans for display headings, Inter for body, Geist Mono for specs)
+* **Fonts:** `next/font/google` (Geist for headings and body, Geist Mono for specs)
 
 ---
 
@@ -69,7 +69,7 @@ npm run indexnow
 7. **Country-Neutral Copy:** Do not assume one country. Use the selected country's name and dimensions, and mention a specific country only as one example among several.
 
 ### Design & Styling (`src/app/globals.css`)
-* Public site theme: DaisyUI `brand` (`data-theme="brand"` on `<html>`). Bold modern SaaS look; full spec in `DESIGN.md`.
+* Public site theme: DaisyUI `brand` (`data-theme="brand"` on `<html>`). Clean, bordered-card look; full spec in `DESIGN.md`.
 * **Primary:** `#4F46E5` (Indigo — `brand-600`), hover `#4338CA` (`brand-700`); `themeColor` `#4F46E5`
 * **Ink (secondary / neutral / content):** `#0B1020` (`ink-950`)
 * **Accent:** `#7C3AED` (Violet)

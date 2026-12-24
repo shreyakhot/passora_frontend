@@ -74,11 +74,11 @@ export default function PassportSizePhotoMakerPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         <section
-          className="relative overflow-hidden border-b border-ink-100 bg-ink-50"
+          className="border-b border-ink-200 bg-ink-50"
           aria-labelledby="maker-heading"
         >
 
-          <div className="container-narrow relative pb-14 pt-8 sm:pb-20 sm:pt-12 lg:pb-24">
+          <div className="container-narrow pb-12 pt-8 sm:pb-16 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-xs text-ink-500 sm:text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none items-center gap-1.5 p-0">
@@ -99,40 +99,32 @@ export default function PassportSizePhotoMakerPage() {
               </ol>
             </nav>
 
-            <div className="mt-8 grid gap-10 lg:grid-cols-12 lg:gap-14">
-              {/* Copy column */}
-              <div className="lg:col-span-5 lg:pt-4">
+            <div className="mx-auto mt-8 max-w-4xl">
+              <div className="mx-auto mb-7 max-w-2xl text-center">
                 <span className="eyebrow">Photo studio</span>
-                <h1 id="maker-heading" className="display-2 mt-4 text-ink-950">
+                <h1 id="maker-heading" className="display-1 mt-3 text-ink-950">
                   Passport Photo <span className="marker">Maker</span>
                 </h1>
-                <p className="lead mt-4 max-w-xl">
+                <p className="lead mx-auto mt-3 max-w-xl">
                   Select your country, upload your photo, and let AI automatically size and verify biometrics in 10 seconds.
                 </p>
-                <ul className="m-0 mt-8 list-none space-y-4 p-0 text-sm text-ink-700 sm:text-base">
-                  {[
-                    "Preview the finished photo before you pay",
-                    "Digital file plus a 6×4″ print sheet",
-                    "Your upload is used only to make your photo",
-                  ].map((item) => (
-                    <li key={item} className="flex items-start gap-3">
-                      <span
-                        className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-brand-100 text-brand-700"
-                        aria-hidden="true"
-                      >
-                        <Check className="h-3 w-3" strokeWidth={3} />
-                      </span>
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
               </div>
 
               {/* Unified Photo Maker Studio Component */}
-              <div className="lg:col-span-7">
-                <PhotoMakerStudio defaultDocumentType="passport" />
-                <OfficialPhotoNotice className="mt-5 bg-white" />
-              </div>
+              <PhotoMakerStudio defaultDocumentType="passport" />
+              <ul className="m-0 mt-5 flex list-none flex-col gap-2 p-0 text-sm font-medium text-ink-800 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6">
+                {[
+                  "Preview the finished photo before you pay",
+                  "Digital file plus a 6×4″ print sheet",
+                  "Your upload is used only to make your photo",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <OfficialPhotoNotice className="mt-5" />
             </div>
           </div>
         </section>
@@ -140,18 +132,18 @@ export default function PassportSizePhotoMakerPage() {
         {/* Print Template Generator Feature Card */}
         <section className="section-padding" aria-labelledby="print-heading">
           <div className="container-narrow">
-            <div className="relative overflow-hidden rounded-[1.5rem] bg-ink-950 p-7 text-white shadow-lift sm:p-10">
+            <div className="rounded-2xl bg-ink-950 p-6 text-white shadow-soft sm:p-10">
               <div className="relative flex flex-col justify-between gap-6 md:flex-row md:items-center">
                 <div className="flex items-start gap-5">
                   <span
-                    className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-400/30 sm:flex"
+                    className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand-500/20 text-brand-300 ring-1 ring-brand-400/30 sm:flex"
                     aria-hidden="true"
                   >
                     <Printer className="h-5 w-5" />
                   </span>
                   <div>
                     <span className="eyebrow eyebrow-dark">Free 4×6″ &amp; A4 Print Sheets</span>
-                    <h2 id="print-heading" className="mt-3 text-xl font-extrabold text-white sm:text-2xl">
+                    <h2 id="print-heading" className="mt-3 text-xl font-bold text-white sm:text-2xl">
                       Need to print on 4×6″ (10×15 cm) paper?
                     </h2>
                     <p className="mt-2 max-w-xl text-sm leading-relaxed text-ink-300 sm:text-base">

@@ -113,9 +113,9 @@ export default function AboutUsPage() {
 
       <main className="flex-1 bg-white text-ink-950" id="main-content">
         {/* Header & Hero */}
-        <section className="relative overflow-hidden border-b border-ink-100" aria-label={`About ${SITE_NAME} header`}>
+        <section className="border-b border-ink-200 bg-ink-50" aria-label={`About ${SITE_NAME} header`}>
 
-          <div className="container-narrow relative pb-16 pt-8 sm:pb-20 sm:pt-12 lg:pb-24">
+          <div className="container-narrow pb-10 pt-8 sm:pb-14 sm:pt-12">
             {/* Breadcrumb */}
             <nav className="text-sm" aria-label="Breadcrumb">
               <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-ink-500">
@@ -139,13 +139,13 @@ export default function AboutUsPage() {
                 PASSPORT &amp; VISA PHOTO SPECIALISTS
               </span>
 
-              <h1 className="display-1 mt-5 text-ink-950">
+              <h1 className="display-1 mt-3 text-ink-950">
                 About <span className="marker">{SITE_NAME}</span>
               </h1>
               <p className="lead mt-6 max-w-2xl">
                 {SITE_NAME} is an independent, privacy-focused online photo formatting and compliance tool for passport, visa and ID applicants in 50+ countries worldwide.
               </p>
-              <p className="mt-6 flex max-w-2xl items-start gap-2.5 rounded-2xl border border-ink-200 bg-white p-4 text-sm font-medium leading-relaxed text-ink-600 shadow-soft">
+              <p className="mt-6 flex max-w-2xl items-start gap-2.5 rounded-xl border border-ink-200 bg-white p-4 text-sm font-medium leading-relaxed text-ink-600 shadow-soft">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                 <span>{SITE_DISCLAIMER}</span>
               </p>
@@ -160,7 +160,7 @@ export default function AboutUsPage() {
             <div className="container-narrow">
               <div className="grid gap-8 lg:grid-cols-12 lg:gap-14">
                 <div className="lg:col-span-5">
-                  <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white" aria-hidden="true">
+                  <span className="flex h-14 w-14 items-center justify-center rounded-xl border border-brand-200 bg-brand-50 text-brand-600" aria-hidden="true">
                     <Award className="h-6 w-6" />
                   </span>
                   <h2 id="mission-heading" className="display-2 mt-6 text-ink-950">
@@ -171,7 +171,7 @@ export default function AboutUsPage() {
                   <p className="lead">
                     Applying for or renewing a passport should not require searching for a coin-operated photo booth, paying extortionate studio fees, or risking application delays due to minor formatting errors.
                   </p>
-                  <p className="text-base leading-relaxed text-ink-600 sm:text-lg">
+                  <p className="text-sm leading-relaxed text-ink-700 sm:text-base">
                     Our mission is to give applicants everywhere the tools to transform a clear photo taken at home on a modern smartphone into a compliant biometric passport or visa picture in under 10 seconds — with zero data harvesting, transparent pricing, and sizing built around each country&rsquo;s official specifications.
                   </p>
                 </div>
@@ -180,7 +180,7 @@ export default function AboutUsPage() {
           </section>
 
           {/* 2. Problems We Solve */}
-          <section aria-labelledby="problems-heading" className="border-y border-ink-100 bg-ink-50 section-padding">
+          <section aria-labelledby="problems-heading" className="border-y border-ink-200 bg-ink-50 section-padding">
             <div className="container-narrow">
               <div className="mx-auto max-w-2xl text-center">
                 <h2 id="problems-heading" className="display-2 text-ink-950">
@@ -188,11 +188,11 @@ export default function AboutUsPage() {
                 </h2>
               </div>
               <div className="mt-12 grid gap-5 sm:grid-cols-2">
-                <div className="surface surface-hover p-7">
+                <div className="surface surface-hover p-6 sm:p-7">
                   <span className="icon-tile" aria-hidden="true">
                     <ShieldCheck className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-lg font-extrabold text-ink-950 sm:text-xl">
+                  <h3 className="mt-5 text-lg font-bold text-ink-950 sm:text-xl">
                     <span>Preventing Photo Rejections</span>
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
@@ -200,11 +200,11 @@ export default function AboutUsPage() {
                   </p>
                 </div>
 
-                <div className="surface surface-hover p-7">
+                <div className="surface surface-hover p-6 sm:p-7">
                   <span className="icon-tile" aria-hidden="true">
                     <Wallet className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-lg font-extrabold text-ink-950 sm:text-xl">
+                  <h3 className="mt-5 text-lg font-bold text-ink-950 sm:text-xl">
                     <span>Eliminating Booth Costs</span>
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
@@ -212,11 +212,11 @@ export default function AboutUsPage() {
                   </p>
                 </div>
 
-                <div className="surface surface-hover p-7">
+                <div className="surface surface-hover p-6 sm:p-7">
                   <span className="icon-tile" aria-hidden="true">
                     <Lock className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-lg font-extrabold text-ink-950 sm:text-xl">
+                  <h3 className="mt-5 text-lg font-bold text-ink-950 sm:text-xl">
                     <span>Privacy First</span>
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
@@ -224,11 +224,11 @@ export default function AboutUsPage() {
                   </p>
                 </div>
 
-                <div className="surface surface-hover p-7">
+                <div className="surface surface-hover p-6 sm:p-7">
                   <span className="icon-tile" aria-hidden="true">
                     <MonitorSmartphone className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-lg font-extrabold text-ink-950 sm:text-xl">
+                  <h3 className="mt-5 text-lg font-bold text-ink-950 sm:text-xl">
                     <span>Zero Software Needed</span>
                   </h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
@@ -255,7 +255,7 @@ export default function AboutUsPage() {
                         <Check className="h-3.5 w-3.5" strokeWidth={3} />
                       </span>
                       <div>
-                        <strong className="block font-display text-base font-extrabold text-ink-950">ICAO-Based Biometric Sizing:</strong>
+                        <strong className="block text-base font-bold text-ink-950">ICAO-Based Biometric Sizing:</strong>
                         <span className="mt-1.5 block text-sm leading-relaxed text-ink-600">Country-specific photo dimensions (such as 35 × 45 mm or 2 × 2 in) with head size, eye line and top clearance aligned to each country&rsquo;s published rules.</span>
                       </div>
                     </li>
@@ -264,7 +264,7 @@ export default function AboutUsPage() {
                         <Check className="h-3.5 w-3.5" strokeWidth={3} />
                       </span>
                       <div>
-                        <strong className="block font-display text-base font-extrabold text-ink-950">50+ Global Country Document Standards:</strong>
+                        <strong className="block text-base font-bold text-ink-950">50+ Global Country Document Standards:</strong>
                         <span className="mt-1.5 block text-sm leading-relaxed text-ink-600">Preset dimensions and rules for the United States (2×2″), the Schengen Area (35×45 mm), Australia, Canada, India, and many more — pick your country in the <Link href="/passport-size-photo-maker" className="font-semibold text-brand-700 underline decoration-brand-300 decoration-2 underline-offset-2 transition-colors hover:text-brand-800 hover:decoration-brand-600">photo maker</Link>.</span>
                       </div>
                     </li>
@@ -273,7 +273,7 @@ export default function AboutUsPage() {
                         <Check className="h-3.5 w-3.5" strokeWidth={3} />
                       </span>
                       <div>
-                        <strong className="block font-display text-base font-extrabold text-ink-950">Standard 6×4″ (10×15 cm) Printable Grid:</strong>
+                        <strong className="block text-base font-bold text-ink-950">Standard 6×4″ (10×15 cm) Printable Grid:</strong>
                         <span className="mt-1.5 block text-sm leading-relaxed text-ink-600">Generates a 4-up or 6-up printable sheet ready for standard photo kiosks, print shops, or home photo printing.</span>
                       </div>
                     </li>
@@ -282,7 +282,7 @@ export default function AboutUsPage() {
                         <Check className="h-3.5 w-3.5" strokeWidth={3} />
                       </span>
                       <div>
-                        <strong className="block font-display text-base font-extrabold text-ink-950">Smart In-Browser Compression:</strong>
+                        <strong className="block text-base font-bold text-ink-950">Smart In-Browser Compression:</strong>
                         <span className="mt-1.5 block text-sm leading-relaxed text-ink-600">Large uploads are compressed in your browser to 3 MB or less before processing, without sacrificing biometric facial clarity.</span>
                       </div>
                     </li>
@@ -293,7 +293,7 @@ export default function AboutUsPage() {
           </section>
 
           {/* 4. Commitment to Accessibility & Privacy */}
-          <section aria-labelledby="commitment-heading" className="border-t border-ink-100 bg-ink-50 section-padding">
+          <section aria-labelledby="commitment-heading" className="border-t border-ink-200 bg-ink-50 section-padding">
             <div className="container-narrow">
               <div className="mx-auto max-w-2xl text-center">
                 <h2 id="commitment-heading" className="display-2 text-ink-950">
@@ -301,21 +301,21 @@ export default function AboutUsPage() {
                 </h2>
               </div>
               <div className="mx-auto mt-12 grid max-w-5xl gap-5 md:grid-cols-2">
-                <div className="surface surface-hover p-7 sm:p-8">
+                <div className="surface surface-hover p-6 sm:p-7 sm:p-8">
                   <span className="icon-tile" aria-hidden="true">
                     <Eye className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-xl font-extrabold text-ink-950">WCAG 2.2 AA Accessibility</h3>
+                  <h3 className="mt-5 text-xl font-bold text-ink-950">WCAG 2.2 AA Accessibility</h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
                     We believe preparing photos for official applications should be accessible to everyone. {SITE_NAME} is engineered to meet WCAG 2.2 Level AA accessibility standards, featuring complete keyboard navigation, high-contrast visual elements, screen-reader landmarks, and reduced-motion preferences.
                   </p>
                 </div>
 
-                <div className="surface surface-hover p-7 sm:p-8">
+                <div className="surface surface-hover p-6 sm:p-7 sm:p-8">
                   <span className="icon-tile" aria-hidden="true">
                     <Lock className="h-5 w-5" />
                   </span>
-                  <h3 className="mt-5 text-xl font-extrabold text-ink-950">Data Protection &amp; Privacy First</h3>
+                  <h3 className="mt-5 text-xl font-bold text-ink-950">Data Protection &amp; Privacy First</h3>
                   <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">
                     We handle personal data in line with applicable data-protection laws, including the GDPR where it applies. We do not require account creation, do not sell user data, and keep your photos only as long as needed to deliver and support your order — see our{" "}
                     <Link href="/privacy-policy" className="font-semibold text-brand-700 underline decoration-brand-300 decoration-2 underline-offset-2 transition-colors hover:text-brand-800 hover:decoration-brand-600">Privacy Policy</Link>.
@@ -326,16 +326,16 @@ export default function AboutUsPage() {
           </section>
 
           {/* 5. Contact & Support Information */}
-          <section aria-labelledby="contact-summary-heading" className="relative overflow-hidden bg-ink-950 section-padding">
+          <section aria-labelledby="contact-summary-heading" className="border-t border-ink-200 section-padding">
             <div className="container-narrow relative">
               <div className="mx-auto max-w-2xl text-center">
-                <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-400/30" aria-hidden="true">
+                <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-xl border border-brand-200 bg-brand-50 text-brand-600" aria-hidden="true">
                   <Mail className="h-6 w-6" />
                 </span>
-                <h2 id="contact-summary-heading" className="display-2 mt-6 text-white">
+                <h2 id="contact-summary-heading" className="display-2 mt-6 text-ink-950">
                   Questions or Feedback?
                 </h2>
-                <p className="lead mt-4 text-ink-300">
+                <p className="lead mt-4">
                   Our support team is available to assist with any questions regarding passport and visa photo requirements, orders, or technical queries.
                 </p>
                 <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -348,7 +348,7 @@ export default function AboutUsPage() {
                   </a>
                   <Link
                     href="/contact-us"
-                    className="btn-dark btn-lg border border-white/15 hover:border-white/30"
+                    className="btn-outline-brand btn-lg"
                   >
                     <span>Contact Form</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />

@@ -530,16 +530,11 @@ export default function PrintTemplateGenerator({
           className="hidden"
         />
 
-        <div className="overflow-hidden rounded-3xl border border-ink-200 bg-white shadow-lift">
+        <div className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-soft">
           {/* Tool header */}
-          <div className="flex items-center justify-between gap-3 border-b border-ink-100 bg-ink-50/70 px-5 py-3 sm:px-6">
-            <div className="flex items-center gap-1.5" aria-hidden="true">
-              <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-              <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-              <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-            </div>
-            <p className="flex items-center gap-1.5 text-xs font-semibold text-ink-500">
-              <Printer className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />
+          <div className="flex items-center justify-between gap-3 border-b border-ink-100 px-5 py-4 sm:px-6">
+            <p className="flex items-center gap-2 text-sm font-bold text-ink-950">
+              <Printer className="h-4 w-4 text-brand-600" aria-hidden="true" />
               Print sheet studio · 300 DPI
             </p>
           </div>
@@ -564,15 +559,15 @@ export default function PrintTemplateGenerator({
               className={`group relative cursor-pointer overflow-hidden rounded-2xl border-2 border-dashed p-6 text-center transition-all sm:p-10 ${
                 isDragging
                   ? "border-brand-500 bg-brand-50 ring-4 ring-brand-500/15"
-                  : "border-ink-200 bg-ink-50/60 hover:border-brand-400 hover:bg-brand-50/50"
+                  : "border-ink-300 bg-ink-50 hover:border-brand-600 hover:bg-brand-50/40"
               }`}
             >
               {/* Central Upload Graphic */}
-              <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white transition-transform group-hover:-translate-y-0.5 sm:h-16 sm:w-16">
+              <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl border border-ink-200 bg-white text-brand-600 shadow-soft">
                 <Upload className="h-7 w-7" />
               </div>
 
-              <h3 className="mb-2 text-xl font-extrabold text-ink-950 sm:text-2xl">
+              <h3 className="mb-2 text-xl font-bold text-ink-950 sm:text-2xl">
                 Click or Drag &amp; Drop to Upload
               </h3>
               <p className="mx-auto mb-6 max-w-md text-sm leading-relaxed text-ink-600">
@@ -604,7 +599,7 @@ export default function PrintTemplateGenerator({
               <Printer className="h-[18px] w-[18px]" />
             </div>
             <div>
-              <h4 className="text-sm font-extrabold text-ink-950">True 300 DPI Sizing</h4>
+              <h4 className="text-sm font-bold text-ink-950">True 300 DPI Sizing</h4>
               <p className="mt-1 text-xs leading-snug text-ink-600">
                 Millimeter-perfect 35×45 mm, US 2×2″ &amp; other common photo sizes.
               </p>
@@ -616,7 +611,7 @@ export default function PrintTemplateGenerator({
               <Scissors className="h-[18px] w-[18px]" />
             </div>
             <div>
-              <h4 className="text-sm font-extrabold text-ink-950">Corner Crop Marks</h4>
+              <h4 className="text-sm font-bold text-ink-950">Corner Crop Marks</h4>
               <p className="mt-1 text-xs leading-snug text-ink-600">
                 Subtle corner guides make cutting with scissors clean and easy.
               </p>
@@ -628,7 +623,7 @@ export default function PrintTemplateGenerator({
               <Sparkles className="h-[18px] w-[18px]" />
             </div>
             <div>
-              <h4 className="text-sm font-extrabold text-ink-950">Print Cheaply Anywhere</h4>
+              <h4 className="text-sm font-bold text-ink-950">Print Cheaply Anywhere</h4>
               <p className="mt-1 text-xs leading-snug text-ink-600">
                 Order a standard 4×6″ photo print instead of a pricier passport photo service.
               </p>
@@ -659,16 +654,11 @@ export default function PrintTemplateGenerator({
         className="hidden"
       />
 
-      <div className="overflow-hidden rounded-3xl border border-ink-200 bg-white shadow-lift">
+      <div className="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-soft">
         {/* Tool header */}
-        <div className="flex items-center justify-between gap-3 border-b border-ink-100 bg-ink-50/70 px-5 py-3 sm:px-6">
-          <div className="flex items-center gap-1.5" aria-hidden="true">
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-            <span className="h-2.5 w-2.5 rounded-full bg-ink-200" />
-          </div>
-          <p className="flex items-center gap-1.5 text-xs font-semibold text-ink-500">
-            <Printer className="h-3.5 w-3.5 text-brand-600" aria-hidden="true" />
+        <div className="flex items-center justify-between gap-3 border-b border-ink-100 px-5 py-4 sm:px-6">
+          <p className="flex items-center gap-2 text-sm font-bold text-ink-950">
+            <Printer className="h-4 w-4 text-brand-600" aria-hidden="true" />
             Print sheet studio · 300 DPI
           </p>
         </div>
@@ -732,7 +722,7 @@ export default function PrintTemplateGenerator({
             </div>
 
             {/* Interactive Live Canvas Area */}
-            <div className="relative flex max-h-[380px] min-h-[220px] w-full items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-ink-900/70 p-2 sm:max-h-[520px] sm:min-h-[320px] sm:p-4">
+            <div className="relative flex max-h-[380px] min-h-[220px] w-full items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-ink-900/70 p-2 sm:max-h-[520px] sm:min-h-[320px] sm:p-4">
               <div className="relative flex max-h-[460px] max-w-full items-center justify-center shadow-2xl transition-all">
                 <canvas
                   ref={canvasRef}
@@ -758,7 +748,7 @@ export default function PrintTemplateGenerator({
              ========================================================================= */}
           <div className="border-t border-ink-100 p-4 sm:p-6 lg:col-span-5 lg:border-l lg:border-t-0">
             {/* Segmented Tab Navigation */}
-            <div className="mb-5 flex gap-1 rounded-2xl border border-ink-200 bg-ink-50 p-1">
+            <div className="mb-5 flex gap-1 rounded-xl border border-ink-200 bg-ink-50 p-1">
               <button
                 type="button"
                 onClick={() => setActiveTab("preset")}
@@ -816,7 +806,7 @@ export default function PrintTemplateGenerator({
                             {paper.id === "4x6" ? "4 × 6″ (Kiosk)" : paper.name.split("(")[0]}
                           </span>
                           {paper.popular && (
-                            <span className="rounded-full bg-brand-600 px-1.5 py-0.5 text-[9px] font-extrabold uppercase text-white">
+                            <span className="rounded-full bg-brand-600 px-1.5 py-0.5 text-[9px] font-bold uppercase text-white">
                               Popular
                             </span>
                           )}

@@ -2,10 +2,10 @@
 
 ## 1. Brand Identity & Design Philosophy
 
-**Photo-Govt** (display name from `SITE_NAME` in `src/lib/site.ts`) is a passport, visa and ID photo maker for 50+ countries. The public site uses a **bold, modern SaaS** look: confident display type, an indigo product colour on near-black "ink" and white, generous whitespace and app-like tool surfaces.
+**Photo-Govt** (display name from `SITE_NAME` in `src/lib/site.ts`) is a passport, visa and ID photo maker for 50+ countries. The public site uses a **clean, bordered-card** look: Geist type, an indigo product colour on near-black "ink" and white, centred section headers, and white cards on alternating white and `ink-50` bands.
 
 1. **Trust & Clarity:** Clean, neutral and international. It never implies a government affiliation: the site is independent, and `SITE_DISCLAIMER` says so.
-2. **Product-first:** The photo studio and print generator look like real app surfaces (header bar, numbered steps, elevated card), not like forms dropped onto a marketing page.
+2. **Product-first:** The photo studio and print generator are plain, clearly labelled cards that sit high on the page.
 3. **Accessibility & Usability:** WCAG 2.1 AA contrast, ≥44px tap targets, full keyboard and screen-reader support.
 
 Brand assets: the logo mark (white portrait inside passport-photo crop corners on an indigo `#4F46E5` rounded square) lives in `public/logo-mark.svg`; `public/logo-mark.jpg` (`LOGO_PATH`) is the raster logo and default social image; `src/app/icon.png` and `src/app/apple-icon.png` are the App Router icons.
@@ -47,16 +47,18 @@ The `/admin` panel keeps its original lime/navy palette (`#65A30D` primary, `#4D
 
 | Role | Font | Notes |
 | :--- | :--- | :--- |
-| Display / headings | **Plus Jakarta Sans** (`font-display`, `--font-jakarta`) | `h1`–`h4` get it automatically: weight 800, tracking −0.025em, balanced wrapping |
-| Body | **Inter** (`font-sans`, `--font-inter`) | 16px base, 1.6 line height |
+| Headings | **Geist** (`--font-geist-sans`) | `h1`–`h4`: weight 700, tracking −0.015em, line height 1.2, balanced wrapping |
+| Body | **Geist** (`font-sans`) | 16px base, 1.6 line height |
 | Specs / dimensions | **Geist Mono** (`font-mono`) | Pixel sizes, countdowns |
 
 Scale helpers:
 
-* `.display-1`: hero H1, `clamp(2.5rem, 6vw, 4.5rem)`, line height 1.04
-* `.display-2`: section H2, `clamp(1.875rem, 4vw, 3rem)`
-* `.lead`: intro paragraph, 17–19px, `ink-600`
-* `.marker`: highlights one word in a heading (indigo text with a soft underline bar)
+* `.display-1`: page H1, `clamp(2.25rem, 5vw, 3.25rem)`
+* `.display-2`: section H2, `clamp(1.75rem, 3.6vw, 2.5rem)`
+* `.lead`: intro paragraph, 15–16px, `ink-700`
+* `.marker`: colours one word in a heading indigo
+
+`font-display` is kept as an alias of `font-sans`. Prices may use weight 800.
 
 Base heading styles are in `@layer base`, so Tailwind size utilities on a heading always win.
 
@@ -64,13 +66,14 @@ Base heading styles are in `@layer base`, so Tailwind size utilities on a headin
 
 ## 4. Layout, Surfaces & Elevation
 
-* **Container:** `.container-narrow`, 78rem max, padding 1rem / 1.5rem / 2rem
-* **Section rhythm:** `.section-padding`, 4rem / 5rem / 6.5rem
-* **Section header pattern:** `.eyebrow` pill → `h2.display-2` → `p.lead`, centred (left-aligned in two-column layouts)
-* **Cards:** `.surface` (white, 1px `ink-200`, 1.25rem radius); add `.surface-hover` for lift on hover. Tool surfaces use `rounded-3xl` + `shadow-lift`.
+* **Container:** `.container-narrow`, 80rem max, padding 1rem / 1.5rem / 2rem
+* **Section rhythm:** `.section-padding`, 3.5rem / 5rem / 5rem. Sections alternate white and `ink-50`, separated by a 1px `ink-200` border.
+* **Section header pattern:** `.eyebrow` pill (sentence case; `.eyebrow-neutral` for the quieter grey one) → `h2.display-2` → `p.lead`, centred
+* **Radii:** outer cards 1rem (`rounded-2xl`), inner boxes, buttons and fields 0.75rem (`rounded-xl`), small chips 0.5rem (`rounded-lg`)
+* **Cards:** `.surface` (white, 1px `ink-200`, 1rem radius); add `.surface-hover` for an indigo border on hover. Cards do not lift.
 * **Plain colours only:** every surface is a single flat colour. No gradients, glows, blurred blobs, backdrop blur, dotted or patterned backdrops, or gradient masks anywhere on the public site.
-* **Dark bands:** flat `bg-ink-950` (trust section, footer). Heroes are flat white or `ink-50`.
-* **Shadows:** neutral only — `shadow-soft` (resting), `shadow-lift` (elevated / hover / popovers). Never coloured shadows.
+* **Dark surfaces:** flat `bg-ink-950`, only for the footer and single support / CTA cards. Heroes are flat white or `ink-50`.
+* **Shadows:** neutral only — `shadow-soft` (resting cards), `shadow-lift` (popovers only). Never coloured shadows.
 * **Icon tile:** `.icon-tile`, a 44px indigo-tinted square for Lucide icons
 
 ---
@@ -87,31 +90,35 @@ Base heading styles are in `@layer base`, so Tailwind size utilities on a headin
 | `.btn-light` | Primary on dark surfaces |
 | `.btn-lg` | Larger size modifier |
 
-All buttons are ≥44px tall, rounded 0.875rem and bold.
+All buttons are ≥44px tall, rounded 0.75rem and bold (`.btn-outline-brand` is semibold).
 
 ### Forms
 
-`.field` for inputs, selects and textareas: 0.875rem radius, `ink-200` border, indigo focus ring.
+`.field` for inputs, selects and textareas: 0.75rem radius, `ink-300` border, indigo focus ring.
 
 ### Navigation (`Navbar.tsx`)
 
-Sticky, solid white; a bottom border appears on scroll. Pill-shaped nav links (`brand-50` active state), a "Tools" dropdown (Lucide icon tiles), a compact `.btn-brand` CTA and a full-width mobile drawer below `lg`.
+Sticky, solid white with a bottom border; a soft shadow appears on scroll. Plain text links with an indigo underline on hover and when active, a "Tools" dropdown (Lucide icon tiles), a compact `.btn-brand` CTA and a full-width mobile drawer below `lg`.
 
 ### Footer (`Footer.tsx`)
 
-`ink-950` with a dotted texture: an optional CTA band (`showCta`, default on), brand column with the independence statement and support email, link groups (Product, Resources, Company) and a copyright row.
+Flat `ink-950`: an optional CTA band (`showCta`, default on), brand column with the independence statement and support email, link groups (Product, Resources, Company) and a copyright row.
 
 ### Homepage (`src/app/page.tsx`)
 
-Sections in order: `#hero` (copy, stats and a product visual with crop guides, scan line and floating chips, then a country strip), `#studio` (copy column + `PhotoMakerStudio`), `#how-it-works`, `#features` (bento grid, first card dark), `#trust` (dark band), `#photo-rules`, `#pricing` (Standard on dark, Expert Edit on white, prices from `getPlanPricing()`), `#faq` (sticky heading + accordion; answers must match the FAQPage JSON-LD).
+Sections in order: `#hero` (copy, stat chips, sample photo, country chips), `#studio` (centred heading + `PhotoMakerStudio`), `#how-it-works` (three step cards), `#features` (equal 3-column card grid), `#trust` (2×2 cards), `#photo-rules` (stacked cards, 56rem max), `#pricing` (Standard with a 2px indigo border, Expert Edit with a grey one; prices from `getPlanPricing()`), `#faq` (centred accordion; answers must match the FAQPage JSON-LD).
 
 ### Photo Studio (`PhotoMakerStudio.tsx`)
 
-An app-style card: header bar, then step 1 (country picker with flag tile and mono pixel size) and step 2 (drop zone with an indigo icon tile). The processing modal shows a scanning frame, a progress bar and a step list.
+Two stacked cards: the country picker, then the drop zone with quick tips below a divider. The country card must not clip its overflow, because its list opens over the upload card. The processing modal shows a scanning frame, a progress bar and a step list.
+
+### Preview & checkout (`preview/[id]/page.tsx`)
+
+`ink-50` page, 60/40 columns: photo card, rules checklist and dark support card on the left; sticky order summary on the right. The selected plan has a 2px `brand-600` border and a `brand-50` fill. Below `lg`, a fixed bottom bar holds the email field and pay button.
 
 ### FAQ (`FaqAccordion.tsx`) & Official Photo Notice (`OfficialPhotoNotice.tsx`)
 
-FAQ items are `<details>` cards with a rotating `+` badge. The notice is an `ink-50` callout reminding users to confirm the rules with the issuing authority.
+FAQ items are `<details>` cards with a chevron that rotates when open. The notice is a white bordered card reminding users to confirm the rules with the issuing authority.
 
 ---
 
@@ -128,5 +135,5 @@ Always tell users to confirm the current rules with their issuing authority, and
 * **Contrast:** WCAG 2.1 AA (4.5:1 text, 3:1 large text). `brand-600` on white is 6.3:1.
 * **Touch targets:** ≥44px for every interactive control.
 * **Focus:** `:focus-visible` uses a 2px primary outline (`brand-300` on dark surfaces). `.focus-ring` applies it explicitly.
-* **Motion:** `animate-fade-in`, `animate-float` and `animate-scan` are all disabled under `prefers-reduced-motion: reduce`.
+* **Motion:** `animate-fade-in` and `animate-scan` are both disabled under `prefers-reduced-motion: reduce`.
 * **Language:** `lang="en"`, neutral international English. Copy must not assume the user's country.

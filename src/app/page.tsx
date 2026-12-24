@@ -17,9 +17,8 @@ import {
   Baby,
   FileText,
   Check,
-  Plus,
-  Sparkles,
-  ScanFace,
+  CheckCircle,
+  ChevronRight,
   UserCheck,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
@@ -279,39 +278,39 @@ function SectionHeader({
   eyebrow,
   title,
   description,
-  align = "center",
-  dark = false,
+  neutral = false,
   id,
 }: {
   eyebrow: string;
   title: React.ReactNode;
   description?: React.ReactNode;
-  align?: "center" | "left";
-  dark?: boolean;
+  neutral?: boolean;
   id?: string;
 }) {
   return (
-    <div className={align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
-      <span className={`eyebrow ${dark ? "eyebrow-dark" : ""}`}>{eyebrow}</span>
-      <h2 id={id} className={`display-2 mt-4 ${dark ? "text-white" : "text-ink-950"}`}>
+    <div className="mx-auto max-w-2xl text-center">
+      <span className={`eyebrow ${neutral ? "eyebrow-neutral" : ""}`}>{eyebrow}</span>
+      <h2 id={id} className="display-2 mt-3 text-ink-950">
         {title}
       </h2>
-      {description && <p className={`lead mt-4 ${dark ? "text-ink-300" : ""}`}>{description}</p>}
+      {description && <p className="lead mt-3">{description}</p>}
     </div>
   );
 }
 
-function CheckItem({ children, tone = "brand" }: { children: React.ReactNode; tone?: "brand" | "dark" }) {
+function CheckItem({ children }: { children: React.ReactNode }) {
   return (
-    <li className="flex items-start gap-3">
-      <span
-        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
-          tone === "dark" ? "bg-white/10 text-brand-300" : "bg-brand-100 text-brand-700"
-        }`}
-        aria-hidden="true"
-      >
-        <Check className="h-3 w-3" strokeWidth={3} />
-      </span>
+    <li className="flex items-start gap-2.5">
+      <Check className="mt-1 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
+      <span>{children}</span>
+    </li>
+  );
+}
+
+function PlanItem({ children }: { children: React.ReactNode }) {
+  return (
+    <li className="flex items-start gap-2.5">
+      <CheckCircle className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
       <span>{children}</span>
     </li>
   );
@@ -338,127 +337,92 @@ export default function HomePage() {
             1. HERO
            ================================================================ */}
         <section
-          className="relative overflow-hidden border-b border-ink-100"
+          className="border-b border-ink-200"
           id="hero"
           aria-label="Introduction and photo maker overview"
         >
-
-          <div className="container-narrow relative pb-16 pt-12 sm:pb-20 sm:pt-16 lg:pb-28 lg:pt-20">
-            <div className="grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
+          <div className="container-narrow py-10 sm:py-16 lg:py-20">
+            <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
               {/* Copy */}
-              <div className="lg:col-span-7">
+              <div className="max-w-2xl lg:col-span-7">
                 <Link
                   href="#studio"
-                  className="group inline-flex items-center gap-2 rounded-full border border-ink-200 bg-white py-1 pl-1 pr-3 text-xs font-semibold text-ink-700 shadow-soft transition-colors hover:border-brand-300 sm:text-sm"
+                  className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3.5 py-1.5 text-xs font-bold tracking-wide text-brand-800 transition-colors hover:border-brand-400 focus-ring"
                 >
-                  <span className="rounded-full bg-brand-600 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">
-                    Global
-                  </span>
+                  <span className="h-2 w-2 shrink-0 rounded-full bg-brand-600" aria-hidden="true" />
                   Passport &amp; visa photos for 50+ countries
-                  <ArrowRight className="h-3.5 w-3.5 text-ink-400 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </Link>
 
-                <h1 className="display-1 mt-6 text-ink-950">
+                <h1 className="display-1 mt-5 text-ink-950">
                   Passport &amp; Visa Photos <span className="marker">Online</span>, in seconds.
                 </h1>
 
-                <p className="lead mt-6 max-w-xl">
+                <p className="lead mt-4 max-w-xl">
                   Take a photo on your phone, upload it, and get a passport or visa photo sized and checked against
                   your country&apos;s published photo rules in under 10 seconds. Use it for an online application, or
                   print it for a paper form, for new applications and renewals.
                 </p>
 
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <div className="mt-7 flex flex-col gap-3 sm:flex-row">
                   <a href="#studio" className="btn-brand btn-lg">
-                    <Upload className="h-5 w-5" aria-hidden="true" />
                     Create My Passport Photo
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </a>
                   <a href="#how-it-works" className="btn-outline-brand btn-lg">
                     See how it works
                   </a>
                 </div>
 
-                <dl className="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-ink-200 pt-6">
+                <dl className="mt-7 flex flex-wrap gap-2.5">
                   {heroStats.map((stat) => (
-                    <div key={stat.label}>
-                      <dt className="sr-only">{stat.label}</dt>
-                      <dd className="font-display text-2xl font-extrabold tracking-tight text-ink-950 sm:text-3xl">
-                        {stat.value}
-                      </dd>
-                      <dd className="mt-0.5 text-xs font-medium text-ink-500 sm:text-sm">{stat.label}</dd>
+                    <div
+                      key={stat.label}
+                      className="inline-flex items-baseline gap-1.5 rounded-lg border border-ink-200 bg-ink-100 px-3 py-2 text-xs text-ink-800"
+                    >
+                      <dt className="order-2 font-medium">{stat.label}</dt>
+                      <dd className="order-1 font-bold text-ink-950">{stat.value}</dd>
                     </div>
                   ))}
                 </dl>
               </div>
 
               {/* Product visual */}
-              <div className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none">
-                <div className="relative rounded-[2rem] border border-ink-200 bg-white p-3 shadow-lift">
-                  <div className="flex items-center justify-between px-2 pb-3 pt-1">
-                    <span className="flex items-center gap-2 text-xs font-bold text-ink-700">
-                      <span className="text-base leading-none" aria-hidden="true">
-                        {countryFlag("US")}
-                      </span>
-                      US Passport
-                    </span>
-                    <span className="rounded-full bg-ink-100 px-2.5 py-1 font-mono text-[11px] font-semibold text-ink-600">
-                      {pixelSize("US")} px
-                    </span>
-                  </div>
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-ink-50">
-                    <Image
-                      src="/images/digital-passport-photo_example.webp"
-                      alt="Example passport photo with a plain light grey background"
-                      fill
-                      priority
-                      sizes="(max-width: 1024px) 384px, 460px"
-                      className="object-cover"
-                    />
-                  </div>
+              <div className="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-md">
+                <div className="relative aspect-[4/5] overflow-hidden rounded-xl">
+                  <Image
+                    src="/images/digital-passport-photo_example.webp"
+                    alt="Example passport photo with a plain light grey background"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 384px, 448px"
+                    className="object-cover"
+                  />
                 </div>
-
-                {/* Floating chips */}
-                <div className="absolute -left-4 top-24 hidden items-center gap-2.5 rounded-2xl border border-ink-200 bg-white px-3.5 py-2.5 shadow-lift animate-float sm:flex lg:-left-10">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-100 text-emerald-700" aria-hidden="true">
-                    <Check className="h-4 w-4" strokeWidth={3} />
-                  </span>
-                  <span className="text-xs">
-                    <span className="block font-bold text-ink-950">Background replaced</span>
-                    <span className="text-ink-500">Plain &amp; even</span>
-                  </span>
-                </div>
-                <div className="absolute -right-3 bottom-20 hidden items-center gap-2.5 rounded-2xl border border-ink-200 bg-white px-3.5 py-2.5 shadow-lift animate-float [animation-delay:1.5s] sm:flex lg:-right-8">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-brand-100 text-brand-700" aria-hidden="true">
-                    <ScanFace className="h-4 w-4" />
-                  </span>
-                  <span className="text-xs">
-                    <span className="block font-bold text-ink-950">Face centred</span>
-                    <span className="text-ink-500">Head size checked</span>
-                  </span>
-                </div>
-                <div className="absolute -bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-ink-950 px-4 py-2 text-xs font-semibold text-white shadow-lift">
-                  <Sparkles className="h-3.5 w-3.5 text-brand-300" aria-hidden="true" />
-                  Ready in ~10 seconds
-                </div>
+                <ul className="m-0 mt-4 flex list-none flex-wrap justify-center gap-x-5 gap-y-2 p-0 text-xs font-semibold text-ink-700 sm:text-sm">
+                  {["Background replaced", "Face centred", "Head size checked"].map((label) => (
+                    <li key={label} className="flex items-center gap-1.5">
+                      <Check className="h-4 w-4 text-brand-600" aria-hidden="true" />
+                      {label}
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
-          </div>
 
-          {/* Country strip */}
-          <div className="relative border-t border-ink-100 bg-white">
-            <div className="container-narrow flex flex-col items-center gap-4 py-6 lg:flex-row lg:gap-8">
-              <p className="shrink-0 text-xs font-bold uppercase tracking-[0.14em] text-ink-500">Sized for</p>
+            {/* Country strip */}
+            <div className="mt-10 flex flex-col items-center gap-3 border-t border-ink-200 pt-6 sm:mt-14 lg:flex-row lg:items-start lg:gap-5">
+              <p className="shrink-0 text-xs font-bold uppercase tracking-wider text-ink-700 lg:pt-2">Sized for:</p>
               <ul className="m-0 flex list-none flex-wrap items-center justify-center gap-2 p-0 lg:justify-start">
                 {showcaseCountries.map((c) => (
                   <li
                     key={c.country_code}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3 py-1.5 text-xs font-semibold text-ink-700"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-ink-200 bg-ink-100 px-3 py-1.5 text-xs font-semibold text-ink-800"
                   >
                     <span aria-hidden="true">{countryFlag(c.country_code)}</span>
                     {c.country_name}
                   </li>
                 ))}
-                <li className="inline-flex items-center rounded-full bg-brand-50 px-3 py-1.5 text-xs font-bold text-brand-700">
+                <li className="inline-flex items-center rounded-lg border border-brand-200 bg-brand-100 px-3 py-1.5 text-xs font-bold text-brand-800">
                   +{Math.max(COUNTRY_COUNT - showcaseCountries.length, 0)} more
                 </li>
               </ul>
@@ -469,29 +433,25 @@ export default function HomePage() {
         {/* ================================================================
             2. PHOTO STUDIO
            ================================================================ */}
-        <section className="relative bg-ink-50 section-padding" id="studio" aria-labelledby="studio-heading">
+        <section className="border-b border-ink-200 bg-ink-50 py-10 sm:py-16" id="studio" aria-labelledby="studio-heading">
           <div className="container-narrow">
-            <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
-              <div className="lg:col-span-5 lg:pt-6">
-                <span className="eyebrow">Photo studio</span>
-                <h2 id="studio-heading" className="display-2 mt-4 text-ink-950">
+            <div className="mx-auto max-w-4xl">
+              <div className="mx-auto mb-7 max-w-2xl text-center">
+                <h2 id="studio-heading" className="display-2 text-ink-950">
                   Create your passport or visa photo
                 </h2>
-                <p className="lead mt-4">
+                <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-ink-700">
                   Upload a recent photo and we will size it and check it against the photo rules for your country.
                   Check the country matches the passport or visa you are applying for.
                 </p>
-                <ul className="m-0 mt-8 list-none space-y-4 p-0 text-sm text-ink-700 sm:text-base">
-                  <CheckItem>Preview the finished photo before you pay</CheckItem>
-                  <CheckItem>Digital file plus a 6×4″ print sheet</CheckItem>
-                  <CheckItem>Your upload is used only to make your photo</CheckItem>
-                </ul>
-                <OfficialPhotoNotice className="mt-8 hidden bg-white lg:block" />
               </div>
-              <div className="lg:col-span-7">
-                <PhotoMakerStudio defaultDocumentType="passport" />
-                <OfficialPhotoNotice className="mt-5 bg-white lg:hidden" />
-              </div>
+              <PhotoMakerStudio defaultDocumentType="passport" />
+              <ul className="m-0 mt-5 flex list-none flex-col gap-2 p-0 text-sm font-medium text-ink-800 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-x-6">
+                <CheckItem>Preview the finished photo before you pay</CheckItem>
+                <CheckItem>Digital file plus a 6×4″ print sheet</CheckItem>
+                <CheckItem>Your upload is used only to make your photo</CheckItem>
+              </ul>
+              <OfficialPhotoNotice className="mt-5" />
             </div>
           </div>
         </section>
@@ -499,7 +459,7 @@ export default function HomePage() {
         {/* ================================================================
             3. HOW IT WORKS
            ================================================================ */}
-        <section className="section-padding" id="how-it-works" aria-labelledby="how-heading">
+        <section className="border-b border-ink-200 bg-ink-50 section-padding" id="how-it-works" aria-labelledby="how-heading">
           <div className="container-narrow">
             <SectionHeader
               id="how-heading"
@@ -508,31 +468,28 @@ export default function HomePage() {
               description="Three steps take you from a regular phone photo to a correctly sized, checked passport or visa photo for 50+ countries."
             />
 
-            <div className="relative mt-14">
-            <div className="pointer-events-none absolute left-[16%] right-[16%] top-14 hidden h-px border-t-2 border-dashed border-ink-200 md:block" aria-hidden="true" />
-            <ol className="relative m-0 grid list-none gap-6 p-0 md:grid-cols-3 lg:gap-8">
+            <ol className="m-0 mt-12 grid list-none gap-6 p-0 sm:mt-16 md:grid-cols-3 lg:gap-8">
               {steps.map(({ icon: Icon, step, title, description }) => (
-                <li key={step} className="surface surface-hover relative p-7 sm:p-8">
-                  <div className="flex items-center justify-between">
-                    <span className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-brand-600 text-white" aria-hidden="true">
+                <li key={step} className="surface surface-hover p-6 sm:p-8">
+                  <div className="mb-6 flex items-center justify-between">
+                    <span className="icon-tile h-12 w-12" aria-hidden="true">
                       <Icon className="h-6 w-6" />
                     </span>
-                    <span className="font-display text-5xl font-extrabold tracking-tighter text-ink-100" aria-hidden="true">
-                      0{step}
+                    <span className="rounded-md bg-ink-100 px-2.5 py-1 font-mono text-xs font-bold text-ink-800" aria-hidden="true">
+                      Step 0{step}
                     </span>
                   </div>
-                  <h3 className="mt-6 text-xl font-extrabold text-ink-950">
+                  <h3 className="text-xl text-ink-950 sm:text-2xl">
                     <span className="sr-only">Step {step}: </span>
                     {title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-600 sm:text-base">{description}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-700">{description}</p>
                 </li>
               ))}
             </ol>
-            </div>
 
-            <div className="mt-12 text-center">
-              <a href="#studio" className="btn-dark btn-lg">
+            <div className="mt-10 text-center sm:mt-12">
+              <a href="#studio" className="btn-brand btn-lg w-full sm:w-auto">
                 <Upload className="h-5 w-5" aria-hidden="true" />
                 Upload &amp; Create Photo Now
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -542,87 +499,70 @@ export default function HomePage() {
         </section>
 
         {/* ================================================================
-            4. FEATURES (bento)
+            4. FEATURES
            ================================================================ */}
-        <section className="border-y border-ink-100 bg-ink-50 section-padding" id="features" aria-labelledby="features-heading">
+        <section className="border-b border-ink-200 section-padding" id="features" aria-labelledby="features-heading">
           <div className="container-narrow">
             <SectionHeader
               id="features-heading"
+              neutral
               eyebrow="Engineered for acceptance"
               title="Everything You Need From a Passport Photo Maker"
               description="Create, crop, verify, and print biometric passport photos from any device, for a first application or a renewal."
             />
 
-            <div className="mt-14 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-              {features.map(({ icon: Icon, title, description }, i) => (
-                <div
-                  key={title}
-                  className={`surface surface-hover flex flex-col p-7 ${
-                    i === 0 ? "border-ink-950 bg-ink-950 text-white hover:border-ink-950 lg:row-span-3" : ""
-                  } ${i === features.length - 1 ? "lg:col-span-2" : ""}`}
-                >
-                  <span
-                    className={
-                      i === 0
-                        ? "flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-600 text-white"
-                        : "icon-tile"
-                    }
-                    aria-hidden="true"
-                  >
+            <div className="mt-12 grid grid-cols-1 gap-5 sm:mt-16 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {features.map(({ icon: Icon, title, description }) => (
+                <div key={title} className="surface surface-hover p-6 sm:p-7">
+                  <span className="icon-tile" aria-hidden="true">
                     <Icon className="h-5 w-5" />
                   </span>
-                  <h3 className={`mt-5 text-lg font-extrabold sm:text-xl ${i === 0 ? "text-white" : "text-ink-950"}`}>
-                    {title}
-                  </h3>
-                  <p className={`mt-2 text-sm leading-relaxed sm:text-base ${i === 0 ? "text-ink-300" : "text-ink-600"}`}>
-                    {description}
-                  </p>
-                  {i === 0 && (
-                    <ul className="m-0 mt-auto grid list-none grid-cols-2 gap-2 p-0 pt-8">
-                      {showcaseCountries.slice(0, 6).map((c) => (
-                        <li
-                          key={c.country_code}
-                          className="flex items-center justify-between gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-2"
-                        >
-                          <span className="flex min-w-0 items-center gap-1.5 text-xs font-semibold text-white">
-                            <span aria-hidden="true">{countryFlag(c.country_code)}</span>
-                            <span className="truncate">{c.country_code}</span>
-                          </span>
-                          <span className="font-mono text-[11px] text-ink-300">{pixelSize(c.country_code)}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
+                  <h3 className="mt-4 text-xl text-ink-950 sm:text-2xl">{title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-ink-700">{description}</p>
                 </div>
               ))}
             </div>
+
+            <ul className="m-0 mt-6 grid list-none grid-cols-2 gap-2.5 p-0 sm:grid-cols-3 lg:grid-cols-6" aria-label="Example photo sizes">
+              {showcaseCountries.slice(0, 6).map((c) => (
+                <li
+                  key={c.country_code}
+                  className="flex items-center justify-between gap-2 rounded-lg border border-ink-200 bg-ink-50 px-3 py-2"
+                >
+                  <span className="flex min-w-0 items-center gap-1.5 text-xs font-semibold text-ink-900">
+                    <span aria-hidden="true">{countryFlag(c.country_code)}</span>
+                    <span className="truncate">{c.country_code}</span>
+                  </span>
+                  <span className="font-mono text-[11px] font-semibold text-ink-700">{pixelSize(c.country_code)}</span>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
         {/* ================================================================
-            5. TRUST (dark band)
+            5. TRUST
            ================================================================ */}
-        <section className="relative overflow-hidden bg-ink-950 section-padding" id="trust" aria-labelledby="trust-heading">
-          <div className="container-narrow relative">
+        <section className="border-b border-ink-200 bg-ink-50 section-padding" id="trust" aria-labelledby="trust-heading">
+          <div className="container-narrow">
             <SectionHeader
               id="trust-heading"
-              dark
+              neutral
               eyebrow={`Why trust ${SITE_NAME}`}
               title="Photo Rules You Can Verify, Not Just Trust"
               description={`${SITE_NAME} is built around published passport and visa photo specifications, and we keep every country profile under review. We are independent and not affiliated with any government.`}
             />
 
-            <div className="mx-auto mt-14 grid max-w-5xl gap-5 sm:grid-cols-2">
+            <div className="mx-auto mt-12 grid max-w-4xl gap-6 sm:mt-16 sm:grid-cols-2">
               {trustPoints.map(({ icon: Icon, title, description }) => (
-                <div
-                  key={title}
-                  className="rounded-[1.25rem] border border-white/10 bg-white/[0.04] p-7 transition-colors hover:border-brand-400/40 hover:bg-white/[0.07]"
-                >
-                  <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-400/30" aria-hidden="true">
-                    <Icon className="h-5 w-5" />
-                  </span>
-                  <h3 className="mt-5 text-lg font-extrabold text-white sm:text-xl">{title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-300 sm:text-base">{description}</p>
+                <div key={title} className="surface rounded-xl p-6 sm:p-7">
+                  <div className="flex items-center gap-3">
+                    <span className="icon-tile h-10 w-10" aria-hidden="true">
+                      <Icon className="h-5 w-5" />
+                    </span>
+                    <h3 className="text-lg text-ink-950 sm:text-xl">{title}</h3>
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-700">{description}</p>
                 </div>
               ))}
             </div>
@@ -632,7 +572,7 @@ export default function HomePage() {
         {/* ================================================================
             6. PHOTO RULES
            ================================================================ */}
-        <section className="section-padding" id="photo-rules" aria-labelledby="rules-heading">
+        <section className="border-b border-ink-200 section-padding" id="photo-rules" aria-labelledby="rules-heading">
           <div className="container-narrow">
             <SectionHeader
               id="rules-heading"
@@ -641,14 +581,14 @@ export default function HomePage() {
               description="Most countries follow similar biometric photo standards. These are the common rules for online applications, phone photos, and child photos. Always confirm the exact requirements with your country's issuing authority."
             />
 
-            <div className="mt-14 grid gap-5 lg:grid-cols-12">
+            <div className="mx-auto mt-12 max-w-4xl space-y-6 sm:mt-16">
               {/* Digital photos overview */}
-              <div className="surface p-7 sm:p-8 lg:col-span-5">
-                <span className="icon-tile" aria-hidden="true">
-                  <FileText className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 text-2xl font-extrabold text-ink-950">Digital photos</h3>
-                <p className="mt-2 text-base font-medium text-ink-800">
+              <div className="surface p-6 sm:p-8">
+                <h3 className="flex items-center gap-2.5 text-xl text-ink-950 sm:text-2xl">
+                  <FileText className="h-6 w-6 shrink-0 text-brand-600" aria-hidden="true" />
+                  Digital photos
+                </h3>
+                <p className="mt-3 text-sm font-medium text-ink-800 sm:text-base">
                   Many countries accept or require a digital photo when you apply for a passport or visa online.
                 </p>
                 <ul className="m-0 mt-5 list-none space-y-3 p-0 text-sm text-ink-700 sm:text-base">
@@ -658,46 +598,46 @@ export default function HomePage() {
                   </CheckItem>
                   <CheckItem>Your photo must be recent. Check how recently your country requires it to have been taken.</CheckItem>
                 </ul>
-                <p className="mt-5 flex items-start gap-2.5 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm font-semibold text-amber-950">
-                  <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
+                <p className="mt-3 flex items-start gap-2.5 text-sm font-semibold text-amber-950 sm:text-base">
+                  <AlertCircle className="mt-1 h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
                   Your application may be delayed or refused if your photos do not meet the rules.
                 </p>
-                <p className="mt-5 border-t border-ink-100 pt-5 text-sm text-ink-600">
+                <p className="mt-5 border-t border-ink-100 pt-4 text-sm text-ink-800">
                   If a disability or medical condition makes these rules hard to meet, contact the authority that
                   issues your document. Many offer help or exceptions.
                 </p>
               </div>
 
               {/* Quality + what it must show */}
-              <div className="surface p-7 sm:p-8 lg:col-span-7">
-                <span className="icon-tile" aria-hidden="true">
-                  <Shield className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 text-2xl font-extrabold text-ink-950">Rules for digital photos</h3>
+              <div className="surface p-6 sm:p-8">
+                <h3 className="flex items-center gap-2.5 text-xl text-ink-950 sm:text-2xl">
+                  <Shield className="h-6 w-6 shrink-0 text-brand-600" aria-hidden="true" />
+                  Rules for digital photos
+                </h3>
 
                 <h4 className="mt-6 text-base font-bold text-ink-950 sm:text-lg">The quality of your digital photo</h4>
-                <p className="mt-1 text-sm text-ink-600">Your photo must be:</p>
-                <ul className="m-0 mt-3 flex list-none flex-wrap gap-2 p-0">
+                <p className="mt-1 text-sm text-ink-700">Your photo must be:</p>
+                <ul className="m-0 mt-3 grid list-none gap-2 p-0 sm:grid-cols-2">
                   {qualityRules.map((rule) => (
                     <li
                       key={rule}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-ink-50 px-3 py-1.5 text-sm text-ink-800"
+                      className="flex items-start gap-2 rounded-lg border border-ink-200 bg-ink-50 px-3.5 py-2.5 text-sm text-ink-800 sm:last:odd:col-span-2"
                     >
-                      <Check className="h-3.5 w-3.5 text-brand-600" strokeWidth={3} aria-hidden="true" />
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
                       {rule}
                     </li>
                   ))}
                 </ul>
 
-                <h4 className="mt-7 text-base font-bold text-ink-950 sm:text-lg">What your digital photo must show</h4>
-                <p className="mt-1 text-sm text-ink-600">The digital photo must:</p>
+                <h4 className="mt-6 border-t border-ink-100 pt-6 text-base font-bold text-ink-950 sm:text-lg">What your digital photo must show</h4>
+                <p className="mt-1 text-sm text-ink-700">The digital photo must:</p>
                 <ul className="m-0 mt-3 list-none space-y-2.5 p-0 text-sm text-ink-700 sm:text-base">
                   {showRules.map((rule) => (
                     <CheckItem key={rule}>{rule}</CheckItem>
                   ))}
                 </ul>
 
-                <p className="mt-6 rounded-2xl border border-brand-100 bg-brand-50 p-4 text-sm font-medium text-brand-900">
+                <p className="mt-6 rounded-xl border border-brand-200 bg-brand-50 p-4 text-sm font-medium text-brand-900">
                   If you’re using a photo taken on your own device, include your head, shoulders and upper body. Do not
                   crop your photo - it will be done for you. Choose your country in our{" "}
                   <Link
@@ -711,17 +651,17 @@ export default function HomePage() {
               </div>
 
               {/* Pose */}
-              <div className="surface p-7 sm:p-8 lg:col-span-7">
-                <span className="icon-tile" aria-hidden="true">
-                  <UserCheck className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 text-2xl font-extrabold text-ink-950">In your photo you must</h3>
+              <div className="surface p-6 sm:p-8">
+                <h3 className="flex items-center gap-2.5 text-xl text-ink-950 sm:text-2xl">
+                  <UserCheck className="h-6 w-6 shrink-0 text-brand-600" aria-hidden="true" />
+                  In your photo you must
+                </h3>
                 <ul className="m-0 mt-5 grid list-none gap-3 p-0 text-sm text-ink-700 sm:grid-cols-2 sm:text-base">
                   {poseRules.map((rule) => (
                     <CheckItem key={rule}>{rule}</CheckItem>
                   ))}
                 </ul>
-                <div className="mt-6 rounded-2xl bg-ink-50 p-4 text-sm text-ink-800">
+                <div className="mt-6 rounded-xl border border-ink-200 bg-ink-50 p-4 text-sm text-ink-800">
                   <strong className="text-ink-950">Glasses:</strong> Many countries do not allow glasses in passport
                   photos, so remove them unless your country permits them. Where glasses are allowed, they cannot be
                   sunglasses or tinted glasses, and you must make sure your eyes are not covered by the frames or any
@@ -730,11 +670,11 @@ export default function HomePage() {
               </div>
 
               {/* Babies & children */}
-              <div className="surface p-7 sm:p-8 lg:col-span-5">
-                <span className="icon-tile" aria-hidden="true">
-                  <Baby className="h-5 w-5" />
-                </span>
-                <h3 className="mt-5 text-2xl font-extrabold text-ink-950">Photos of babies and children</h3>
+              <div className="surface p-6 sm:p-8">
+                <h3 className="flex items-center gap-2.5 text-xl text-ink-950 sm:text-2xl">
+                  <Baby className="h-6 w-6 shrink-0 text-brand-600" aria-hidden="true" />
+                  Photos of babies and children
+                </h3>
                 <ul className="m-0 mt-5 list-none space-y-3 p-0 text-sm text-ink-700 sm:text-base">
                   {childRules.map((rule) => (
                     <CheckItem key={rule}>{rule}</CheckItem>
@@ -748,7 +688,7 @@ export default function HomePage() {
         {/* ================================================================
             7. PRICING
            ================================================================ */}
-        <section className="border-y border-ink-100 bg-ink-50 section-padding" id="pricing" aria-labelledby="pricing-heading">
+        <section className="border-b border-ink-200 section-padding" id="pricing" aria-labelledby="pricing-heading">
           <div className="container-narrow">
             <SectionHeader
               id="pricing-heading"
@@ -757,47 +697,50 @@ export default function HomePage() {
               description="One-off payment for your complete digital photo and printable sheet. See your photo first, pay only if you like it."
             />
 
-            <div className="mx-auto mt-14 grid max-w-4xl gap-6 md:grid-cols-2">
+            <div className="mx-auto mt-12 grid max-w-4xl items-stretch gap-6 md:grid-cols-2">
               {/* Standard */}
-              <div className="relative flex flex-col rounded-[1.5rem] bg-ink-950 p-8 text-white shadow-lift ring-1 ring-ink-950">
-                <span className="absolute -top-3 left-8 rounded-full bg-brand-600 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
-                  Most popular
-                </span>
-                <h3 className="text-lg font-extrabold text-white">{standardPlan.title}</h3>
-                <p className="mt-1 text-sm text-ink-300">Ready-to-submit digital photo and 6×4″ printable sheet</p>
-                <p className="mt-6 flex items-baseline gap-1.5">
-                  <span className="font-display text-5xl font-extrabold tracking-tight">{standardPlan.amountFormatted}</span>
-                  <span className="text-sm font-medium text-ink-300">/photo</span>
-                </p>
-                <ul className="m-0 mt-8 list-none space-y-3 p-0 text-sm text-ink-200">
+              <div className="flex flex-col rounded-2xl border-2 border-brand-600 bg-white p-6 sm:p-8">
+                <div className="border-b border-ink-200 pb-6 text-center">
+                  <span className="inline-block rounded-md bg-brand-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-brand-800">
+                    Most popular
+                  </span>
+                  <h3 className="mt-3 text-lg text-ink-950">{standardPlan.title}</h3>
+                  <p className="mt-2 flex items-baseline justify-center gap-1">
+                    <span className="text-5xl font-extrabold tracking-tight text-ink-950">{standardPlan.amountFormatted}</span>
+                    <span className="text-base font-medium text-ink-700">/photo</span>
+                  </p>
+                  <p className="mt-2 text-sm text-ink-700">Ready-to-submit digital photo and 6×4″ printable sheet</p>
+                </div>
+                <ul className="m-0 list-none space-y-3 p-0 py-6 text-sm text-ink-800">
                   {standardBenefits.map((benefit) => (
-                    <CheckItem key={benefit} tone="dark">
-                      {benefit}
-                    </CheckItem>
+                    <PlanItem key={benefit}>{benefit}</PlanItem>
                   ))}
                 </ul>
-                <a href="#studio" className="btn-brand btn-lg mt-8 w-full">
+                <a href="#studio" className="btn-brand btn-lg mt-auto w-full">
                   Create Your Passport Photo Now
                 </a>
               </div>
 
               {/* Expert */}
-              <div className="flex flex-col rounded-[1.5rem] border border-ink-200 bg-white p-8">
-                <h3 className="text-lg font-extrabold text-ink-950">{expertPlan.title}</h3>
-                <p className="mt-1 text-sm text-ink-600">Your photo, plus a careful check by a person</p>
-                <p className="mt-6 flex items-baseline gap-1.5">
-                  <span className="font-display text-5xl font-extrabold tracking-tight text-ink-950">
-                    {expertPlan.amountFormatted}
+              <div className="flex flex-col rounded-2xl border-2 border-ink-200 bg-white p-6 sm:p-8">
+                <div className="border-b border-ink-200 pb-6 text-center">
+                  <span className="inline-block rounded-md bg-ink-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-ink-800">
+                    Expert review
                   </span>
-                  <span className="text-sm font-medium text-ink-500">/photo</span>
-                </p>
-                <ul className="m-0 mt-8 list-none space-y-3 p-0 text-sm text-ink-700">
+                  <h3 className="mt-3 text-lg text-ink-950">{expertPlan.title}</h3>
+                  <p className="mt-2 flex items-baseline justify-center gap-1">
+                    <span className="text-5xl font-extrabold tracking-tight text-ink-950">{expertPlan.amountFormatted}</span>
+                    <span className="text-base font-medium text-ink-700">/photo</span>
+                  </p>
+                  <p className="mt-2 text-sm text-ink-700">Your photo, plus a careful check by a person</p>
+                </div>
+                <ul className="m-0 list-none space-y-3 p-0 py-6 text-sm text-ink-800">
                   {expertBenefits.map((benefit) => (
-                    <CheckItem key={benefit}>{benefit}</CheckItem>
+                    <PlanItem key={benefit}>{benefit}</PlanItem>
                   ))}
                 </ul>
-                <p className="mt-6 text-xs text-ink-500">Choose Expert Edit on the preview page after your photo is processed.</p>
-                <a href="#studio" className="btn-outline-brand btn-lg mt-auto w-full">
+                <p className="mb-6 mt-auto text-xs text-ink-600">Choose Expert Edit on the preview page after your photo is processed.</p>
+                <a href="#studio" className="btn-outline-brand btn-lg w-full">
                   Start with my photo
                 </a>
               </div>
@@ -808,45 +751,42 @@ export default function HomePage() {
         {/* ================================================================
             8. FAQ
            ================================================================ */}
-        <section className="section-padding" id="faq" aria-labelledby="faq-heading">
+        <section className="bg-ink-50 section-padding" id="faq" aria-labelledby="faq-heading">
           <div className="container-narrow">
-            <div className="grid gap-12 lg:grid-cols-12">
-              <div className="lg:col-span-4">
-                <div className="lg:sticky lg:top-28">
-                  <SectionHeader
-                    id="faq-heading"
-                    align="left"
-                    eyebrow="Got questions?"
-                    title="Frequently Asked Questions"
-                    description="Common questions about country rules, renewals, cropping, and printing."
-                  />
-                  <Link href="/contact-us" className="btn-outline-brand mt-8">
-                    Still stuck? Contact us
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </div>
+            <SectionHeader
+              id="faq-heading"
+              neutral
+              eyebrow="Got questions?"
+              title="Frequently Asked Questions"
+              description="Common questions about country rules, renewals, cropping, and printing."
+            />
 
-              <div className="space-y-3 lg:col-span-8">
-                {faqs.map(({ question, answer }, index) => (
-                  <details
-                    key={index}
-                    className="group overflow-hidden rounded-2xl border border-ink-200 bg-white transition-colors open:border-brand-200 open:bg-brand-50/40 [&_summary::-webkit-details-marker]:hidden"
-                    open={index === 0}
-                  >
-                    <summary className="flex cursor-pointer select-none items-center justify-between gap-4 p-5 font-display text-base font-bold text-ink-950 focus-ring sm:text-lg">
-                      <span>{question}</span>
-                      <span
-                        className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink-100 text-ink-700 transition-all duration-200 group-open:rotate-45 group-open:bg-brand-600 group-open:text-white"
-                        aria-hidden="true"
-                      >
-                        <Plus className="h-4 w-4" />
-                      </span>
-                    </summary>
-                    <div className="px-5 pb-5 text-sm leading-relaxed text-ink-700 sm:text-base">{answer}</div>
-                  </details>
-                ))}
-              </div>
+            <div className="mx-auto mt-12 max-w-3xl space-y-3 sm:mt-16">
+              {faqs.map(({ question, answer }, index) => (
+                <details
+                  key={index}
+                  className="group overflow-hidden rounded-xl border border-ink-200 bg-white [&_summary::-webkit-details-marker]:hidden"
+                  open={index === 0}
+                >
+                  <summary className="flex cursor-pointer select-none items-center justify-between gap-4 rounded-xl p-5 text-base font-semibold text-ink-950 transition-colors hover:text-brand-700 focus-ring sm:text-lg">
+                    <span>{question}</span>
+                    <ChevronRight
+                      className="h-5 w-5 shrink-0 text-ink-700 transition-transform group-open:rotate-90"
+                      aria-hidden="true"
+                    />
+                  </summary>
+                  <div className="border-t border-ink-100 px-5 pb-5 pt-3 text-sm leading-relaxed text-ink-700 sm:text-base">
+                    {answer}
+                  </div>
+                </details>
+              ))}
+            </div>
+
+            <div className="mt-8 text-center">
+              <Link href="/contact-us" className="btn-outline-brand">
+                Still stuck? Contact us
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </section>
