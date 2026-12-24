@@ -1,7 +1,7 @@
 ---
 title: "USPS Passport Photo: Post Office Cost, Locations & Appointments"
 meta_title: "USPS Passport Photo: Post Office Cost ($15)"
-meta_description: "Many post offices take passport photos: USPS lists a $15 photo fee and a separate $35 acceptance fee (Nov 20, 2026). Which offices offer it, booking and digital copies."
+meta_description: "How much are passport photos at the post office? $15 (USPS, Dec 24, 2026). How to book a photo-only appointment, which offices do it and digital copies."
 primary_keyword: "usps passport photo"
 supporting_keywords:
   - "post office passport photos"
@@ -19,9 +19,9 @@ cluster: retailer-brands
 page_type: "Brand / retailer page"
 hub: false
 country_code: US
-intro: "A USPS passport photo is taken at a post office that offers passport services, usually during the same appointment as your passport application, for a $15.00 photo fee (the fee USPS listed on November 20, 2026). Not every post office does passport work, most of those that do can take the photo, and you usually need to book ahead. This guide covers the photo fee, how to find a post office that takes photos, how appointments work, digital copies, and the difference between having a photo taken and having your application accepted."
+intro: "A USPS passport photo costs $15.00 at a post office that offers passport services (the fee USPS listed on December 24, 2026). You can have it taken during your passport appointment or book an appointment for the photo only. Not every post office does passport work, but most of those that do can take the photo. This guide covers the fee, how to find a post office that takes photos, how appointments work, digital copies, and the difference between having a photo taken and having your application accepted."
 published: 2026-11-11
-last_verified: 2026-11-20
+last_verified: 2026-12-24
 sources:
   - name: "USPS: Passports"
     url: "https://www.usps.com/international/passports.htm"
@@ -42,13 +42,13 @@ related:
 
 ## Does the post office take passport photos?
 
-Many do. The USPS says post offices that offer passport services can usually take your photo too: "Most of those locations can also take your passport photo." A post office that does not handle passports will not take one.
+Many do. The USPS says post offices that offer passport services can usually take your photo too: "Most of those locations can also take your passport photo, including digital photos for online renewals." A post office that does not handle passports will not take one.
 
-The photo is a service for passport applicants. It is easiest when you are applying in person at the same post office, but you can also use it for a renewal by mail or online.
+The photo is a service for passport applicants. It is easiest when you are applying in person at the same post office, but USPS also offers appointments for photos only, so you can get one for a renewal by mail or online.
 
 ## USPS passport photo cost
 
-On **November 20, 2026**, the USPS listed:
+On **December 24, 2026**, the USPS listed:
 
 | Fee | Amount | Paid to |
 | :--- | :--- | :--- |
@@ -80,12 +80,13 @@ These are two different services that many post offices offer together:
 
 If you are applying in person, bring your photo or book the photo with your appointment. Do not staple the photo to a DS-11; the clerk does that. For each route and how to attach the photo, see our guide to [photos for renewals and new applications](/tool/passport-application-photo).
 
-## Appointments and hours
+## How to book a passport photo appointment at the post office
 
-The USPS asks you to **book an appointment** for passport services, including photos:
+The USPS asks you to **book an appointment** for passport services. You can add the photo to a new passport appointment, or book an appointment for photos only:
 
 - **Online:** use the Retail Customer Appointment Scheduler, choose the service, then search by location or date.
 - **In the lobby:** use a self-service kiosk and choose *Other Services*, then *Passport Scheduler*.
+- **At the counter:** ask at a post office retail counter.
 - **Walk-ins:** some post offices offer limited walk-in hours. Check the location before you go.
 
 To change or cancel, use *Manage Appointments* in the scheduler with your confirmation number. Passport hours can be shorter than the post office's normal opening hours, and appointments can book up, so book early if your trip is close.
@@ -120,11 +121,11 @@ Every option near you is compared in our guide to [nearby places that take passp
 
 ### How much does the post office charge for passport photos?
 
-The USPS listed a $15.00 photo fee on November 20, 2026. If the post office also accepts your application, the $35.00 acceptance fee is separate.
+The USPS listed a $15.00 photo fee on December 24, 2026. If the post office also accepts your application, the $35.00 acceptance fee is separate.
 
 ### Do I need an appointment for a passport photo at the post office?
 
-Usually. The USPS asks you to book passport services online or at a lobby kiosk, and some post offices offer limited walk-in hours.
+Usually. The USPS asks you to book online, at a lobby kiosk or at a retail counter, and some post offices offer limited walk-in hours.
 
 ### Can the post office give me a digital passport photo?
 
@@ -132,8 +133,12 @@ Many post offices offer digital photos on a USB drive, for online renewal. Ask w
 
 ### Can I get just a photo at the post office without applying?
 
-Often yes, at post offices with photo service. Phone first or book the photo service in the scheduler.
+Yes, at post offices with photo service. USPS lets you schedule an appointment for photos only, including digital photos for online renewal.
+
+### Do all post offices take passport photos?
+
+No. Only post offices that offer passport services do, and USPS says most of those, not all, can take the photo. Check the location in the scheduler before you go.
 
 ### What are the passport fees at the post office?
 
-If a post office accepts your passport application, it charges a $35.00 acceptance fee, plus $15.00 if it also takes your photo (USPS, November 20, 2026). The passport application fee itself is paid separately to the U.S. Department of State.
+If a post office accepts your passport application, it charges a $35.00 acceptance fee, plus $15.00 if it also takes your photo (USPS, December 24, 2026). The passport application fee itself is paid separately to the U.S. Department of State.

@@ -1,7 +1,7 @@
 ---
 title: "Same Day Passport Photo: The Fastest Ways to Get Yours in Minutes"
-meta_title: "Same Day Passport Photo: Instant & 24-Hour"
-meta_description: "Quick, instant and 24-hour passport photo options ranked by speed: walk-in counters, booths, studios and a photo at home, plus what to do when you travel soon."
+meta_title: "Same Day Passport Photo: Quick, Instant & 24h"
+meta_description: "Need quick passport photos? Walk-in counters print them in minutes, and a photo at home gives you an instant digital file. Same-day and 24-hour options, ranked."
 primary_keyword: "same day passport photo"
 supporting_keywords:
   - "instant passport"
@@ -36,7 +36,9 @@ related:
   - online-passport-photo-maker
 ---
 
-## Fastest ways to get a passport photo (ranked by speed)
+## Quick passport photos: the fastest ways, ranked
+
+The quickest way to get printed passport photos is a walk-in store counter, which takes and prints them while you wait. The quickest way to get a digital file is to take the photo at home and crop it online.
 
 | Option | Typical time | You get | Appointment? |
 | :--- | :--- | :--- | :--- |
@@ -71,9 +73,9 @@ A studio is rarely the fastest, but many can fit you in the same day. It is the 
 
 ## 24-hour passport photos
 
-A store that is open 24 hours does not always have its photo counter staffed all night, so check the photo counter's own hours on the store's website before you go. Late at night, the quickest option is usually a photo at home: take it against a plain white or off-white wall, crop it to size, and print it at a kiosk or upload it when you are ready.
+You can get a passport photo at any hour, but not always at a store counter. A store that is open 24 hours does not always have its photo counter staffed all night, so check the photo counter's own hours on the store's website before you go. Late at night, the quickest option is usually a photo at home: take it against a plain white or off-white wall, crop it to size, and print it at a kiosk or upload it when you are ready.
 
-## What "instant" means: prints vs digital files
+## Instant passport photos: prints vs digital files
 
 "Instant" means different things depending on what you need:
 
@@ -116,9 +118,9 @@ A quick photo that fails one of these slows you down far more than a slow one th
 
 ## Frequently Asked Questions
 
-### Where can I get a passport photo in a few minutes?
+### Do you get passport photos the same day?
 
-At a walk-in photo counter at a pharmacy, office store or supercenter. Walgreens, for example, says no appointment is needed and prints are usually ready in a few minutes. Phone first to check the counter is staffed.
+Yes, usually within minutes, at a walk-in photo counter at a pharmacy, office store or supercenter. Walgreens, for example, says no appointment is needed and prints are usually ready in a few minutes. Phone first to check the counter is staffed.
 
 ### Can I get a digital passport photo the same day?
 

@@ -1,7 +1,7 @@
 ---
 title: "Biometric Photo for Passports: ICAO Standards, Requirements & Where to Get One"
-meta_title: "Biometric Photo: ICAO Requirements & Size"
-meta_description: "What a biometric photo is, what the ICAO standard asks for (face position, expression, light, background), its size, and where to get a biometric passport photo."
+meta_title: "Biometric Photo: ICAO Photo Requirements & Size"
+meta_description: "What is a biometric photo? A passport-style photo used for face recognition. The ICAO photo requirements, the size for each country and where to get one."
 primary_keyword: "biometric photo"
 supporting_keywords:
   - "biometric passport photo"
@@ -44,9 +44,9 @@ related:
   - online-passport-photo-maker
 ---
 
-## What makes a photo biometric?
+## What is a biometric photo?
 
-A photo is biometric when it can be used for automatic face recognition. A computer compares the face in your passport photo with your face, at an e-gate or by a border officer's system, so the photo must show your face clearly, straight on, at a known size and in even light.
+A biometric photo, or biometric picture, is a photo that can be used for automatic face recognition. A computer compares the face in your passport photo with your face, at an e-gate or by a border officer's system, so the photo must show your face clearly, straight on, at a known size and in even light.
 
 ICAO defines a biometric passport, or eMRTD, as a passport, visa or card "that has a contactless integrated circuit embedded in it and the capability of being used for biometric identification of the MRTD holder." Facial recognition is the one biometric every eMRTD must support; fingerprints and iris are optional. That is why the photo matters so much:
 
@@ -56,7 +56,7 @@ ICAO defines a biometric passport, or eMRTD, as a passport, visa or card "that h
 
 You do not need a separate "biometric" photo for an e-passport. A photo that meets your country's passport rules is a biometric photo.
 
-## The ICAO standard explained
+## ICAO photo requirements
 
 ICAO publishes the rules for travel documents in Doc 9303, and it set out detailed photo guidance in a 2018 technical report on portrait quality. Countries base their own rules on it, and they usually make them stricter.
 

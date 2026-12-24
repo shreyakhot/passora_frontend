@@ -65,7 +65,8 @@ Data: Search Console, 2026-10-27 to 2026-11-25. 3 clicks, 2,630 impressions, ave
 - **Day 2 (done 2026-11-21):** best-passport-photos, 2x2-passport-photo, passport-application-photo, take-passport-photo-with-phone, visa-photo-near-me, visa-photo, 35x45mm-passport-photo, infant-newborn-passport-photo, passport-photo-services, passport-photo-size.
 - **Day 3 (done 2026-11-23):** the 2026-11-23 data moved the newer guides up, because they started getting impressions: other-stores-that-take-passport-photos, rite-aid-passport-photos, id-photo, uscis-immigration-photos, best-online-passport-photo-services, costco-passport-photos, passport-size-photo-near-me, print-passport-photos, passport-photo-editing-photoshop-word, biometric-passport-photo.
 - **Day 4 (done 2026-11-26):** passport-photo, passport-photos-near-me, passport-photo-requirements, online-passport-photo-maker, passport-photographer-near-me, cvs-passport-photos, fedex-office-passport-photos, passport-photo-at-home (checked, no change), how-to-take-a-good-passport-photo, passport-photo-size-by-country. All 40 guides have now been optimized once.
-- **Next:** no page qualifies until the 14-day wait ends. Day 1 pages are eligible again from 2026-12-04, day 2 from 2026-12-05, day 3 from 2026-12-07 and day 4 from 2026-12-10. Until then, a daily run only pulls the data, checks indexing and recrawls, and logs findings; it changes no pages. The second round starts with the pages whose edits have been recrawled, measured against their starting figures.
+- **Round 2, day 5 (done 2026-12-24):** passport-photos-near-me, fedex-office-passport-photos, best-passport-photos, id-photo, same-day-instant-passport-photos, usps-post-office-passport-photos, 2x2-passport-photo, costco-passport-photos, digital-passport-photo, biometric-passport-photo. Eligible again from 2027-01-07.
+- **Next (by impressions, 2026-12-17 to 2026-12-23):** take-passport-photo-with-phone (23), passport-application-photo (20), best-online-passport-photo-services (18), passport-photo-size-by-country (18), visa-photo-near-me (16), staples-passport-photos (11), passport-photo-editing-photoshop-word (7), rite-aid-passport-photos (3), walmart-passport-photos (2).
 - **Request indexing order (owner, about 10 a day):** day 1 pages (USPS, digital, same-day, Canada, Walgreens, cost, Staples, Walmart, India, Schengen), then day 4 (FedEx first), day 3, day 2.
 
 ## Daily log
@@ -156,3 +157,31 @@ Data: 2026-10-27 to 2026-11-25 (see the audit update above). Starting figures ar
 
 - Facts fetched 2026-11-26: FedEx Office store page: "For $15.95, choose between two 2" x 2" printed photos or a digital copy provided on a convenient USB drive"; no appointment; available at any FedEx Office location nationwide. The FedEx passport services page lists visa photos "starting at $15.95".
 - Not fetched: cvs.com (403).
+- **Recrawl request, 2026-11-26:** at the owner's request, all 40 guides were sent through the Google Indexing API (`URL_UPDATED`): the 10 day 1 pages first, then days 4, 3 and 2. All 40 were accepted. Google supports this API only for job-posting and livestream pages, so it may have no effect. Check their last crawl dates on the next run.
+- **Recrawl check, 2026-12-08:** only 13 of the 50 sitemap URLs had been crawled since 2026-11-26, including 7 of the 40 guides sent through the API (digital, passport-photos-near-me, id-photo, passport-photo-size-by-country, passport-size-photo-near-me, passport-photographer-near-me, cvs). The API had little visible effect. At the owner's request, the 20 guides with the most impressions that had not been recrawled were sent again. Search Console's manual "Request indexing" remains the reliable route for the top pages.
+- **2026-12-09:** at the owner's request, all 40 guides were sent through the Indexing API again; all 40 were accepted.
+- **2026-12-10:** URL Inspection showed all 50 sitemap URLs as "Submitted and indexed", 30 of the 40 guides last crawled before 2026-11-26. The `www` domain was changed in Vercel from a 307 to a 308 redirect to the apex domain.
+- **2026-12-20:** at the owner's request, the 40 sitemap URLs with the most impressions from 2026-11-20 to 2026-12-18 were sent through the Indexing API; all 40 were accepted. Totals for that period: 8,573 impressions and 7 clicks. The top pages were passport-photos-near-me (1,540, position 26.5), USPS (1,355, 27.0) and FedEx (1,039, 9.3). The pillar `passport-photo` had only 10 impressions (position 57.5).
+
+### Day 5 (round 2) — 2026-12-24
+
+Data: Search Console, 2026-12-17 to 2026-12-23, at the owner's request (7 days, not the usual 28-30). Site: 2 clicks, 1,821 impressions, average position 29.3. The 7 days before: 0 clicks, 2,334 impressions, position 29.7. The latest days can still change.
+
+| Page | Start (7 days before) | Last crawl | Changes |
+| :--- | :--- | :--- | :--- |
+| passport-photos-near-me | 601 / 26.1 (872 / 28.5) | 2026-11-26 | Over 200 "where can I get / take a passport photo" queries. Title: "Where to Get Passport Photos Near Me: Locations". H1, intro and first H2 answer that question. New H2 "How to find the nearest passport photo location" ("nearest" and "closest" queries rank 14-22). |
+| fedex-office-passport-photos | 237 / 9.8 (261 / 9.4) | 2026-11-23 | Title: "FedEx Passport Photo Cost: $15.95 (Kinko's)". Price in the intro; comparison with post office, Walgreens and Walmart prices; renewal H2 names Kinko's. |
+| best-passport-photos | 161 / 27.8 (180 / 39.3) | 2026-12-23 | Title: "Best Place to Get Yours". H2 "Best place to get passport photos, by need" opens with a short list. FedEx and post office added to the comparison. |
+| id-photo | 136 / 53.4 (111 / 43.2) | 2026-12-04 | Title: "ID Picture Size & Requirements". New H3 "ID photo vs photo ID": many queries are about photo ID documents, which this page does not target. |
+| same-day-instant-passport-photos | 135 / 20.6 (104 / 18.4) | 2026-12-22 | Title adds "Quick" ("quick passport photos", 31 impressions). H2s lead with "Quick" and "Instant passport photos". |
+| usps-post-office-passport-photos | 121 / 32.7 (311 / 30.2) | 2026-11-13 | Title unchanged. H2 "How to book a passport photo appointment at the post office". New: photo-only appointments, booking at the counter, FAQ "Do all post offices take passport photos?" |
+| 2x2-passport-photo | 89 / 53.1 (101 / 48.4) | 2026-12-11 | "2x2 picture size" (position 16) in the title, meta, H2 and FAQ. |
+| costco-passport-photos | 63 / 19.0 (62 / 17.7) | 2026-12-10 | Title: "Closed in US & Canada". Meta answers the cost query. One line in French ("photo passeport costco"). Correction: the Costco Canada photo centre site now redirects to a Shutterfly page. |
+| digital-passport-photo | 48 / 69.7 (52 / 59.4) | 2026-12-20 | Title: "How to Get One & Upload". Intro answers first. Post office added to the store table. Upload H2 and digital copy FAQ use the searched wording. |
+| biometric-passport-photo | 47 / 61.1 (45 / 50.6) | 2026-12-10 | H2s "What is a biometric photo?" and "ICAO photo requirements". |
+
+- **Facts fetched 2026-12-24:** USPS $15.00 photo fee, $35.00 acceptance fee, photo-only appointments; FedEx Office $15.95 (store page and passport services page); Walmart $7.64; Walgreens $16.99 with a free emailed copy; Costco Canada closure notice (costco.ca).
+- **Not verified:** travel.state.gov returns 403, so "does the post office have passport forms" is not answered. CVS and Staples prices were not checked.
+- **Follow-up:** passport-photo-cost still dates the same prices 2026-11-20.
+- **Crawl problem:** the USPS and FedEx pages have not been crawled since their November edits, so those edits have had no effect yet. Request indexing for USPS, FedEx and passport-photos-near-me first.
+- **Measure on or after 2027-01-07**, counting from each page's next crawl.

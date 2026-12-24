@@ -1,7 +1,7 @@
 ---
 title: "Digital Passport Photo: How to Get One & Upload It to Your Application"
-meta_title: "Digital Passport Photo: Digital Copy & Upload"
-meta_description: "How to get a digital passport photo or a digital copy of one, the file rules for US online renewal, why a scanned print is refused, and how to upload it."
+meta_title: "Digital Passport Photo: How to Get One & Upload"
+meta_description: "How to get a digital passport photo: ask a store for a digital copy, book one at a post office, or take it with your phone. File size, format and upload steps."
 primary_keyword: "digital passport photo"
 supporting_keywords:
   - "digital passport photos near me"
@@ -19,7 +19,7 @@ cluster: diy-tools
 page_type: "Requirements + how-to"
 hub: false
 country_code: US
-intro: "A digital passport photo is an image file you upload with an online application, instead of a print you staple to a paper form. For a US passport, you need one to renew online, and the State Department checks the file against the same rules as a printed photo, plus a few of its own for file type and size. This guide covers those file rules, where to get a digital copy in store or online, how the upload works, and how digital and printed photos differ."
+intro: "To get a digital passport photo, ask for the digital copy when a store takes your photo, book a digital photo at a post office that offers it, or take one yourself with a phone. It is an image file you upload with an online application, instead of a print for a paper form. For a US passport, you need one to renew online, and the State Department checks the file against the same rules as a printed photo, plus a few of its own for file type and size. This guide covers those rules, where to get a file, and how the upload works."
 published: 2026-11-06
 last_verified: 2026-11-06
 sources:
@@ -31,6 +31,8 @@ sources:
     url: "https://travel.state.gov/en/passports/apply/help/photos.html"
   - name: "U.S. Department of State: Digital image requirements (visas)"
     url: "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/photos/digital-image-requirements.html"
+  - name: "USPS: Passports"
+    url: "https://www.usps.com/international/passports.htm"
   - name: "Walgreens: Passport photo policy"
     url: "https://www.walgreens.com/topic/information/passport-policy.jsp"
 related:
@@ -97,6 +99,7 @@ Store photo counters offer digital copies in different ways:
 | [Staples](/tool/staples-passport-photos) | On a USB drive, alone or with prints |
 | [FedEx Office](/tool/fedex-office-passport-photos) | On a USB drive, instead of prints, for the same price |
 | [Walmart](/tool/walmart-passport-photos) | Optional USB drive |
+| [Post office](/tool/usps-post-office-passport-photos) | For a fee at many passport locations; you can book a photo-only appointment |
 
 Ask for the digital copy before the photo is taken. Walgreens, for example, says it must be selected at the time of the order.
 
@@ -113,7 +116,7 @@ Not for a US online renewal. The State Department's upload rules say the file mu
 
 Some other forms do accept a scan. Check the rules of the form you are filling in before you scan a print.
 
-## Upload your digital photo for online renewal
+## How to upload a digital passport photo for online renewal
 
 1. **Start your online renewal** on the State Department's website and reach the photo step.
 2. **Upload the original file** from your phone or computer. Do not crop it into a tiny file, add a border or edit it.
@@ -140,9 +143,9 @@ Every US passport issued by domestic passport agencies since August 2007 is an e
 
 ## Frequently Asked Questions
 
-### Can I use a store photo for online renewal?
+### Can I get a digital copy of my passport photo?
 
-Only the digital copy, not a scan or a photo of the print. Ask for the digital copy when you order; some stores email it free, others charge extra or put it on a USB drive.
+Yes, if you ask the store that takes it. For online renewal you need that original file, not a scan or a photo of the print. Ask for the digital copy when you order; some stores email it free, others charge extra or put it on a USB drive.
 
 ### What size should a digital passport photo be?
 

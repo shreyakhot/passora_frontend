@@ -1,7 +1,7 @@
 ---
 title: "Best Passport Photos: Stores, Studios & Apps Compared"
-meta_title: "Best Passport Photos: Best Places & Prices"
-meta_description: "Where is the best place to get passport photos? The fastest, cheapest, best for babies and best digital copy, plus which services guarantee your photo, side by side."
+meta_title: "Best Passport Photos: Best Place to Get Yours"
+meta_description: "The best place to get passport photos: Walmart for price ($7.64), a walk-in counter for speed, Walgreens for a free digital copy, a studio for babies. Compared."
 primary_keyword: "best passport photos"
 supporting_keywords:
   - "best passport pictures"
@@ -38,7 +38,7 @@ related:
 
 ## How we compared passport photo options
 
-We compared each option on five things, using each company's own website and the State Department's photo rules (checked November 6, 2026):
+We compared each option on five things, using each company's own website and the State Department's photo rules (checked November 6, 2026; the prices below were checked again on December 24, 2026):
 
 | Criterion | What we looked at |
 | :--- | :--- |
@@ -50,7 +50,16 @@ We compared each option on five things, using each company's own website and the
 
 No option can promise that the State Department will accept a photo. Only the passport office decides, so check any photo yourself before you send it. Our [overview of passport photos and how to get one](/tool/passport-photo) explains what every photo must show.
 
-## Best passport photo options by need
+## Best place to get passport photos, by need
+
+The best place to get a passport photo depends on what you need most:
+
+- **Lowest store price:** Walmart
+- **Fastest:** a walk-in store photo counter
+- **Free digital copy:** Walgreens
+- **Free retake:** Staples
+- **Babies and young children:** a photo studio, or a white sheet at home
+- **Photo and application in one visit:** a post office with passport services
 
 ### Best for speed
 
@@ -58,7 +67,7 @@ No option can promise that the State Department will accept a photo. Only the pa
 
 ### Best for price
 
-**Taking the photo yourself and printing a 4 × 6 sheet.** One print can hold more than one passport photo and usually costs far less than a store photo. Among stores, Walmart had the lowest price we found: $7.64 for its passport photos on November 6, 2026. Our [guide to what passport photos cost](/tool/passport-photo-cost) compares every price we could confirm.
+**Taking the photo yourself and printing a 4 × 6 sheet.** One print can hold more than one passport photo and usually costs far less than a store photo. Among stores, Walmart had the lowest price we found: $7.64 for its passport photos on December 24, 2026. Our [guide to what passport photos cost](/tool/passport-photo-cost) compares every price we could confirm.
 
 ### Best for babies
 
@@ -74,10 +83,12 @@ No option can promise that the State Department will accept a photo. Only the pa
 
 ## Head-to-head comparison
 
-| Option | Price (Nov 6, 2026) | Walk-in | Digital copy | Retake promise |
+| Option | Price (Dec 24, 2026) | Walk-in | Digital copy | Retake promise |
 | :--- | :--- | :--- | :--- | :--- |
 | [Walmart](/tool/walmart-passport-photos) | $7.64 | Yes | Optional USB | Not stated |
 | [Walgreens](/tool/walgreens-passport-photos) | $16.99 | Yes | Free by email | Not stated |
+| [FedEx Office](/tool/fedex-office-passport-photos) | $15.95 | Yes | USB, instead of prints | Ask in store |
+| [Post office](/tool/usps-post-office-passport-photos) | $15.00 | Usually by appointment | Many locations, for a fee | Ask |
 | [CVS](/tool/cvs-passport-photos) | See CVS's site | Yes | Email, extra, select stores | Not stated |
 | [Staples](/tool/staples-passport-photos) | See Staples' site | Yes | USB or bundle | Free retake |
 | Studio | Varies | Usually by appointment | Often | Ask |
@@ -112,13 +123,13 @@ Our guide to [choosing a professional photographer](/tool/passport-photographer-
 
 ## Frequently Asked Questions
 
-### Where is the best place to get a passport photo?
+### Where is the best place to take a passport photo?
 
 It depends on what you need. A walk-in store is fastest, taking the photo yourself is cheapest, a studio is best for babies, and a store with a free emailed copy, or an online tool, is best if you are renewing online.
 
 ### Which store has the cheapest passport photos?
 
-Of the prices we could confirm on November 6, 2026, Walmart was lowest at $7.64. Prices change and can vary by store, so check before you go.
+Of the prices we could confirm on December 24, 2026, Walmart was lowest at $7.64. Prices change and can vary by store, so check before you go.
 
 ### Do passport photo apps work for a US passport?
 

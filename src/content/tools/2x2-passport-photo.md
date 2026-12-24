@@ -1,7 +1,7 @@
 ---
 title: "2x2 Photo: Size, Requirements & Where to Get a 2x2 Passport Photo"
-meta_title: "2x2 Passport Photo: Size in cm, mm & Pixels"
-meta_description: "A 2x2 passport photo is 2 × 2 inches: 5.1 × 5.1 cm, 51 × 51 mm, or 600 × 600 pixels at 300 dpi. Which documents use it, where the head goes and where to get one."
+meta_title: "2x2 Passport Photo: Picture Size in cm & Pixels"
+meta_description: "2x2 picture size: 2 × 2 inches, 5.1 × 5.1 cm, 51 × 51 mm, or 600 × 600 pixels at 300 dpi. Which documents use it, where the head goes and how to get one."
 primary_keyword: "2x2 passport photo"
 supporting_keywords:
   - "2x2 photo"
@@ -60,7 +60,9 @@ Driver's licences, state ID cards and trusted traveller cards are usually photog
 
 USCIS form instructions set their own details. Form I-485, for example, asks for two identical colour photos on thin glossy paper, unmounted and unretouched, and several USCIS form instructions ask you to write your name and A-Number lightly in pencil or felt pen on the back. Always follow the instructions for the form you are filing.
 
-## 2x2 size in pixels, cm and mm
+## 2x2 picture size in pixels, cm and mm
+
+A 2x2 picture is 600 × 600 pixels at 300 dpi, 5.1 × 5.1 cm or 51 × 51 mm.
 
 | Unit | 2 × 2 inch photo |
 | :--- | :--- |
@@ -119,7 +121,7 @@ The two are not interchangeable: cutting a 2 × 2 photo down to 35 × 45 mm make
 
 ## Frequently Asked Questions
 
-### What is 2x2 in cm?
+### What is the 2x2 picture size in cm?
 
 About 5.1 × 5.1 cm (51 × 51 mm). Two inches is exactly 5.08 cm.
 

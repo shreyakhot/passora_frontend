@@ -1,7 +1,7 @@
 ---
-title: "Costco Passport Photos: Availability, Cost & Costco Canada Options"
-meta_title: "Costco Passport Photos: Photo Centers Closed"
-meta_description: "Does Costco do passport photos? No: Costco closed its photo centres in the US and Canada on February 14, 2021. What Costco still offers and where to go instead."
+title: "Costco Passport Photos: Availability, Cost & Costco Canada"
+meta_title: "Costco Passport Photos: Closed in US & Canada"
+meta_description: "Costco passport photo cost? None: Costco stopped taking them in the US and Canada on February 14, 2021. What replaced the photo centres, and stores from $7.64."
 primary_keyword: "costco passport photos"
 supporting_keywords:
   - "costco passport"
@@ -13,9 +13,9 @@ cluster: retailer-brands
 page_type: "Brand / retailer page"
 hub: false
 country_code: US
-intro: "Costco passport photos are no longer available. Costco closed the photo department in all of its warehouses on February 14, 2021, in both the US and Canada, and passport photos ended with it. No warehouse takes them today, whatever an old listing says, and a membership does not change that. This guide explains what happened, what Costco's online photo service still does, and the closest alternatives in the US and Canada."
+intro: "Costco passport photos are no longer available. Costco closed the photo department in all of its warehouses on February 14, 2021, in both the US and Canada, and passport photos ended with it. No warehouse takes them today, whatever an old listing says, and a membership does not change that. This guide explains what happened, what Costco's photo page offers now, and the closest alternatives in the US and Canada."
 published: 2026-11-16
-last_verified: 2026-11-16
+last_verified: 2026-12-24
 sources:
   - name: "Costco Canada: Photo Centre information"
     url: "https://www.costco.ca/photo-centre-information.html"
@@ -50,13 +50,15 @@ Today the only Costco photo service is online. In the US, Costco's photo page no
 
 There is no current Costco passport photo price, because the service no longer exists. Any price you find online dates from before 2021.
 
-For what other stores charge today, with the date each price was checked, see our [guide to what passport photos cost](/tool/passport-photo-cost). For comparison, on **November 16, 2026**, Walmart's passport photos page listed a passport photo at **$7.64**, for pickup at a Walmart Photo Center.
+For what other stores charge today, with the date each price was checked, see our [guide to what passport photos cost](/tool/passport-photo-cost). For comparison, on **December 24, 2026**, Walmart's passport photos page listed a passport photo at **$7.64**, for pickup at a Walmart Photo Center.
 
 ## Costco Canada passport photos
 
-Costco Canada closed its photo centres on the **same day, February 14, 2021**, and its notice says passport photos "will no longer be available". Members can still order prints and photo products online through the Costco Photo Centre website, for delivery.
+Costco in Canada does not take passport photos. It closed its photo centres on the **same day, February 14, 2021**, and its notice says passport photos "will no longer be available". The old Costco Photo Centre web address now leads to a Costco Canada page promoting **Shutterfly**, for personalized gifts and keepsakes, not passport photos.
 
 For a Canadian passport, this matters more than in the US: the photo must be taken by a commercial photographer or studio, who writes the studio's name, address and the date on the back. Pharmacies and photo studios do this. Shoppers Drug Mart, for example, says its stores take passport photos without an appointment, as well as citizenship, PR card and visa photos. Our [guide to Canadian photo rules](/tool/canadian-passport-photos) covers the size (50 × 70 mm) and what to check before you pay.
+
+**En français :** Costco ne prend plus de photos de passeport. Ses centres photo au Canada ont fermé le 14 février 2021.
 
 ## Is there a Costco Photo Center near me?
 
@@ -86,7 +88,7 @@ No. Costco Canada closed its photo centres on the same day, and its notice says 
 
 ### Can I order passport photos from Costco online?
 
-No. Costco's online photo service makes prints and photo products. It does not take passport photos or check them against government rules.
+No. Costco's photo page now promotes Shutterfly, which makes prints and photo products. It does not take passport photos or check them against government rules.
 
 ### Where is the closest alternative to Costco for passport photos?
 

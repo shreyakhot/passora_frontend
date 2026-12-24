@@ -1,7 +1,7 @@
 ---
-title: "Passport Photos Near Me: How to Find the Right Place"
-meta_title: "Passport Photos Near Me: Where to Get One Taken"
-meta_description: "Where to get a passport photo taken near you: pharmacies, post offices, shipping stores and studios, how to use the official locator, and what to check first."
+title: "Passport Photos Near Me: Where to Get Your Passport Photo Taken"
+meta_title: "Where to Get Passport Photos Near Me: Locations"
+meta_description: "Where can you get a passport photo taken? Pharmacies, Walmart, Staples, FedEx Office, many post offices and studios. How to find the nearest open location."
 primary_keyword: "passport photos near me"
 supporting_keywords:
   - "passport photo near me"
@@ -19,7 +19,7 @@ cluster: retailer-brands
 page_type: "Local hub / locator"
 hub: true
 country_code: US
-intro: "Searching for passport photos near me usually turns up a mix of pharmacies, post offices, print shops and studios. Most of them can take a photo while you wait, but services, opening hours and appointment rules differ from one location to the next. This guide explains which types of places in the US offer passport photos, how to find one with the official locator, and what to check so you only make the trip once."
+intro: "You can get a passport photo taken at pharmacies such as CVS and Walgreens, at Walmart and Staples stores, at FedEx Office, at many post offices and at local photo studios. Most take the photo while you wait. If you searched for passport photos near me, this guide compares those places, shows how to find the nearest location, and lists what to check so you only make the trip once."
 published: 2026-10-16
 last_verified: 2026-10-16
 sources:
@@ -36,9 +36,9 @@ related:
   - passport-photo-cost
 ---
 
-## Where to get a passport photo taken near you
+## Where can I get my passport photo taken?
 
-In the US, the State Department says you can get a passport photo from an acceptance facility that takes photos, "any company that offers photo services," or a friend or family member. In practice, most people use one of these:
+At a pharmacy, a big-box or office store, a shipping and print store, a post office with passport services, or a photo studio. In the US, the State Department says you can get a passport photo from an acceptance facility that takes photos, "any company that offers photo services," or a friend or family member. In practice, most people use one of these:
 
 | Type of place | Examples | Good for | Check before you go |
 | :--- | :--- | :--- | :--- |
@@ -51,6 +51,17 @@ In the US, the State Department says you can get a passport photo from an accept
 A few chains you may remember no longer offer this. Rite Aid has closed its stores, and Costco closed its in-store photo centres. See our list of [other stores that take passport photos](/tool/other-stores-that-take-passport-photos) for smaller chains.
 
 Prices change often and vary by location, so we do not list them here. Our [comparison of passport photo prices](/tool/passport-photo-cost) explains what drives the cost and how the options compare.
+
+## How to find the nearest passport photo location
+
+Each place that takes passport photos has its own way to look up a location:
+
+- **Pharmacies and stores:** open the chain's store locator, choose a store near you and look for passport photos or a photo centre in its list of services. Check the photo counter's hours, not only the store's.
+- **FedEx Office:** FedEx says any FedEx Office location takes them. Other FedEx counters are mainly for shipping.
+- **Post offices:** use the USPS appointment scheduler, which searches by location and lets you book a photo on its own.
+- **Studios:** search a map for "passport photo studio", then phone to confirm the size and price.
+
+If time matters most, see [how to get a photo the same day](/tool/same-day-instant-passport-photos). If you have several places nearby and want to choose between them, see [which option is best for price, speed or babies](/tool/best-passport-photos).
 
 ## Use the official locator to apply and get photos in one trip
 

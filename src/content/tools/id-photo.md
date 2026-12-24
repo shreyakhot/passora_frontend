@@ -1,7 +1,7 @@
 ---
 title: "ID Photos: Size, Requirements & Where to Get ID Pictures Near You"
-meta_title: "ID Photo Requirements, Size & Where to Get One"
-meta_description: "ID photo requirements and sizes: 2 × 2 in for US passports, visas and USCIS forms; 35 × 45 mm in the UK and Europe. Which IDs need your photo and how to take one."
+meta_title: "ID Photos: ID Picture Size & Requirements"
+meta_description: "ID photo requirements and ID picture size: 2 × 2 in for US passports, visas and USCIS forms, 35 × 45 mm in the UK and Europe. Which IDs need a photo from you."
 primary_keyword: "id photos"
 supporting_keywords:
   - "id photo near me"
@@ -54,7 +54,7 @@ related:
 
 ## What is an ID photo?
 
-An ID photo is a recent photo of your head and shoulders, taken straight on against a plain background, that identifies you on a document. "Passport photo" and "ID photo" are often used to mean the same thing, and phrases like "passport ID photo" or "passport photo ID" usually mean one of two things: a photo for a passport, or a passport-style photo for another ID.
+An ID photo, or ID picture, is a recent photo of your head and shoulders, taken straight on against a plain background, that identifies you on a document. "Passport photo" and "ID photo" are often used to mean the same thing, and phrases like "passport ID photo" or "passport photo ID" usually mean one of two things: a photo for a passport, or a passport-style photo for another ID.
 
 The difference matters because ID documents work in two ways:
 
@@ -62,6 +62,10 @@ The difference matters because ID documents work in two ways:
 - **The office takes the photo.** Driver's licences, state ID cards and trusted traveller cards are usually photographed when you apply, so you bring nothing.
 
 Check which kind your document is before you pay for photos.
+
+### ID photo vs photo ID
+
+The two terms sound alike but mean different things. An **ID photo** is the picture itself. A **photo ID** is an official document with your picture on it, such as a passport, a driver's licence or a state ID card. If an office asks you to "bring photo ID", it wants the document, not a loose photo.
 
 ## ID photo vs passport photo
 
@@ -86,7 +90,7 @@ When a document asks you to supply the photo, its rules are usually close to pas
 
 Other documents set their own size and can differ on details. USCIS green card photos, for example, must be taken within 30 days of filing. Always read the instructions for your document.
 
-## ID photo size by document
+## ID picture size by document
 
 | Document | Photo size |
 | :--- | :--- |
@@ -143,7 +147,7 @@ Our [step-by-step guide to a photo at home](/tool/passport-photo-at-home) covers
 
 ## Frequently Asked Questions
 
-### What size is an ID photo?
+### What size is an ID picture?
 
 It depends on the document. US passports, visas and immigration forms use 2 × 2 inches; the UK and much of Europe use 35 × 45 mm. Driver's licences and many other cards are photographed at the office, so you do not need to know a size.
 

@@ -1,7 +1,7 @@
 ---
 title: "FedEx Passport Photo at FedEx Office (Kinko's): Cost, Locations & Renewal Info"
-meta_title: "FedEx Passport Photo: $15.95 at FedEx Office"
-meta_description: "Does FedEx do passport photos? Yes, at any FedEx Office (formerly Kinko's), with no appointment: $15.95 for two 2 × 2 prints or a USB copy on November 26, 2026."
+meta_title: "FedEx Passport Photo Cost: $15.95 (Kinko's)"
+meta_description: "FedEx Office (formerly Kinko's) takes passport photos for $15.95 (Dec 24, 2026): two 2 × 2 prints or a digital copy. No appointment, ready in minutes."
 primary_keyword: "fedex passport photo"
 supporting_keywords:
   - "fedex office passport photo"
@@ -19,9 +19,9 @@ cluster: retailer-brands
 page_type: "Brand / retailer page"
 hub: false
 country_code: US
-intro: "A FedEx passport photo is taken at a FedEx Office store, the print and copy shops that used to be called Kinko's. There is no appointment, the photo takes a few minutes, and for one price you choose two printed 2 × 2 inch photos or a digital copy on a USB drive. This guide covers the price, what you get, how to find a store, and what FedEx can and cannot do if you are renewing a passport."
+intro: "A FedEx passport photo costs $15.95 at FedEx Office, the print and copy shops that used to be called Kinko's (price checked December 24, 2026). There is no appointment, the photo is ready in minutes, and for that price you choose two printed 2 × 2 inch photos or a digital copy on a USB drive. This guide covers the price, what you get, how to find a store, and what FedEx can and cannot do if you are renewing a passport."
 published: 2026-11-11
-last_verified: 2026-11-26
+last_verified: 2026-12-24
 sources:
   - name: "FedEx Office: Passport photos (store page)"
     url: "https://local.fedex.com/en-us/tx/houston/office-0924/passport-photos"
@@ -48,9 +48,11 @@ FedEx Office also takes photos for other countries' passports and visas. Tell th
 
 ## FedEx passport photo cost
 
-On **November 26, 2026**, a FedEx Office store page listed passport photos at **$15.95**: "choose between two 2" x 2" printed photos or a digital copy provided on a convenient USB drive." FedEx's passport services page lists visa photos from the same price.
+On **December 24, 2026**, a FedEx Office store page listed passport photos at **$15.95**: "choose between two 2" x 2" printed photos or a digital copy provided on a convenient USB drive." FedEx's passport services page lists visa photos from the same price.
 
-Note the "or": the price covers prints **or** a USB copy, not both. Prices can vary by store, so check with your local store. For other stores' prices, see our [guide to what passport photos cost](/tool/passport-photo-cost).
+Note the "or": the price covers prints **or** a USB copy, not both. Prices can vary by store, so check with your local store.
+
+On the same day, the post office listed a $15.00 photo fee, Walgreens $16.99 and Walmart $7.64. We could not confirm a CVS price on its own site. For more stores, see our [guide to what passport photos cost](/tool/passport-photo-cost).
 
 ## Does FedEx Kinko's do passport photos?
 
@@ -68,7 +70,7 @@ Find a store with the FedEx Office store locator, which lists each store's hours
 
 The photo service needs a team member free to take it. Phone ahead if you are going at a busy time or near closing.
 
-## Can you renew a passport at FedEx?
+## Can you renew a passport at FedEx Kinko's?
 
 Not directly. FedEx says: "FedEx Office is not a passport acceptance facility and does not issue passports or other travel documents." What it offers:
 
@@ -102,7 +104,7 @@ Every option near you is compared in our guide to [nearby places that take passp
 
 ### How much is a passport photo at FedEx?
 
-A FedEx Office store page listed $15.95 on November 26, 2026, for two 2 × 2 inch prints or a digital copy on a USB drive. Check with your local store.
+A FedEx Office store page listed $15.95 on December 24, 2026, for two 2 × 2 inch prints or a digital copy on a USB drive. Check with your local store.
 
 ### Do I need an appointment at FedEx Office?
 
