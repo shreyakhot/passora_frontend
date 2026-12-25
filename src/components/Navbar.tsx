@@ -1,6 +1,13 @@
 "use client";
 
-import { useState, useEffect, useRef, type ReactNode } from "react";
+import {
+  useState,
+  useEffect,
+  useRef,
+  type FocusEvent,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+} from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -11,11 +18,15 @@ import {
   ArrowRight,
   Wand2,
   Printer,
-  BookOpen,
-  MapPin,
-  Camera,
+  Laptop,
+  Smartphone,
+  IdCard,
+  BookUser,
+  RefreshCw,
+  Baby,
+  Stamp,
+  Landmark,
   Ruler,
-  Globe,
   type LucideIcon,
 } from "lucide-react";
 import { LOGO_PATH, SITE_NAME } from "@/lib/site";
@@ -27,69 +38,188 @@ export interface NavLinkItem {
   rel?: string;
 }
 
-export interface PhotoToolMenuItem {
+export interface ToolsMenuItem {
   title: string;
   description: string;
   href: string;
-  icon: LucideIcon;
+  /** Tile content: a Lucide icon, or a flag emoji for country entries. */
+  icon: LucideIcon | string;
   badge?: string;
 }
 
-export interface GuideMenuItem {
-  title: string;
-  href: string;
-  icon: LucideIcon;
+export interface ToolsMenuGroup {
+  heading: string;
+  items: ToolsMenuItem[];
 }
 
-export const PHOTO_TOOLS_MENU: {
-  creators: PhotoToolMenuItem[];
-  guides: GuideMenuItem[];
-} = {
-  creators: [
-    {
-      title: "Passport Photo Maker",
-      description: "Upload a photo, get it sized for your country",
-      href: "/passport-size-photo-maker",
-      icon: Wand2,
-      badge: "Popular",
-    },
-    {
-      title: "Print Template Generator",
-      description: "4×6″, 5×7″ & A4 multi-photo print sheets",
-      href: "/passport-photo-print-template-generator",
-      icon: Printer,
-      badge: "Free",
-    },
-  ],
-  /** Hub guide of each /tool topic (published, so the links never 404). */
-  guides: [
-    {
-      title: "Passport photo basics",
-      href: "/tool/passport-photo",
-      icon: BookOpen,
-    },
-    {
-      title: "Where to get photos taken",
-      href: "/tool/passport-photos-near-me",
-      icon: MapPin,
-    },
-    {
-      title: "Make and print your own",
-      href: "/tool/online-passport-photo-maker",
-      icon: Camera,
-    },
-    {
-      title: "Sizes and photo rules",
-      href: "/tool/passport-photo-requirements",
-      icon: Ruler,
-    },
-    {
-      title: "Visa and country photos",
-      href: "/tool/visa-photo",
-      icon: Globe,
-    },
-  ],
-};
+/** Columns of the Tools menu. Every /tool link must be a published guide. */
+export const TOOLS_MENU: ToolsMenuGroup[] = [
+  {
+    heading: "Make your photo",
+    items: [
+      {
+        title: "Passport Photo Maker",
+        description: "Sized for your country",
+        href: "/passport-size-photo-maker",
+        icon: Wand2,
+        badge: "Popular",
+      },
+      {
+        title: "Print Template Generator",
+        description: "4×6″, 5×7″ & A4 print sheets",
+        href: "/passport-photo-print-template-generator",
+        icon: Printer,
+        badge: "Free",
+      },
+      {
+        title: "Digital Passport Photo",
+        description: "For online applications",
+        href: "/tool/digital-passport-photo",
+        icon: Laptop,
+      },
+      {
+        title: "Passport Photo by Phone",
+        description: "iPhone & Android settings",
+        href: "/tool/take-passport-photo-with-phone",
+        icon: Smartphone,
+      },
+      {
+        title: "ID Photo",
+        description: "Licences, permits & badges",
+        href: "/tool/id-photo",
+        icon: IdCard,
+      },
+    ],
+  },
+  {
+    heading: "Passports & visas",
+    items: [
+      {
+        title: "Passport Photo",
+        description: "Size, rules & where to get one",
+        href: "/tool/passport-photo",
+        icon: BookUser,
+      },
+      {
+        title: "Passport Renewal Photo",
+        description: "By mail, online or in person",
+        href: "/tool/passport-application-photo",
+        icon: RefreshCw,
+      },
+      {
+        title: "Baby Passport Photo",
+        description: "Newborns & infants",
+        href: "/tool/infant-newborn-passport-photo",
+        icon: Baby,
+      },
+      {
+        title: "Visa Photo",
+        description: "Size, background & rules",
+        href: "/tool/visa-photo",
+        icon: Stamp,
+      },
+      {
+        title: "Immigration Photo",
+        description: "Green card, citizenship & EAD",
+        href: "/tool/uscis-immigration-photos",
+        icon: Landmark,
+      },
+    ],
+  },
+  {
+    heading: "Countries & sizes",
+    items: [
+      {
+        title: "US Passport & Visa",
+        description: "2 × 2 in",
+        href: "/tool/2x2-passport-photo",
+        icon: "🇺🇸",
+      },
+      {
+        title: "Schengen Visa Photo",
+        description: "35 × 45 mm",
+        href: "/tool/schengen-eu-photo-size",
+        icon: "🇪🇺",
+      },
+      {
+        title: "Indian Passport & OCI",
+        description: "35 × 45 mm / square",
+        href: "/tool/indian-passport-photo-oci-photo",
+        icon: "🇮🇳",
+      },
+      {
+        title: "Canadian Passport",
+        description: "50 × 70 mm",
+        href: "/tool/canadian-passport-photos",
+        icon: "🇨🇦",
+      },
+      {
+        title: "35 × 45 mm Photo Size",
+        description: "The most widely used size",
+        href: "/tool/35x45mm-passport-photo",
+        icon: Ruler,
+      },
+    ],
+  },
+];
+
+/** The Tools menu columns, shared by the desktop panel and the mobile drawer. */
+function ToolsMenuGroups({
+  idPrefix,
+  onNavigate,
+}: {
+  idPrefix: string;
+  onNavigate: () => void;
+}) {
+  return TOOLS_MENU.map((group, index) => {
+    const headingId = `${idPrefix}-group-${index}`;
+    return (
+      <div key={group.heading}>
+        <p
+          id={headingId}
+          className="mb-1 px-2 text-[11px] font-bold uppercase tracking-wider text-ink-500"
+        >
+          {group.heading}
+        </p>
+        <ul className="m-0 list-none p-0" aria-labelledby={headingId}>
+          {group.items.map(({ icon: Icon, ...item }) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                onClick={onNavigate}
+                className="group/item flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-ink-50 focus-ring"
+              >
+                <span
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-ink-200 bg-ink-50 text-sm font-medium text-ink-950 transition-colors group-hover/item:border-brand-600 group-hover/item:bg-white"
+                  aria-hidden="true"
+                >
+                  {typeof Icon === "string" ? (
+                    Icon
+                  ) : (
+                    <Icon className="h-[18px] w-[18px] text-brand-600" />
+                  )}
+                </span>
+                <span className="min-w-0">
+                  <span className="flex items-center gap-2 text-sm font-semibold text-ink-950 transition-colors group-hover/item:text-brand-700">
+                    {item.title}
+                    {item.badge && (
+                      <span className="shrink-0 rounded-full bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
+                        {item.badge}
+                      </span>
+                    )}
+                  </span>
+                  <span className="mt-0.5 block text-xs text-ink-500">
+                    {item.description}
+                  </span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    );
+  });
+}
 
 /** Brand name with the part after the first "-" or space in the brand colour. */
 export function BrandWordmark({ name = SITE_NAME }: { name?: string }) {
@@ -147,6 +277,7 @@ export default function Navbar({
   const [toolsDropdownOpen, setToolsDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const dropdownTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const toolsMenuRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
 
   const isToolsActive =
@@ -166,6 +297,18 @@ export default function Navbar({
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, []);
 
+  // A tap or click outside the open Tools menu closes it
+  useEffect(() => {
+    if (!toolsDropdownOpen) return;
+    function onPointerDown(e: PointerEvent) {
+      if (!toolsMenuRef.current?.contains(e.target as Node)) {
+        setToolsDropdownOpen(false);
+      }
+    }
+    document.addEventListener("pointerdown", onPointerDown);
+    return () => document.removeEventListener("pointerdown", onPointerDown);
+  }, [toolsDropdownOpen]);
+
   // Stronger surface once the page has scrolled
   useEffect(() => {
     function onScroll() {
@@ -176,19 +319,30 @@ export default function Navbar({
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const handleMouseEnterTools = () => {
+  // Hover is for mice only: a tap also fires "enter", and the click that
+  // follows it would close the menu again.
+  const handlePointerEnterTools = (e: ReactPointerEvent) => {
+    if (e.pointerType !== "mouse") return;
     if (dropdownTimeoutRef.current) clearTimeout(dropdownTimeoutRef.current);
     setToolsDropdownOpen(true);
   };
 
-  const handleMouseLeaveTools = () => {
+  const handlePointerLeaveTools = (e: ReactPointerEvent) => {
+    if (e.pointerType !== "mouse") return;
     dropdownTimeoutRef.current = setTimeout(() => {
       setToolsDropdownOpen(false);
     }, 150);
   };
 
+  // Tabbing past the last link closes the menu
+  const handleBlurTools = (e: FocusEvent<HTMLDivElement>) => {
+    if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) {
+      setToolsDropdownOpen(false);
+    }
+  };
+
   const linkBase =
-    "group relative inline-flex items-center gap-1 rounded-md px-3 py-2 text-sm font-medium transition-colors focus-ring";
+    "group relative inline-flex items-center gap-1 whitespace-nowrap rounded-md px-2 py-2 text-sm font-medium transition-colors focus-ring xl:px-3";
   const linkIdle = "text-ink-800 hover:text-ink-950";
   const linkActive = "text-ink-950";
   const underlineBase =
@@ -207,7 +361,7 @@ export default function Navbar({
         {/* Brand */}
         <Link
           href={brandHref}
-          className="flex items-center gap-2.5 rounded-lg py-1 pr-2 text-lg font-bold text-ink-950 transition-opacity hover:opacity-90 focus-ring sm:text-xl"
+          className="flex shrink-0 items-center gap-2.5 whitespace-nowrap rounded-lg py-1 pr-2 text-lg font-bold text-ink-950 transition-opacity hover:opacity-90 focus-ring sm:text-xl"
           aria-label={`${SITE_NAME} homepage`}
         >
           {logoSrc && (
@@ -225,21 +379,23 @@ export default function Navbar({
 
         {/* Desktop nav */}
         <nav
-          className="hidden items-center gap-1 lg:flex"
+          className="hidden h-full items-center gap-1 lg:flex"
           aria-label={ariaLabel}
         >
           {showToolsDropdown && (
             <div
-              className="relative"
-              onMouseEnter={handleMouseEnterTools}
-              onMouseLeave={handleMouseLeaveTools}
+              ref={toolsMenuRef}
+              className="flex h-full items-center"
+              onPointerEnter={handlePointerEnterTools}
+              onPointerLeave={handlePointerLeaveTools}
+              onBlur={handleBlurTools}
             >
               <button
                 type="button"
                 onClick={() => setToolsDropdownOpen((prev) => !prev)}
                 className={`${linkBase} ${isToolsActive || toolsDropdownOpen ? linkActive : linkIdle}`}
                 aria-expanded={toolsDropdownOpen}
-                aria-haspopup="true"
+                aria-controls="tools-menu"
               >
                 <span className="relative inline-block py-0.5">
                   Tools
@@ -256,98 +412,33 @@ export default function Navbar({
 
               {toolsDropdownOpen && (
                 <div
-                  className="absolute left-0 top-full z-50 mt-2 w-[600px] overflow-hidden rounded-2xl border border-ink-200 bg-white p-2 text-left shadow-lift animate-fade-in"
-                  role="menu"
-                  aria-orientation="vertical"
+                  id="tools-menu"
+                  className="absolute inset-x-0 top-full z-50 mx-auto w-[min(60rem,calc(100vw-4rem))] pt-2"
                 >
-                  <div className="grid grid-cols-[1fr_220px] gap-2">
-                    <div>
-                      <p className="px-3 pb-1 pt-2 text-[11px] font-bold uppercase tracking-wider text-ink-500">
-                        Photo tools
-                      </p>
-                      {PHOTO_TOOLS_MENU.creators.map((tool) => {
-                        const Icon = tool.icon;
-                        return (
-                          <Link
-                            key={tool.href}
-                            href={tool.href}
-                            onClick={() => setToolsDropdownOpen(false)}
-                            className="group/item flex items-start gap-3 rounded-xl border border-transparent p-3 transition-colors hover:border-brand-100 hover:bg-brand-50/60"
-                            role="menuitem"
-                          >
-                            <span className="icon-tile h-10 w-10">
-                              <Icon className="h-5 w-5" aria-hidden="true" />
-                            </span>
-                            <span className="min-w-0">
-                              <span className="flex items-center gap-2">
-                                <span className="text-sm font-bold text-ink-950 transition-colors group-hover/item:text-brand-700">
-                                  {tool.title}
-                                </span>
-                                {tool.badge && (
-                                  <span className="rounded-full border border-brand-200 bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
-                                    {tool.badge}
-                                  </span>
-                                )}
-                              </span>
-                              <span className="mt-0.5 block text-xs text-ink-500">
-                                {tool.description}
-                              </span>
-                            </span>
-                          </Link>
-                        );
-                      })}
+                  <div className="max-h-[calc(100vh-5.5rem)] overflow-y-auto rounded-2xl border border-ink-200 bg-white text-left shadow-lift animate-fade-in">
+                    <div className="grid grid-cols-3 gap-x-4 px-5 pb-4 pt-5">
+                      <ToolsMenuGroups
+                        idPrefix="tools-menu"
+                        onNavigate={() => setToolsDropdownOpen(false)}
+                      />
                     </div>
-                    <div className="rounded-xl bg-ink-50 p-2">
-                      <p className="px-2 pb-1 pt-1 text-[11px] font-bold uppercase tracking-wider text-ink-500">
-                        Photo guides
-                      </p>
-                      <ul className="m-0 list-none p-0">
-                        {PHOTO_TOOLS_MENU.guides.map((guide) => {
-                          const Icon = guide.icon;
-                          return (
-                            <li key={guide.href}>
-                              <Link
-                                href={guide.href}
-                                onClick={() => setToolsDropdownOpen(false)}
-                                className="flex items-center gap-2.5 rounded-lg px-2 py-2 text-sm font-semibold text-ink-800 transition-colors hover:bg-white hover:text-brand-700"
-                                role="menuitem"
-                              >
-                                <Icon
-                                  className="h-4 w-4 shrink-0 text-brand-600"
-                                  aria-hidden="true"
-                                />
-                                {guide.title}
-                              </Link>
-                            </li>
-                          );
-                        })}
-                      </ul>
+                    <div className="flex items-center justify-between gap-4 border-t border-ink-200 bg-ink-50 px-7 py-3.5">
+                      <span className="flex items-center gap-2 text-xs font-medium text-ink-600">
+                        <span
+                          className="h-2 w-2 rounded-full bg-brand-600"
+                          aria-hidden="true"
+                        />
+                        50+ country photo formats
+                      </span>
                       <Link
                         href="/tool"
                         onClick={() => setToolsDropdownOpen(false)}
-                        className="mt-1 inline-flex items-center gap-1 px-2 py-1.5 text-xs font-bold text-brand-700 hover:text-brand-800"
-                        role="menuitem"
+                        className="inline-flex items-center gap-1.5 rounded-md text-sm font-bold text-ink-950 transition-colors hover:text-brand-700 focus-ring"
                       >
-                        All guides
-                        <ArrowRight
-                          className="h-3.5 w-3.5"
-                          aria-hidden="true"
-                        />
+                        Browse all photo guides
+                        <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </Link>
                     </div>
-                  </div>
-                  <div className="mt-1 flex items-center justify-between rounded-xl bg-ink-50 px-3 py-2.5">
-                    <span className="text-xs font-medium text-ink-600">
-                      50+ country photo formats
-                    </span>
-                    <Link
-                      href="/passport-size-photo-maker"
-                      onClick={() => setToolsDropdownOpen(false)}
-                      className="inline-flex items-center gap-1 text-xs font-bold text-brand-700 hover:text-brand-800"
-                    >
-                      Create a photo
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </Link>
                   </div>
                 </div>
               )}
@@ -381,7 +472,7 @@ export default function Navbar({
           {ctaText && (
             <Link
               href={ctaHref}
-              className="btn-brand hidden px-4 py-2.5 text-xs sm:inline-flex sm:text-[13px]"
+              className="btn-brand hidden whitespace-nowrap px-4 py-2.5 text-xs sm:inline-flex sm:text-[13px]"
             >
               {ctaText}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -444,55 +535,17 @@ export default function Navbar({
                   </button>
 
                   {mobileToolsOpen && (
-                    <div className="mt-1 space-y-1 rounded-xl border border-ink-200 bg-ink-50 p-2">
-                      {PHOTO_TOOLS_MENU.creators.map((tool) => {
-                        const Icon = tool.icon;
-                        return (
-                          <Link
-                            key={tool.href}
-                            href={tool.href}
-                            onClick={() => setMobileOpen(false)}
-                            className="flex items-center gap-3 rounded-xl px-2.5 py-2.5 text-sm font-semibold text-ink-800 hover:bg-white"
-                          >
-                            <Icon
-                              className="h-4 w-4 shrink-0 text-brand-600"
-                              aria-hidden="true"
-                            />
-                            <span className="truncate">{tool.title}</span>
-                            {tool.badge && (
-                              <span className="ml-auto shrink-0 rounded-full border border-brand-200 bg-brand-100 px-2 py-0.5 text-[10px] font-bold text-brand-700">
-                                {tool.badge}
-                              </span>
-                            )}
-                          </Link>
-                        );
-                      })}
-                      <p className="px-2.5 pb-1 pt-3 text-[11px] font-bold uppercase tracking-wider text-ink-500">
-                        Photo guides
-                      </p>
-                      {PHOTO_TOOLS_MENU.guides.map((guide) => {
-                        const Icon = guide.icon;
-                        return (
-                          <Link
-                            key={guide.href}
-                            href={guide.href}
-                            onClick={() => setMobileOpen(false)}
-                            className="flex items-center gap-3 rounded-xl px-2.5 py-2.5 text-sm font-semibold text-ink-800 hover:bg-white"
-                          >
-                            <Icon
-                              className="h-4 w-4 shrink-0 text-brand-600"
-                              aria-hidden="true"
-                            />
-                            <span className="truncate">{guide.title}</span>
-                          </Link>
-                        );
-                      })}
+                    <div className="mt-1 space-y-4 rounded-xl border border-ink-200 px-1.5 pb-2 pt-4">
+                      <ToolsMenuGroups
+                        idPrefix="mobile-tools"
+                        onNavigate={() => setMobileOpen(false)}
+                      />
                       <Link
                         href="/tool"
                         onClick={() => setMobileOpen(false)}
-                        className="flex items-center gap-1 rounded-xl px-2.5 py-2.5 text-sm font-bold text-brand-700 hover:bg-white"
+                        className="flex min-h-11 items-center gap-1.5 rounded-xl px-2 text-sm font-bold text-brand-700 hover:bg-ink-50"
                       >
-                        All guides
+                        Browse all photo guides
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />
                       </Link>
                     </div>

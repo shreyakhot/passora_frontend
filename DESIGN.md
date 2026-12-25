@@ -98,7 +98,7 @@ All buttons are ≥44px tall, rounded 0.75rem and bold (`.btn-outline-brand` is 
 
 ### Navigation (`Navbar.tsx`)
 
-Sticky, solid white with a bottom border; a soft shadow appears on scroll. Plain text links with an indigo underline on hover and when active, a "Tools" dropdown (Lucide icon tiles), a compact `.btn-brand` CTA and a full-width mobile drawer below `lg`.
+Sticky, solid white with a bottom border; a soft shadow appears on scroll. Plain text links with an indigo underline on hover and when active, a "Tools" panel (60rem, centred under the header; three titled columns from `TOOLS_MENU` with bordered icon tiles, a title and a short description, plus a footer link to `/tool`; the mobile drawer lists the same groups), a compact `.btn-brand` CTA and a full-width mobile drawer below `lg`.
 
 ### Footer (`Footer.tsx`)
 
