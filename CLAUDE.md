@@ -158,6 +158,7 @@ frontend/
 │   │   ├── ContactForm.tsx
 │   │   ├── FaqAccordion.tsx
 │   │   ├── Footer.tsx         # Site footer with brand and link groups
+│   │   ├── HeroPhoto.tsx      # Homepage sample photo with SVG size guides
 │   │   ├── JsonLd.tsx         # Schema.org JSON-LD structured data graph
 │   │   ├── Navbar.tsx         # Sticky header with brand logo & mobile menu
 │   │   ├── OfficialPhotoNotice.tsx # "Confirm the rules with your issuing authority" notice

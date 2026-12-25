@@ -106,7 +106,9 @@ Flat `ink-950`: an optional CTA band (`showCta`, default on), brand column with 
 
 ### Homepage (`src/app/page.tsx`)
 
-Sections in order: `#hero` (copy, stat chips, sample photo, country chips), `#studio` (centred heading + `PhotoMakerStudio`), `#how-it-works` (three step cards), `#features` (equal 3-column card grid), `#trust` (2×2 cards), `#photo-rules` (stacked cards, 56rem max), `#pricing` (Standard with a 2px indigo border, Expert Edit with a grey one; prices from `getPlanPricing()`), `#faq` (centred accordion; answers must match the FAQPage JSON-LD).
+Sections in order: `#hero` (copy, stat chips, `HeroPhoto` card, country chips), `#studio` (centred heading + `PhotoMakerStudio`), `#how-it-works` (three step cards), `#features` (equal 3-column card grid), `#trust` (2×2 cards), `#photo-rules` (stacked cards, 56rem max), `#pricing` (Standard with a 2px indigo border, Expert Edit with a grey one; prices from `getPlanPricing()`), `#faq` (centred accordion; answers must match the FAQPage JSON-LD).
+
+`HeroPhoto.tsx` shows a clean sample photo on a `brand-50` card. The size guides and labels are an SVG overlay in `brand-*` colours, drawn to scale (1 mm = 9 units), so never bake lines or text into the photo file. Head sizes shown must match the guides in `src/content/tools`.
 
 ### Photo Studio (`PhotoMakerStudio.tsx`)
 

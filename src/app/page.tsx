@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
 import {
   Upload,
   Shield,
@@ -24,6 +23,7 @@ import {
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
+import HeroPhoto from "@/components/HeroPhoto";
 import PhotoMakerStudio from "@/components/PhotoMakerStudio";
 import OfficialPhotoNotice from "@/components/OfficialPhotoNotice";
 import { LOGO_URL, SITE_DISCLAIMER, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -388,24 +388,7 @@ export default function HomePage() {
 
               {/* Product visual */}
               <div className="mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-md">
-                <div className="relative aspect-[4/5] overflow-hidden rounded-xl">
-                  <Image
-                    src="/images/digital-passport-photo_example.webp"
-                    alt="Example passport photo with a plain light grey background"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 384px, 448px"
-                    className="object-cover"
-                  />
-                </div>
-                <ul className="m-0 mt-4 flex list-none flex-wrap justify-center gap-x-5 gap-y-2 p-0 text-xs font-semibold text-ink-700 sm:text-sm">
-                  {["Background replaced", "Face centred", "Head size checked"].map((label) => (
-                    <li key={label} className="flex items-center gap-1.5">
-                      <Check className="h-4 w-4 text-brand-600" aria-hidden="true" />
-                      {label}
-                    </li>
-                  ))}
-                </ul>
+                <HeroPhoto />
               </div>
             </div>
 
