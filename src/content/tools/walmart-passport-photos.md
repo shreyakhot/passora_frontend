@@ -1,7 +1,7 @@
 ---
 title: "Walmart Passport Photos: Cost, Photo Center Locations & How It Works"
-meta_title: "Walmart Passport Photo: Cost & How It Works"
-meta_description: "Does Walmart take passport photos? Yes, at stores with a Photo Center: walk in and pay $7.64 (Nov 20, 2026). What you get, USB copies and passport applications."
+meta_title: "Walmart Passport Photo: $7.64, No Appointment"
+meta_description: "Does Walmart take passport photos? Yes, at stores with a Photo Center: walk in and pay $7.64 (Dec 25, 2026). What you get, USB copies and passport applications."
 primary_keyword: "walmart passport photo"
 supporting_keywords:
   - "passport pictures walmart"
@@ -15,9 +15,9 @@ cluster: retailer-brands
 page_type: "Brand / retailer page"
 hub: false
 country_code: US
-intro: "A Walmart passport photo is taken in store at the Photo Center, with no appointment, and printed as 2 × 2 inch prints while you wait. It is one of the lower-cost store options, but it is in store only, it is only available at Walmart stores with a Photo Center, and prints come in one size. This guide covers the price, how to find a Photo Center, what you get and when to go elsewhere."
+intro: "A Walmart passport photo costs $7.64 (price checked December 25, 2026). It is taken in store at the Photo Center, with no appointment, and printed as 2 × 2 inch prints while you wait. It is one of the lower-cost store options, but it is in store only, it is only available at Walmart stores with a Photo Center, and prints come in one size. This guide covers the price, how to find a Photo Center, what you get and when to go elsewhere."
 published: 2026-11-05
-last_verified: 2026-11-20
+last_verified: 2026-12-25
 sources:
   - name: "Walmart Photo: Same Day Passport Photos"
     url: "https://photos3.walmart.com/category/1938-same-day-passport-photos"
@@ -44,7 +44,7 @@ Walmart says your photo "is taken and reviewed in store to meet all government r
 
 ## Walmart passport photo cost
 
-On **November 20, 2026**, Walmart's [passport photos page](https://photos3.walmart.com/category/83-passport-photos) listed passport photos at **$7.64**. Prices can change and may vary by store, so check the page or ask at the Photo Center.
+On **December 25, 2026**, Walmart's [passport photos page](https://photos3.walmart.com/category/83-passport-photos) listed passport photos at **$7.64**. Prices can change and may vary by store, so check the page or ask at the Photo Center.
 
 An optional USB drive with your images, for online renewals, is also offered. Walmart does not show a price for it on that page, so ask in store.
 

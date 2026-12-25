@@ -1,7 +1,7 @@
 ---
 title: "Staples Passport Photos: Options, Guarantee & What Staples Passport Renewal Means"
-meta_title: "Staples Passport Photo: Options & Guarantee"
-meta_description: "Does Staples do passport photos? Yes: Staples says every store offers them, with no appointment. Prints or a digital file, the free retake guarantee and passport renewal."
+meta_title: "Staples Passport Photo: No Appointment Needed"
+meta_description: "Does Staples do passport photos? Yes, at every store, with no appointment, ready in about 10 minutes. Prints, a USB digital copy or both, and a free retake."
 primary_keyword: "staples passport photo"
 supporting_keywords:
   - "staples passport pictures"
@@ -16,7 +16,7 @@ cluster: retailer-brands
 page_type: "Brand / retailer page"
 hub: false
 country_code: US
-intro: "A Staples passport photo is taken in store with no appointment, and Staples says the service is offered at every location. You can choose prints, a digital file or both, and Staples offers a free retake if the photo is not accepted. Searches for Staples passport renewal often lead to a separate paid expediting service, so this guide also explains what that is and what it is not."
+intro: "A Staples passport photo is taken in store with no appointment, is ready in about 10 minutes, and is offered at every Staples location. You can choose prints, a digital file or both, and Staples offers a free retake if the photo is not accepted. Searches for Staples passport renewal often lead to a separate paid expediting service, so this guide also explains what that is and what it is not."
 published: 2026-11-05
 last_verified: 2026-11-05
 sources:
@@ -39,11 +39,11 @@ related:
 
 ## Does Staples do passport photos?
 
-Yes. Staples says passport photo services "are offered at every Staples location, no appointment needed." Its store pages say photos are usually ready in about 10 minutes.
+Yes. Staples says passport photo services "are offered at every Staples location, no appointment needed." It says photos are ready in 10 minutes (checked December 25, 2026).
 
 Staples also says it takes "passport and visa photos for nearly every country." Ask in store for the specific photo you need, and bring the size if the country uses something other than the US 2 × 2 inch format.
 
-## Staples passport photo options and price
+## Staples passport photo cost and options
 
 Staples sells three passport photo options:
 

@@ -1,7 +1,7 @@
 ---
 title: "International Passport Photo Size by Country: UK, Germany, China, Japan & More"
 meta_title: "International Passport Photo Size by Country"
-meta_description: "International passport photo size list for 23 countries, from the UK, Germany and France to China, Japan, Turkey, Nigeria and Brazil: size, head size and background."
+meta_description: "International passport photo size list for 23 countries: most European passports use 35 × 45 mm, China 33 × 48 mm, Turkey 50 × 60 mm. Head size and background."
 primary_keyword: "international passport photo size"
 supporting_keywords:
   - "international passport size"
@@ -121,7 +121,9 @@ Sizes are width × height. "Taken on site" means the passport office or consulat
 
 Rules change, and consulates abroad sometimes differ from the passport office at home. Check the checklist for your consulate before you print.
 
-## Europe
+## European passport photo sizes
+
+Most European passport photos are **35 × 45 mm** (3.5 × 4.5 cm, about 1.38 × 1.77 inches), including those for the UK, Ireland, Germany, France, Italy and Poland. Two countries on this list differ: Spain uses 26 × 32 mm and Greece 40 × 60 mm. Backgrounds vary too, so check your country below.
 
 ### UK
 
@@ -289,9 +291,9 @@ Countries with their own guides:
 - **India (passport, visa and OCI):** see our [guide to Indian passport, visa and OCI photos](/tool/indian-passport-photo-oci-photo).
 - **Schengen visa:** see the [photo size for a Schengen visa](/tool/schengen-eu-photo-size).
 
-## International passport photos abroad
+## Foreign passport photos: applying from the US
 
-If you are applying for your own country's passport from the US:
+If you live in the US and are applying for another country's passport, such as your home country's:
 
 1. **Download your consulate's checklist.** It may differ from the rules at home: Israel and Brazil ask for 2 × 2 inch photos at their US consulates, and some Turkish and Korean consulates accept them.
 2. **Check whether the consulate takes the photo.** Nepal, Lebanon and Nigeria photograph you at the appointment; China takes the photo through its app.
@@ -307,6 +309,10 @@ You can also take the photo at home against a plain wall in the right colour and
 ### Is there a standard international passport photo size?
 
 No. 35 × 45 mm is the most common size, used across most of Europe and much of Asia, but the US uses 2 × 2 inches, Canada 50 × 70 mm, China 33 × 48 mm and Turkey 50 × 60 mm.
+
+### What is the European passport photo size?
+
+Usually 35 × 45 mm. The UK, Ireland, Germany, France, Italy and Poland all use it. Spain uses 26 × 32 mm and Greece 40 × 60 mm, so there is no single size for every European country.
 
 ### What size is a UK passport photo?
 

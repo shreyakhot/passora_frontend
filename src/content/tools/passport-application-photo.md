@@ -1,7 +1,7 @@
 ---
 title: "Passport Renewal Photo: Requirements & How to Submit With Your Application"
-meta_title: "Passport Renewal Photo: Rules, Attach & Upload"
-meta_description: "Do you need a new picture to renew a passport? Yes: one taken in the last 6 months. Photo size for each form, how to attach it, and how to upload it for online renewal."
+meta_title: "Passport Renewal Photo: Do You Need a New One?"
+meta_description: "Yes, you need a new photo to renew a US passport, taken in the last 6 months. How many photos to send, the size, how to staple a print and how to upload a JPEG."
 primary_keyword: "passport renewal photo"
 supporting_keywords:
   - "passport photo application"
@@ -41,7 +41,7 @@ related:
 
 ## Do you need a new picture to renew your passport?
 
-Yes. Every US passport application, including a renewal, needs **one colour photo taken in the last six months**. You cannot reuse the photo from your current passport, a copy of it, or a scan of an old print. For online renewal, a photo of a printed photo or a scan is not accepted either.
+Yes, you need to take a new photo for a passport renewal. Every US passport application needs **one colour photo taken in the last six months**. You cannot reuse the photo from your current passport, a copy of it, or a scan of an old print. For online renewal, a photo of a printed photo or a scan is not accepted either.
 
 The photo must show how you look now. If your appearance has changed a lot, that is fine: the new photo is what matters.
 
@@ -70,9 +70,9 @@ If not, you apply in person with Form DS-11, as for a first passport. Online ren
 
 All US passport forms use the same photo: **2 × 2 inches (51 × 51 mm)**, with the head 1 to 1 3/8 inches (25–35 mm) from chin to top of hair, against a plain white or off-white background. It must be in colour, sharp, printed on matte or glossy photo paper and unedited. Our [guide to 2 × 2 inch photos](/tool/2x2-passport-photo) covers the size in pixels and centimetres, and the [checklist of passport photo rules](/tool/passport-photo-requirements) has the rest.
 
-## How to attach the photo to your application
+## How to attach a passport photo to your application
 
-### Renewal by mail (DS-82)
+### Renewal by mail (DS-82): staple the photo
 
 1. Check the photo against the rules before you attach it.
 2. Staple it in the photo box on the form with **four staples, placed vertically in the corners**, as close to the outer edges of the photo as you can.
@@ -80,7 +80,7 @@ All US passport forms use the same photo: **2 × 2 inches (51 × 51 mm)**, with 
 4. Print the form single-sided, then sign and date it.
 5. Send it with your most recent passport and the fee by a trackable mail service. The mailing address is a PO box, so the State Department says not to use UPS, FedEx or DHL.
 
-### New application in person (DS-11)
+### New application in person (DS-11): do not staple it
 
 Bring the photo to your appointment, but **do not attach or staple it to the form**. The acceptance agent checks the photo and attaches it for you. Do not sign the DS-11 until the agent asks you to.
 
@@ -96,11 +96,12 @@ When you apply in person with Form DS-11, you show an ID and hand in a photocopy
 
 You also need proof of US citizenship, such as a birth certificate, with its own photocopy. The State Department's photo ID page lists every accepted document and what to do if your ID is from another state. A renewal by mail uses your most recent passport instead, which you send in with the form.
 
-## How to upload your photo for online renewal
+## How to upload a passport photo for online renewal
 
 For online renewal, you upload a digital photo instead of mailing a print:
 
-- JPG, JPEG, PNG, HEIC or HEIF, between 54 KB and 10 MB
+- **Format:** JPEG (.jpg or .jpeg), PNG, HEIC or HEIF
+- **File size:** between 54 KB and 10 MB
 - Taken in the last six months, in colour, sharp and unedited
 - Not a scan or a photo of a printed photo, and not sent to yourself by text message
 
@@ -108,11 +109,11 @@ The upload tool checks the photo and tells you what to change before you submit.
 
 ## Frequently Asked Questions
 
-### Can I use my old passport photo to renew?
+### Can I use the same photo to renew my passport?
 
-No. The photo must be taken in the last six months, and scans or copies of old photos are not accepted.
+No, not the photo from your old passport. The photo must be taken in the last six months, and scans or copies of old photos are not accepted.
 
-### How many photos do I need to renew my passport?
+### How many photos are required for a passport renewal?
 
 One. Renewal by mail needs one 2 × 2 inch print stapled to Form DS-82; online renewal needs one digital file.
 

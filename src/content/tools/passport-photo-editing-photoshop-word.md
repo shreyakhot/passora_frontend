@@ -1,7 +1,7 @@
 ---
 title: "Photoshop Passport Photo: Size, Settings & Templates (Plus GIMP and Word)"
-meta_title: "Photoshop Passport Photo: Size, GIMP & Word"
-meta_description: "Make a passport photo in Photoshop, GIMP or Word: the crop size and resolution, how to put several copies on a 6 × 4 sheet, and the edits passport offices reject."
+meta_title: "Photoshop Passport Photo: Size & Template"
+meta_description: "Passport photo size in Photoshop: 2 × 2 inches at 300 ppi (600 × 600 pixels), or 35 × 45 mm (413 × 531). Crop steps, a 6 × 4 print template, and GIMP and Word."
 primary_keyword: "photoshop passport photo"
 supporting_keywords:
   - "gimp passport photo"
@@ -36,7 +36,9 @@ related:
   - passport-photo-requirements
 ---
 
-## Passport photo sizes in pixels
+## Passport photo size in Photoshop: inches and pixels
+
+For a US passport, set the crop to **2 × 2 inches at 300 pixels per inch**, which gives 600 × 600 pixels. For a 35 × 45 mm photo, the result is 413 × 531 pixels.
 
 Set the size in inches or millimetres and the resolution to 300 pixels per inch (ppi), the usual print resolution. The software then works out the pixels:
 
@@ -119,7 +121,7 @@ Word has no 7:9 ratio for 35 × 45 mm photos. Use the crop handles and the Size 
 
 The UK says photos must not be altered with computer software, and the US says to "submit the original, unchanged photo." Our [passport photo rules checklist](/tool/passport-photo-requirements) lists every rule a photo has to meet.
 
-## Free templates
+## Passport photo template for Photoshop, GIMP and Word
 
 You do not need a downloaded template. A template is just a blank 6 × 4 inch canvas at 300 ppi with the photo boxes marked, and you can save your own:
 

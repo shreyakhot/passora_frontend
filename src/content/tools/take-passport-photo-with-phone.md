@@ -1,7 +1,7 @@
 ---
 title: "How to Take a Passport Photo With Your iPhone or Android"
-meta_title: "Take a Passport Photo With iPhone or Android"
-meta_description: "Yes, you can take a passport photo with your phone. How to do it on iPhone or Android: camera settings, who holds the phone, avoiding distortion, and cropping to size."
+meta_title: "How to Take a Passport Photo With Your Phone"
+meta_description: "Can you take a passport photo with your phone? Yes. iPhone and Android settings, who should hold the phone, how far away to stand, and how to crop it to size."
 primary_keyword: "take passport photo with iphone"
 supporting_keywords:
   - "passport photo on iphone"
@@ -41,7 +41,7 @@ related:
 
 ## Can you take a passport photo with your phone?
 
-Yes, if it meets the rules. The State Department's online renewal guidance says most phones take photos in an acceptable size and format. What it rejects is a poor phone photo: its photo FAQ lists "low quality vending machine or mobile phone photos" among those that are not acceptable, and its passport rules say not to change a photo "using computer software, phone apps or filters."
+Yes, you can take a passport photo on your phone, as long as it meets the rules. The State Department's online renewal guidance says most phones take photos in an acceptable size and format. What it rejects is a poor phone photo: its photo FAQ lists "low quality vending machine or mobile phone photos" among those that are not acceptable, and its passport rules say not to change a photo "using computer software, phone apps or filters."
 
 So a phone works well, as long as the picture is sharp, evenly lit, taken from the right distance and left unedited.
 
@@ -120,6 +120,10 @@ Yes. An iPhone photo is accepted if it meets every rule: the right size, a plain
 ### Can I take a selfie for a passport photo?
 
 It is better not to. A selfie at arm's length distorts the face and is often tilted. Use a tripod and the timer, or ask someone to take it.
+
+### How do I take a passport size photo on a mobile phone?
+
+Use the rear camera at 1x or 2x, stand in front of a plain light wall, and have someone take the photo from several feet away. Then crop it to your country's size: 2 × 2 inches for the US, or 35 × 45 mm for the UK, India and most of Europe.
 
 ### Which camera lens should I use?
 

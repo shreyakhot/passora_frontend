@@ -1,7 +1,7 @@
 ---
 title: "Visa Photo Near Me: Where to Get a Compliant Visa Photo Today"
-meta_title: "Visa Photo Near Me: Where to Get One Today"
-meta_description: "Visa photo near me: which stores and studios take visa photos for other countries, what to ask for by destination, same-day options, and getting a digital file."
+meta_title: "US Visa Photo Near Me: Where to Get One Today"
+meta_description: "Where to get a US visa photo near you: Walgreens, CVS, Staples and FedEx Office. What to ask for, digital files, and Canada, India and Schengen photo sizes."
 primary_keyword: "visa photo near me"
 supporting_keywords:
   - "us visa photo near me"
@@ -42,6 +42,8 @@ related:
 
 ## Where to get visa photos nearby
 
+For a **US visa photo**, almost any store that takes US passport photos can help, because both use the same 2 × 2 inch size. For another country's visa, choose a store that offers other sizes.
+
 These US chains say on their own websites that they take photos for visas as well as passports. Availability varies by store, so phone first and name the country.
 
 | Where | What they say about visa photos | Good to know |
@@ -51,7 +53,7 @@ These US chains say on their own websites that they take photos for visas as wel
 | Staples | Passport and visa photos "for nearly every country" | No appointment. Prints, a USB copy or both |
 | FedEx Office | Photos for other countries' passports and visas | No appointment. Prints or a USB copy |
 
-On **November 11, 2026**, a FedEx Office store page listed visa and passport photos at **$15.95** for two prints or a USB copy. The other chains' visa prices were not confirmed on that date, so ask in store. Post offices take US passport photos; ask your local post office first if you need a photo for another country.
+On **December 25, 2026**, a FedEx Office store page listed passport photos at **$15.95** for two prints or a USB copy, and FedEx's passport services page lists visa photos from the same price. The other chains' visa prices were not confirmed on that date, so ask in store. Post offices take US passport photos; ask your local post office first if you need a photo for another country.
 
 ## What to ask for by destination
 
@@ -73,17 +75,21 @@ Our [guide to visa photo rules](/tool/visa-photo) has the full US list.
 
 See the [photo size for a Schengen visa](/tool/schengen-eu-photo-size) for each step.
 
-### Indian visa
+### Indian visa and passport
 
 - For an **e-Visa**, you upload a square JPEG between 10 KB and 1 MB; no print is needed.
 - For a **regular visa applied for through VFS Global in the US**, ask for a **2 × 2 inch** photo on glossy paper with a **white** background, and keep a digital copy for the online form.
+- For an **Indian passport** renewed through VFS Global in the US, ask for a **35 × 45 mm** photo on a white background instead. Say "passport" or "visa" at the counter, because the sizes differ.
 
 Our [guide to Indian visa and OCI photos](/tool/indian-passport-photo-oci-photo) has the full rules.
 
+### Canadian visa
+
+A visitor visa photo must be at least **35 × 45 mm**. Canadian passports and citizenship need a 50 × 70 mm photo with the studio's details on the back; see our [guide to Canadian photo rules](/tool/canadian-passport-photos).
+
 ### Other countries
 
-- **Canada:** a visitor visa photo must be at least 35 × 45 mm. Canadian passports and citizenship need a 50 × 70 mm photo with the studio's details on the back; see our [guide to Canadian photo rules](/tool/canadian-passport-photos).
-- **Anywhere else:** bring the embassy's photo rules on your phone. Our [list of photo sizes for every country](/tool/passport-photo-size-by-country) is a starting point.
+Bring the embassy's photo rules on your phone. Our [list of photo sizes for every country](/tool/passport-photo-size-by-country) is a starting point.
 
 ## Visa photo studios and photographers
 

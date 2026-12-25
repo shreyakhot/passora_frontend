@@ -1,7 +1,7 @@
 ---
-title: "Online Passport Photo Services Compared: ePassportPhoto, PhotoAiD, 123PassportPhoto, iVisa & More"
+title: "Best Online Passport Photo Services Compared: ePassportPhoto, PhotoAiD, 123PassportPhoto & More"
 meta_title: "Best Online Passport Photo Services Compared"
-meta_description: "Can you do passport photos online? Yes, if it meets the rules. ePassportPhoto, PhotoAiD, 123PassportPhoto, iVisa and more compared on price, refunds and editing."
+meta_description: "The best online passport photo services compared: ePassportPhoto and PhotoAiD from $13.95, 123PassportPhoto, iVisa and more. Refunds, checks and UK passports."
 primary_keyword: "epassportphoto"
 supporting_keywords:
   - "123 passport photo"
@@ -34,6 +34,8 @@ sources:
     url: "https://aipassportphotos.com/passport-photo-generator"
   - name: "ME Group: Digital photo code FAQs"
     url: "https://megroup.uk/faqs"
+  - name: "GOV.UK: Digital photos for passports"
+    url: "https://www.gov.uk/photos-for-passports"
   - name: "U.S. Department of State: Passport Photos"
     url: "https://travel.state.gov/en/passports/apply/help/photos.html"
 related:
@@ -47,7 +49,7 @@ related:
 
 ## Comparison table
 
-What each service published on its own website on November 16, 2026. Prices are for a US passport photo.
+What each service published on its own website on November 16, 2026. We checked the ePassportPhoto, PhotoAiD and Photo-Me prices again on December 25, 2026, and they had not changed. Prices are for a US passport photo unless noted.
 
 | Service | Price | If your photo is rejected | Person checks the photo |
 | :--- | :--- | :--- | :--- |
@@ -123,6 +125,15 @@ For a US passport, yes, if the photo meets every rule. The State Department acce
 
 Other countries differ. Canada requires a commercial photographer, and the UK's online application takes either a code from a booth or shop or a digital photo you take yourself. Our [guide to digital passport photos](/tool/digital-passport-photo) covers online applications in more detail.
 
+## Applying for a UK passport from the US: which online photo service can you use?
+
+You may not need one. For an online UK passport application, GOV.UK gives two ways to supply the photo:
+
+- **Take it on your own device during the application.** You need someone to help. Include your head, shoulders and upper body, and do not crop the photo, because GOV.UK says "it will be done for you." This is usually the simplest route from the US.
+- **Enter a photo code from a photo booth or shop.** GOV.UK says these photos are more likely to be approved. The Photo-Me booths that print the codes are in the UK, so this suits you best if you are visiting before you apply.
+
+If you do pay for an online service, check two things first: that it makes a **UK** digital photo, and that it leaves the picture unedited. GOV.UK says the photo must be "unaltered by computer software", at least 600 × 750 pixels, between 50 KB and 10 MB, and taken in the last month. The US 2 × 2 inch format is not right for a UK passport. Our [list of photo sizes by country](/tool/passport-photo-size-by-country) has the UK print rules.
+
 ## Free vs paid tools
 
 Free tools can crop a photo or lay copies out on a print sheet. The free [passport photo sheet maker](/passport-photo-print-template-generator) on this site does the layout. What you usually pay for is a check by a person, a refund promise, a digital file without a watermark, or prints mailed to you. If you are comfortable measuring the head size yourself, our [guide to doing it in Photoshop, GIMP or Word](/tool/passport-photo-editing-photoshop-word) shows how, and our [step-by-step home photo guide](/tool/passport-photo-at-home) covers the photo itself.
@@ -137,7 +148,11 @@ It is a registered company, Biometric Photo International in Poland, and it publ
 
 ### How much does an online passport photo cost?
 
-Of the services that list a price, a US digital passport photo cost $13.95 at both ePassportPhoto and PhotoAiD on November 16, 2026. Prints and delivery cost extra. Our [guide to what passport photos cost](/tool/passport-photo-cost) compares stores as well.
+Of the services that list a price, a US digital passport photo cost $13.95 at both ePassportPhoto and PhotoAiD on December 25, 2026. Prints and delivery cost extra. Our [guide to what passport photos cost](/tool/passport-photo-cost) compares stores as well.
+
+### Is PhotoAiD free?
+
+The app is free to download, but the photo is not. PhotoAiD listed $13.95 for a digital US passport photo and $16.95 for two printed copies on December 25, 2026.
 
 ### What is a 200% refund guarantee?
 

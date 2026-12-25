@@ -26,14 +26,14 @@ import { LOGO_URL, SITE_DISCLAIMER, SITE_NAME, SITE_URL } from "@/lib/site";
 const PAGE_URL = `${SITE_URL}/passport-photo-print-template-generator`;
 
 export const metadata: Metadata = {
-  title: "Passport Photo Sheet Maker: Free 4×6″ & A4 Print Template",
+  title: "Passport Photo Template: Free 4x6 & A4 Sheet",
   description:
-    "Free passport photo sheet maker. Tile your passport or visa photo onto a 4x6, A4 or US Letter sheet at 300 DPI with cutting guides, then print it at home or at any photo shop.",
+    "Free passport photo template and sheet maker. Upload one photo and get a 4x6, A4 or US Letter sheet at 300 DPI with cutting guides, ready to print. No sign-up.",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
-    title: `Free Passport Photo Sheet Maker (4×6″ & A4) — ${SITE_NAME}`,
+    title: `Free Passport Photo Template & Sheet Maker (4×6″ & A4) — ${SITE_NAME}`,
     description:
       "Make up to 8 passport size photos on one 4×6″ sheet, or more on A4 and US Letter. Calibrated 300 DPI with cutting guides. Print at home or at any photo kiosk.",
     url: PAGE_URL,
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: `Free Passport Photo Sheet Maker (4×6″ & A4) — ${SITE_NAME}`,
+    title: `Free Passport Photo Template & Sheet Maker (4×6″ & A4) — ${SITE_NAME}`,
     description:
       "Convert your passport photo to a 4x6 sheet for free. Print-ready 300 DPI sheets for photo kiosks and home printers.",
     images: [LOGO_URL],
@@ -59,6 +59,11 @@ export const metadata: Metadata = {
 };
 
 const PRINT_FAQS: FaqItem[] = [
+  {
+    question: "Is there a free passport photo template I can print?",
+    answer:
+      "Yes. The generator above fills the template for you: upload one photo, pick your photo size and a 4×6″, A4 or US Letter sheet, and download it with the copies already spaced and marked for cutting. You do not need Photoshop, Word or a blank template file.",
+  },
   {
     question: "How do I convert a passport photo to 4x6 for free?",
     answer:
@@ -214,7 +219,7 @@ export default function PrintTemplateGeneratorPage() {
               </nav>
 
               <h1 id="print-hero-heading" className="display-1 text-ink-950">
-                Free Passport Photo Sheet Maker for <span className="marker">4×6″</span> and <span className="marker">A4</span>
+                Free Passport Photo Template &amp; Sheet Maker for <span className="marker">4×6″</span> and <span className="marker">A4</span>
               </h1>
               <p className="lead mx-auto mt-5 max-w-2xl">
                 Convert your passport photo to 4x6 in seconds. Upload one photo, pick <strong className="text-ink-950">4×6″ (10×15 cm)</strong> or <strong className="text-ink-950">A4</strong>, and download a print-ready sheet with up to 8 passport size photos, cutting guides and calibrated 300 DPI quality.
@@ -262,7 +267,7 @@ export default function PrintTemplateGeneratorPage() {
                   What Is a Passport Photo Sheet Maker?
                 </h2>
                 <p className="lead mt-3">
-                  A passport photo sheet maker tiles one photo into a grid on a single page. Instead of printing one 35×45 mm photo at a time, you print one sheet and cut out every copy. It is the quickest way to make 8 passport size photos online without paying booth prices.
+                  A passport photo sheet maker, or passport photo print template, tiles one photo into a grid on a single page. Instead of printing one 35×45 mm photo at a time, you print one sheet and cut out every copy. It is the quickest way to make 8 passport size photos online without paying booth prices.
                 </p>
                 <p className="mt-4 text-base leading-relaxed text-ink-600">
                   Whether you need a passport size photo A4 sheet for your home printer or a passport size 4×6 photo for your local kiosk, the generator sizes everything for you.

@@ -66,7 +66,8 @@ Data: Search Console, 2026-10-27 to 2026-11-25. 3 clicks, 2,630 impressions, ave
 - **Day 3 (done 2026-11-23):** the 2026-11-23 data moved the newer guides up, because they started getting impressions: other-stores-that-take-passport-photos, rite-aid-passport-photos, id-photo, uscis-immigration-photos, best-online-passport-photo-services, costco-passport-photos, passport-size-photo-near-me, print-passport-photos, passport-photo-editing-photoshop-word, biometric-passport-photo.
 - **Day 4 (done 2026-11-26):** passport-photo, passport-photos-near-me, passport-photo-requirements, online-passport-photo-maker, passport-photographer-near-me, cvs-passport-photos, fedex-office-passport-photos, passport-photo-at-home (checked, no change), how-to-take-a-good-passport-photo, passport-photo-size-by-country. All 40 guides have now been optimized once.
 - **Round 2, day 5 (done 2026-12-24):** passport-photos-near-me, fedex-office-passport-photos, best-passport-photos, id-photo, same-day-instant-passport-photos, usps-post-office-passport-photos, 2x2-passport-photo, costco-passport-photos, digital-passport-photo, biometric-passport-photo. Eligible again from 2027-01-07.
-- **Next (by impressions, 2026-12-17 to 2026-12-23):** take-passport-photo-with-phone (23), passport-application-photo (20), best-online-passport-photo-services (18), passport-photo-size-by-country (18), visa-photo-near-me (16), staples-passport-photos (11), passport-photo-editing-photoshop-word (7), rite-aid-passport-photos (3), walmart-passport-photos (2).
+- **Round 2, day 6 (done 2026-12-25):** passport-photo-size-by-country, passport-application-photo, take-passport-photo-with-phone, best-online-passport-photo-services, visa-photo-near-me, staples-passport-photos, passport-photo-editing-photoshop-word, walmart-passport-photos, passport-photo-cost, and the print template page. Eligible again from 2027-01-08.
+- **Next:** rite-aid had 3 impressions and the other 20 guides 0-1 in the last 7 days, so there are no queries to optimize for. Wait for day 5 and 6 results; the next full round starts 2027-01-07.
 - **Request indexing order (owner, about 10 a day):** day 1 pages (USPS, digital, same-day, Canada, Walgreens, cost, Staples, Walmart, India, Schengen), then day 4 (FedEx first), day 3, day 2.
 
 ## Daily log
@@ -185,3 +186,28 @@ Data: Search Console, 2026-12-17 to 2026-12-23, at the owner's request (7 days, 
 - **Follow-up:** passport-photo-cost still dates the same prices 2026-11-20.
 - **Crawl problem:** the USPS and FedEx pages have not been crawled since their November edits, so those edits have had no effect yet. Request indexing for USPS, FedEx and passport-photos-near-me first.
 - **Measure on or after 2027-01-07**, counting from each page's next crawl.
+
+### Day 6 (round 2) — 2026-12-25
+
+Data: Search Console, 2026-12-18 to 2026-12-24. Site: 3 clicks, 1,940 impressions, average position 29.9. The 7 days before: 0 clicks, 2,358 impressions, position 29.7. Samples are small, so wording follows the 28-day queries.
+
+**Recrawl:** all 10 day 5 pages were crawled on 2026-12-24 (16:52 to 18:14 UTC), after the push. Measure them from that date.
+
+| Page | Start, 7 days (28 days) | Last crawl | Changes |
+| :--- | :--- | :--- | :--- |
+| passport-photo-size-by-country | 30 / 46.5 (81 / 55.8) | 2026-12-05 | Title unchanged. H2 "European passport photo sizes" with a direct answer, H2 "Foreign passport photos: applying from the US", new FAQ on the European size. |
+| passport-application-photo | 28 / 37.4 (442 / 19.0) | 2026-12-12 | Title: "Do You Need a New One?" ("do i need to take a new photo for passport renewal" at position 8). Answers for how many photos, attaching, stapling, upload and JPEG use the searched wording. |
+| take-passport-photo-with-phone | 22 / 56.0 (117 / 34.6) | 2026-12-10 | Title: "How to Take a Passport Photo With Your Phone". Most queries say "phone" or "mobile", not iPhone, so the title no longer holds the primary keyword; the H1 still names iPhone. New FAQ on mobile. |
+| best-online-passport-photo-services | 18 / 20.7 (93 / 28.6) | 2026-11-20 | Title unchanged; H1 starts with "Best Online Passport Photo Services". New H2 on UK passports from the US (query at position 7). New FAQ "Is PhotoAiD free?" |
+| visa-photo-near-me | 15 / 12.1 (79 / 11.6) | 2026-12-10 | Title: "US Visa Photo Near Me" (position 7). Answer first; Canadian visa has its own H3; Indian passport size added. |
+| print template page | 12 / 61.2 (89 / 58.1) | 2026-12-22 | Not a guide. Title and H1 lead with "Passport Photo Template"; new FAQ. |
+| staples-passport-photos | 11 / 9.3 (11 / 9.3) | 2026-11-07 | Title: "No Appointment Needed". Anonymized queries only. |
+| passport-photo-editing-photoshop-word | 8 / 10.3 (77 / 10.5) | 2026-12-09 | Title: "Size & Template". H2s for size in inches and pixels, and for templates. |
+| walmart-passport-photos | 3 / 7.7 (4 / 8.3) | 2026-11-07 | Title: "$7.64, No Appointment". Price in the intro, re-dated. |
+| passport-photo-cost | 1 / 5.0 (2 / 3.5) | 2026-11-07 | Title unchanged. All four store prices re-dated; FedEx added to the first answer and meta. |
+
+- **Checked, no change:** rite-aid-passport-photos (3 / 12.0). Its 2026-11-23 edits have not been crawled yet.
+- **Not optimized on purpose:** the home page (49 / 7.4) ranks for "gov photo" and "photo gov". Those searchers may want a government site, and the site must not look like one.
+- **Facts fetched 2026-12-25:** Walmart $7.64; USPS $15.00 and $35.00; FedEx Office $15.95; Walgreens $16.99; AAA Club Alliance prices unchanged; Staples "Ready in 10 minutes" and no appointment; ePassportPhoto $13.95; PhotoAiD $13.95 and $16.95, 200% refund within 30 days; Photo-Me £10, 72 hours, 30 days; GOV.UK digital photo rules.
+- **Not re-checked:** iVisa, 123PassportPhoto and AiPassportPhotos (still dated 2026-11-16). CVS and Staples prices are still unconfirmed.
+- **Monthly upkeep:** the FedEx, USPS and Walmart titles contain a price. Re-check them by 2027-01-25.
